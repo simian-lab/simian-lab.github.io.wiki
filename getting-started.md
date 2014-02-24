@@ -8,4 +8,4 @@ Here's a list of things you should do:
   * MacOSX Mavericks (10.9)
   * Ubuntu Saucy Salamander (13.10)
   * Windows: Do yourself a favor and install Linux. You'll suffer less.
-* Install the [[required software]].
+* Install the [[required software|Essential software]].
