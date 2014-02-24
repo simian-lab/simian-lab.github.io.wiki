@@ -6,7 +6,7 @@ This is a summary of the software we **require** you to use. We're pretty much c
 * [Opera](http://www.opera.com/), with [Mobile Emulator](http://www.opera.com/developer/mobile-emulator)
 
 ## Coding Applications
-* Code editor: Any editor will do, as long as it supports [editorconfig](http://editorconfig.org/#download). [[SublimeText]] is one of our favourites, as well as vim.
+* Code editor: Any editor will do, as long as it supports [editorconfig](http://editorconfig.org/#download) (and [emmet](http://emmet.io/download/) doesn't hurt). [[SublimeText]] is one of our favourites, as well as [[vim]].
 * [editorconfig](http://editorconfig.org/#download): duh.
 * git client: This could be the [git terminal command](https://www.kernel.org/pub/software/scm/git/docs/) or a visual client; we recommend [SourceTree](http://www.sourcetreeapp.com/).
 
