@@ -1,4 +1,3 @@
-##Introduction
 [Vagrant](http://www.vagrantup.com/) is a tool that creates and manages configurable, reproducible, and portable work environments.
 
 ##Why do we use this?
