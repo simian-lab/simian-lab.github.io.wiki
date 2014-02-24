@@ -1,5 +1,8 @@
 #General Formating:
-
+- Use HTML5.
+```HTML
+<!DOCTYPE html>
+```
 - Indent with two spaces at a time (do not mix tabs and spaces).
 ```HTML
 <ul>
@@ -13,4 +16,23 @@
 <A HREF="/">Home</A>
 <!-- Recommended -->
 <img src="google.png" alt="Google">
+```
+- When quoting attributes values, use double quotation marks.
+```HTML
+<!-- Not recommended -->
+<a class='maia-button maia-button-secondary'>Sign in</a>
+<!-- Recommended -->
+<a class="maia-button maia-button-secondary">Sign in</a>
+```
+#HTML Style rules:
+- Use UTF-8 (no BOM).
+```HTML
+<meta charset="utf-8">
+```
+- Provide alternative contents for multimedia.
+```HTML
+<!-- Not recommended -->
+<img src="spreadsheet.png">
+<!-- Recommended -->
+<img src="spreadsheet.png" alt="Spreadsheet screenshot.">
 ```
