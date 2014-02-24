@@ -6,6 +6,4 @@
   <li>Fantastic
   <li>Great
 </ul>
-.example {
-  color: blue;
-}```
+```
