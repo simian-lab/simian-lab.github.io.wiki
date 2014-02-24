@@ -1,0 +1,20 @@
+##Introduction
+[Vagrant](http://www.vagrantup.com/) is a tool that creates and manages configurable, reproducible, and portable work environments.
+
+##Why do we use this?
+Because it's easier to have a small virtual machine with all the required software in a single OS, than having to support multiple OS's with different stacks.
+
+Besides, doing just `vagrant up` beats the hell out of spending 2+ hours installing and configuring a new environment for a two week project.
+
+##Installing
+Here's an overview of the steps required to install Vagrant. You can read more in the [Vagrant docs](http://docs.vagrantup.com/v2/), and we encourage you to do just that.
+
+1. Get [VirtualBox](https://www.virtualbox.org).
+2. [Install Vagrant](http://www.vagrantup.com/downloads.html).
+3. Install [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest). This is not entirely required, but this will prevent you from having trouble later on because of VirtualBox's Guest Additions version.
+4. Install base boxes for our use. As of now, the only required one is `saucy64`. You can install it by running:
+```vagrant box add saucy64 http://cloud-images.ubuntu.com/vagrant/saucy/current/saucy-server-cloudimg-amd64-vagrant-disk1.box```
+5. Profit!
+
+##Troubleshooting
+Please, document in this section any problems you had installing Vagrant and the solution. Please specify OS Version, Vagrant version and VirtualBox version.
