@@ -36,3 +36,5 @@
 <!-- Recommended -->
 <img src="spreadsheet.png" alt="Spreadsheet screenshot.">
 ```
+#Scripts
+- Always place scripts at the end od the body tag.
