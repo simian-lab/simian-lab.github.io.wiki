@@ -37,4 +37,4 @@
 <img src="spreadsheet.png" alt="Spreadsheet screenshot.">
 ```
 #Scripts
-- Always place scripts at the end od the body tag.
+- Always place scripts at the end of the body tag.
