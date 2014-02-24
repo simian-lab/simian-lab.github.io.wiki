@@ -1,1 +1,1 @@
-This is the Monkey Wiki. It's the rebirth of a wiki that was lost in the ether due to a misconfiguration on the old server.
+This is the Monkey Wiki. It's the rebirth of a wiki that was lost in the ether due to a [[misconfiguration|changos]] on the old server.
