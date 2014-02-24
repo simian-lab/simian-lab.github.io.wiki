@@ -11,5 +11,5 @@ This is a summary of the software we **require** you to use. We're pretty much c
 * git client: This could be the [git terminal command](https://www.kernel.org/pub/software/scm/git/docs/) or a visual client; we recommend [SourceTree](http://www.sourcetreeapp.com/).
 
 ## Development environment
-* [[Vagrant|vagrant]]
+* [[Vagrant]]
 * [VirtualBox](https://www.virtualbox.org/)
