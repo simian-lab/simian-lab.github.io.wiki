@@ -29,6 +29,13 @@
 ```HTML
 <meta charset="utf-8">
 ```
+- Do not use entity references.
+```HTML
+<!-- Not recommended -->
+The currency symbol for the Euro is &ldquo;&eur;&rdquo;.
+<!-- Recommended -->
+The currency symbol for the Euro is “€”.
+```
 - Provide alternative contents for multimedia.
 ```HTML
 <!-- Not recommended -->
