@@ -23,6 +23,58 @@ color: black;
 text-align: center;
 text-indent: 2em;
 ```
+- Indent all block content.
+```CSS
+@media screen, projection {
+
+  html {
+    background: #fff;
+    color: #444;
+  }
+
+}
+```
+- Use a semicolon after every declaration.
+```CSS
+/* Not recommended */
+.test {
+  display: block;
+  height: 100px
+}
+/* Recommended */
+.test {
+  display: block;
+  height: 100px;
+}
+```
+- Use a space after a property name’s colon 
+```CSS
+/* Not recommended */
+h3 {
+  font-weight:bold;
+}
+/* Recommended */
+h3 {
+  font-weight: bold;
+}
+```
+- The opening brace should be on the same line as the last selector in a given rule (Use a space between the last selector and the declaration block).
+```CSS
+/* Not recommended: missing space */
+#video{
+  margin-top: 1em;
+}
+
+/* Not recommended: unnecessary line break */
+#video
+{
+  margin-top: 1em;
+}
+/* Recommended */
+#video {
+  margin-top: 1em;
+}
+```
 #File Organization
 -The file should look something like this:
 
