@@ -36,5 +36,12 @@
 <!-- Recommended -->
 <img src="spreadsheet.png" alt="Spreadsheet screenshot.">
 ```
+- Use HTML according to its purpose( Use elements for what they have been created for)
+```HTML
+<!-- Not recommended -->
+<div onclick="goToRecommendations();">All recommendations</div>
+<!-- Recommended -->
+<a href="recommendations/">All recommendations</a>
+```
 #Scripts
 - Always place scripts at the end of the body tag.
