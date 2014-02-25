@@ -111,3 +111,17 @@ styles
     ├── forms.scss
 
     └── markdown.scss
+##Sizing
+- For sizing, we'll use rem.
+```CSS
+html { 
+  font-size: 62.5%;
+}
+ 
+body {
+  font-size: 1.4rem;  /* =14px */
+}
+h1 {
+  font-size: 2.4rem;  /* =24px */
+}
+```
