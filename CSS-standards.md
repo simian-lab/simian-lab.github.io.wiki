@@ -75,6 +75,17 @@ h3 {
   margin-top: 1em;
 }
 ```
+- Separate rules using a new line.
+```CSS
+html {
+  background: #fff;
+}
+
+body {
+  margin: auto;
+  width: 50%;
+}
+```
 #File Organization
 -The file should look something like this:
 
