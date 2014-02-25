@@ -14,21 +14,37 @@ color: #e5e5e5;
 ```
 #File Organization
 -The file should look something like this:
-\styles
+
+styles
+
 ├── components
+
 │   ├── comments.scss
+
 │   └── listings.scss
+
 ├── globals
+
 │   ├── browser_helpers.scss
+
 │   ├── responsive_helpers.scss
+
 │   ├── variables.scss
+
 ├── plugins
+
 │   ├── jquery.fancybox-1.3.4.css
+
 │   └── reset.scss
+
 ├── sections
+
 │   ├── issues.scss
+
 │   ├── profile.scss
+
 └── shared
+
     ├── forms.scss
+
     └── markdown.scss
-\
