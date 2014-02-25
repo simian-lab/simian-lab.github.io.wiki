@@ -1,5 +1,5 @@
 #General Formatting:
--Indent by 2 spaces at a time (Don’t mix tabs and spaces).
+- Indent by 2 spaces at a time (Don’t mix tabs and spaces).
 ```CSS
 .example {
   color: blue;
@@ -44,7 +44,7 @@ styles
 │   ├── profile.scss
 
 └── shared
-
+    
     ├── forms.scss
 
     └── markdown.scss
