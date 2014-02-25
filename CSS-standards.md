@@ -12,6 +12,17 @@ color: #E5E5E5;
 /* Recommended */
 color: #e5e5e5;
 ```
+- Alphabetize declarations.
+```CSS
+background: fuchsia;
+border: 1px solid;
+-moz-border-radius: 4px;
+-webkit-border-radius: 4px;
+border-radius: 4px;
+color: black;
+text-align: center;
+text-indent: 2em;
+```
 #File Organization
 -The file should look something like this:
 
