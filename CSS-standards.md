@@ -14,7 +14,8 @@ color: #e5e5e5;
 ```
 #File Organization
 -The file should look something like this:
->styles
+``
+styles
 ├── components
 │   ├── comments.scss
 │   └── listings.scss
@@ -31,3 +32,4 @@ color: #e5e5e5;
 └── shared
     ├── forms.scss
     └── markdown.scss
+``
