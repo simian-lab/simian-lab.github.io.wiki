@@ -12,7 +12,8 @@ if (test) return false;
 if (test) {
   return false;
 }
-
+- Use 2 spaces for indentation.
+```JavaScript
 // bad
 function() { return false; }
 
