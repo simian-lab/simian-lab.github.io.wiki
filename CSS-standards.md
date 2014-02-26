@@ -134,9 +134,9 @@ styles
 
 └── shared
     
-    ├── forms.scss
+   ├── forms.scss
 
-    └── markdown.scss
+   └── markdown.scss
 ##Sizing
 - For sizing, we'll use rem.
 ```CSS
@@ -151,3 +151,5 @@ h1 {
   font-size: 2.4rem;  /* =24px */
 }
 ```
+#CSS Specifity Guidelines
+- If you must use an id selector (``#selector``) make sure that you have no more than one in your rule declaration. A rule like ``#header .search #quicksearch { ... }`` is considered harmful.
