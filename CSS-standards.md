@@ -86,6 +86,21 @@ body {
   width: 50%;
 }
 ```
+- Use single quotes for atribute selectors and property values.
+```CSS
+/* Not recommended */
+@import url("//www.google.com/css/maia.css");
+
+html {
+  font-family: "open sans", arial, sans-serif;
+}
+/* Recommended */
+@import url(//www.google.com/css/maia.css);
+
+html {
+  font-family: 'open sans', arial, sans-serif;
+}
+```
 #File Organization
 -The file should look something like this:
 
