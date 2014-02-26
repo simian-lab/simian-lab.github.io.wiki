@@ -154,3 +154,4 @@ h1 {
 #CSS Specifity Guidelines
 - If you must use an id selector (``#selector``) make sure that you have no more than one in your rule declaration. A rule like ``#header .search #quicksearch { ... }`` is considered harmful.
 - When modifying an existing element for a specific use, try to use specific class names. Instead of `.listings-layout.bigger` use rules like `.listings-layout.listings-bigger`. 
+- The class names `disabled`, `mousedown`, `danger`, `hover`, `selected`, and `active` should always be namespaced by a class (`button.selected` is a good example).
