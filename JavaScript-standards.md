@@ -11,7 +11,7 @@ if (test) return false;
 // good
 if (test) {
   return false;
-}
+}```
 - Use 2 spaces for indentation.
 ```JavaScript
 // bad
