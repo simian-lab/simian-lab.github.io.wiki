@@ -52,3 +52,26 @@ var errorMessage = 'This is a super long error that ' +
 
 #Naming Conventions
 - Avoid single letter names. Be descriptive with your naming.
+#Functions
+- Never declare a function in a non-function block (if, while, etc). Assign the function to a variable instead. Browsers will allow you to do it, but they all interpret it differently, which is bad news bears.
+- Never name a parameter `arguments`, this will take precedence over the `arguments` object that is given to every function scope.
+```JavaScript
+// bad
+function nope(name, options, arguments) {
+  // ...stuff...
+}
+
+// good
+function yup(name, options, args) {
+  // ...stuff...
+}
+```
+#Variables
+- Always use `var` to declare variables. Not doing so will result in global variables.
+```JavaScript
+// bad
+superPower = new SuperPower();
+
+// good
+var superPower = new SuperPower();
+```
