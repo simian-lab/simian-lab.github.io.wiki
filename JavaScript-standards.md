@@ -63,6 +63,41 @@ var errorMessage = 'This is a super long error that ' +
 7. foo.namespaceNamesLikeThis.bar
 8. filenameslikethis.js.
 
+- When saving a reference to `this` use `_this`.
+```JavaScript
+// bad
+function() {
+  var self = this;
+  return function() {
+    console.log(self);
+  };
+}
+
+// bad
+function() {
+  var that = this;
+  return function() {
+    console.log(that);
+  };
+}
+
+// good
+function() {
+  var _this = this;
+  return function() {
+    console.log(_this);
+  };
+}
+```
+- Use a leading underscore `_` when naming private properties
+```JavaScript
+// bad
+this.__firstName__ = 'Panda';
+this.firstName_ = 'Panda';
+
+// good
+this._firstName = 'Panda';
+```
 #Functions
 - Never declare a function in a non-function block (if, while, etc). Assign the function to a variable instead. Browsers will allow you to do it, but they all interpret it differently, which is bad news bears.
 - Never name a parameter `arguments`, this will take precedence over the `arguments` object that is given to every function scope.
