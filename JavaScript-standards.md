@@ -133,11 +133,11 @@ function() {
 ```
 #Conditional Expressions
 - Use `===` and ``!==`` over ``==`` and ``!=``.
-- Conditional expressions are evaluated using coercion with the ToBoolean method and always follow these simple rules:
+- Conditional expressions are evaluated using coercion with the ``ToBoolean`` method and always follow these simple rules:
 
-1. Objects evaluate to true
-2. Undefined evaluates to false
-3. Null evaluates to false
-4. Booleans evaluate to the value of the boolean
-5. Numbers evaluate to false if +0, -0, or NaN, otherwise true
-6. Strings evaluate to false if an empty string '', otherwise true
+1. **Objects** evaluate to **true**
+2. **Undefined** evaluates to **false**
+3. **Null** evaluates to **false**
+4. **Booleans** evaluate to the value of the boolean
+5. **Numbers** evaluate to **false** if **+0, -0, or NaN**, otherwise **true**
+6. **Strings** evaluate to **false** if an empty string '', otherwise **true**
