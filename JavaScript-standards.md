@@ -53,6 +53,7 @@ var errorMessage = 'This is a super long error that ' +
 #Naming Conventions
 - Avoid single letter names. Be descriptive with your naming.
 - In general:
+
 1. functionNamesLikeThis
 2. variableNamesLikeThis
 3. ClassNamesLikeThis
