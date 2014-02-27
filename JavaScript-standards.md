@@ -173,4 +173,6 @@ if (collection.length) {
   // ...stuff...
 }
 ```
+#Comments
 - Use ``//`` for one line comments and ``/** ... */`` for multi-line comments.
+- Use prefixes like `FIXME` and `TODO` to point out issues. The actions are ``FIXME -- need to figure this out`` or ``TODO -- need to implement``.
