@@ -162,3 +162,4 @@ if (collection.length) {
   // ...stuff...
 }
 ```
+- Use ``//`` for one line comments and ``/** ... */`` for multi-line comments.
