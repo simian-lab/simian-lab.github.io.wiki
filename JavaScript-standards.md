@@ -23,5 +23,32 @@ function() {
   return false;
 }
 ```
+#Strings
+- For consistency single-quotes (') are preferred to double-quotes ("). This is helpful when creating strings that include HTML.
+```JavaScript
+var msg = 'This is some HTML';
+```
+- Strings longer than 80 characters should be written across multiple lines using string concatenation.
+```JavaScript
+// bad
+var errorMessage = 'This is a super long error that was thrown because of Batman. When you stop to think about how Batman had anything to do with this, you would get nowhere fast.';
+
+// bad
+var errorMessage = 'This is a super long error that \
+was thrown because of Batman. \
+When you stop to think about \
+how Batman had anything to do \
+with this, you would get nowhere \
+fast.';
+
+// good
+var errorMessage = 'This is a super long error that ' +
+  'was thrown because of Batman. ' +
+  'When you stop to think about ' +
+  'how Batman had anything to do ' +
+  'with this, you would get nowhere ' +
+  'fast.';
+```
+
 #Naming Conventions
 - Avoid single letter names. Be descriptive with your naming.
