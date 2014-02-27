@@ -52,6 +52,16 @@ var errorMessage = 'This is a super long error that ' +
 
 #Naming Conventions
 - Avoid single letter names. Be descriptive with your naming.
+- In general:
+1. functionNamesLikeThis
+2. variableNamesLikeThis
+3. ClassNamesLikeThis
+4. EnumNamesLikeThis
+5. methodNamesLikeThis
+6. CONSTANT_VALUES_LIKE_THIS
+7. foo.namespaceNamesLikeThis.bar
+8. filenameslikethis.js.
+
 #Functions
 - Never declare a function in a non-function block (if, while, etc). Assign the function to a variable instead. Browsers will allow you to do it, but they all interpret it differently, which is bad news bears.
 - Never name a parameter `arguments`, this will take precedence over the `arguments` object that is given to every function scope.
