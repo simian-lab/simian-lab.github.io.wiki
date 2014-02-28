@@ -211,3 +211,7 @@ if (collection.length) {
 #Comments
 - Use ``//`` for one line comments and ``/** ... */`` for multi-line comments.
 - Use prefixes like `FIXME` and `TODO` to point out issues. The actions are ``FIXME -- need to figure this out`` or ``TODO -- need to implement``.
+
+#Some helpful links
+
+[45 Useful JavaScript Tips, Tricks and Best Practices](http://flippinawesome.org/2013/12/23/45-useful-javascript-tips-tricks-and-best-practices/)
