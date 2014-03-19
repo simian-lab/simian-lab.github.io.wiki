@@ -1,3 +1,39 @@
+#Naming Formatting:
+- Names that are specific and reflect the purpose of the element should be preferred as these are most understandable and the least likely to change.
+- Generic names are simply a fallback for elements that have no particular or no meaning different from their siblings
+```CSS
+/* Not recommended: meaningless */
+#yee-1901 {}
+
+/* Not recommended: presentational */
+.button-green {}
+.clear {}
+/* Recommended: specific */
+#gallery {}
+#login {}
+.video {}
+
+/* Recommended: generic */
+.aux {}
+.alt {}
+```
+- Use **BEM** to provide context directly into the selector in order to make them easily understandable.
+* .{{ name of component }}__{{ name of child-element }}
+* .{{ name of component }}--{{ name of modifier }}
+```CSS
+.steps { }
+.steps__item { }
+.steps__item--first { }
+.steps__item--last { }
+.steps__item--active { }
+.steps__item--done { }
+.steps__link { }
+```
+- Naming Variables: Name the variables acording to the color and the purpouse on the proyect.
+```CSS
+$blue: #4183c4;
+$primary-color: $blue;
+```
 #General Formatting:
 - Indent by 2 spaces at a time (Don’t mix tabs and spaces).
 ```CSS
