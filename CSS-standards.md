@@ -18,8 +18,10 @@
 .alt {}
 ```
 - Use **BEM** to provide context directly into the selector in order to make them easily understandable.
-1.`.{{ name of component }}__{{ name of child-element }}`
-2.`.{{ name of component }}--{{ name of modifier }}`
+
+`.{{ name of component }}__{{ name of child-element }}`
+
+`.{{ name of component }}--{{ name of modifier }}`
 ```CSS
 .steps { }
 .steps__item { }
