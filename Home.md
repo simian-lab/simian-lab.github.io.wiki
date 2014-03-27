@@ -5,3 +5,6 @@ If this is the first time you visit the wiki, make sure you read the [[getting s
 
 ##[[Code standards|Coding standards]]
 Looking for our coding standards? get to them [[here|coding standards]].
+
+##[[Using Ghost|ghost]]
+We are testing a new CMS called [[Ghost|https://ghost.org/]], you can read and learn about this process [[here|ghost]].
