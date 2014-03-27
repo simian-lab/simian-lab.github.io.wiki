@@ -10,3 +10,5 @@ When that finishes run `npm start`
 And that's all, you have the Ghost blog running on http://127.0.0.1:2368/ Also it's important to know that the blog admin is on http://127.0.0.1:2368/ghost
 
 Now you can play with Ghost, [[here|http://docs.ghost.org/usage/]] is the usage guide.
+
+When you finished playing you can find all the theme related stuff [[here|http://docs.ghost.org/themes/]].
