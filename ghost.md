@@ -12,3 +12,5 @@ And that's all, you have the Ghost blog running on http://127.0.0.1:2368/ Also i
 Now you can play with Ghost, [[here|http://docs.ghost.org/usage/]] is the usage guide.
 
 When you finished playing you can find all the theme related stuff [[here|http://docs.ghost.org/themes/]].
+
+Also we have a Ghost blog running on Heroku: http://pruebaghost.herokuapp.com/. You can enter as administrator with the email **contacto@simian.co** and password **s1m14nghost** on http://pruebaghost.herokuapp.com/ghost/.
