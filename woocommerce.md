@@ -11,22 +11,21 @@ Then, go to `/etc/hosts` and add this line:
 Now, create a file on`/etc/apache2/sites-available` named woocommerce.
 Put in there something like this:
 
-``
-<VirtualHost *:80>
-  ServerAdmin pablo@puntomob.com
-  DocumentRoot "/home/pablo/Documentos/woocommerce"
-  ServerName mywoocommerce.local
+> <VirtualHost *:80>
+>   ServerAdmin pablo@puntomob.com
+>   DocumentRoot "/home/pablo/Documentos/woocommerce"
+>   ServerName mywoocommerce.local
 
 
-  CustomLog "/home/pablo/Documentos/logs/woocommerce/access.log" common
-  ErrorLog "/home/pablo/Documentos/logs/woocommerce/error.log"
+>   CustomLog "/home/pablo/Documentos/logs/woocommerce/access.log" common
+>   ErrorLog "/home/pablo/Documentos/logs/woocommerce/error.log"
 
-  <Directory "/home/pablo/Documentos/woocommerce">
-  Options Indexes FollowSymLinks
-  AllowOverride All
-  Order allow,deny
-  Allow from all
-  </Directory>
-</VirtualHost>
-``
+>   <Directory "/home/pablo/Documentos/woocommerce">
+>   Options Indexes FollowSymLinks
+>   AllowOverride All
+>   Order allow,deny
+>   Allow from all
+>   </Directory>
+> </VirtualHost>
+
 Make sure you point ot the right directory where you cloned the proyect. Now, enable the site with `sudo a2ensite mywoocommerce` and now, the WordPress isntall with woocommerce should be available on mywoocommerce.local.
