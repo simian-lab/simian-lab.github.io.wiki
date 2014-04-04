@@ -10,7 +10,8 @@ Then, go to `/etc/hosts` and add this line:
 
 Now, create a file on`/etc/apache2/sites-available` named woocommerce.
 Put in there something like this:
-```<VirtualHost *:80>
+```HTML
+<VirtualHost *:80>
    ServerAdmin pablo@puntomob.com
    DocumentRoot "/home/pablo/Documentos/woocommerce"
    ServerName woocommerce.local
