@@ -26,7 +26,7 @@ Put in there something like this:
    Order allow,deny
    Allow from all
    </Directory>
- </VirtualHost>
+</VirtualHost>
 ```
 
 Make sure you point ot the right directory where you cloned the proyect. Now, enable the site with `sudo a2ensite mywoocommerce` and now, the WordPress isntall with woocommerce should be available on mywoocommerce.local.
