@@ -13,4 +13,4 @@ Now you can play with Ghost, [[here|http://docs.ghost.org/usage/]] is the usage 
 
 When you finished playing you can find all the theme related stuff [[here|http://docs.ghost.org/themes/]].
 
-Also we have a Ghost blog running on Heroku: http://ghost.simianlab.com/. You can enter as administrator with the email **dev@simian.co** and password **m0nk3ysl4b** on http://ghost.simianlab.com/ghost/.
+Also we have a Ghost blog running on Heroku: http://ghost.simianlab.com/.
