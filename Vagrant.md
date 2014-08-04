@@ -11,8 +11,8 @@ Here's an overview of the steps required to install Vagrant. You can read more i
 1. Get [VirtualBox](https://www.virtualbox.org).
 2. [Install Vagrant](http://www.vagrantup.com/downloads.html).
 3. Install [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest). This is not entirely required, but this will prevent you from having trouble later on because of VirtualBox's Guest Additions version.
-4. Install base boxes for our use. As of now, the only required one is `saucy64`. You can install it by running:
-```vagrant box add saucy64 http://cloud-images.ubuntu.com/vagrant/saucy/current/saucy-server-cloudimg-amd64-vagrant-disk1.box```
+4. Install base boxes for our use. As of now, the only required one is `precise64`. You can install it by running:
+```vagrant box add precise64 https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box```
 5. Profit!
 
 ##Troubleshooting
