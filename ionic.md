@@ -1,1 +1,17 @@
 # Ionic #
+
+Well, it seems you want to start working with Ionic. Maybe you want to know that we already used it for projects like [[EventCenter|http://eventcenter.co]] and the Bancóldex Challenge.
+
+First of all is important you follow the getting started steps described [[here|http://ionicframework.com/getting-started/]]. But nothing is perfect, and you may have problems running the build of Android and iOS. So we have documented here some solutions that helped us with the problems that arose while we worked with this framework.
+
+At first you may not be able to build the Android app if you don´t have installed the SDK. So, if you are on a Mac you can install easily the Android SDK with [[Brew|http://brew.sh/]] running: `brew install android-sdk`. If you are working on Linux or Windows and are having this same issue you can read [[this|https://developer.android.com/sdk/installing/index.html]].
+
+If your Android emulator doesn't work if multiple ABI's are installed [[this|https://issues.jenkins-ci.org/browse/JENKINS-13906?page=com.atlassian.jira.plugin.system.issuetabpanels:changehistory-tabpanel]] might help. Also be sure to read the [[Android documentation|http://developer.android.com/tools/devices/managing-avds-cmdline.html]] for managing the Android Virtual Devices (AVD).
+
+Also, if at some point you have the following error:
+
+`Error: Please install Android target 19 (the Android newest SDK). Make sure you have the latest Android tools installed as well. Run "android" from your command-line to install/update any missing SDKs or tools.`
+
+Enter command `android`, it should enter the Android SDK manager, check if Android SDK build-tools inside tools has the 19 revision checked, also check inside Android directory of SDK platform api 19 is checked. Then install them.
+
+As we are working with native applications we need to use some plugins in order to use the phone's hardware. For that we use [[ngCordova|http://ngcordova.com/]]. This has several plugins to use the different features of the phone. You can learn how install it and use it on the [[official documentation|http://ngcordova.com/docs/]].
