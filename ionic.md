@@ -15,3 +15,7 @@ Also, if at some point you have the following error:
 Enter command `android`, it should enter the Android SDK manager, check if Android SDK build-tools inside tools has the 19 revision checked, also check inside Android directory of SDK platform api 19 is checked. Then install them.
 
 As we are working with native applications we need to use some plugins in order to use the phone's hardware. For that we use [[ngCordova|http://ngcordova.com/]]. This has several plugins to use the different features of the phone. You can learn how install it and use it on the [[official documentation|http://ngcordova.com/docs/]].
+
+## Push Notifications
+
+For the notifications we used the Push Notification plugin from ngCordova. But it's important you read the [[Google Cloud Messaging (GCM)|http://developer.android.com/google/gcm/gs.html]] documentation and the [[Apple Push Notification (APN)|http://www.raywenderlich.com/32960/apple-push-notification-services-in-ios-6-tutorial-part-1]] tutorial.
