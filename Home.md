@@ -14,3 +14,6 @@ We are testing a new CMS called [[Ghost|https://ghost.org/]], you can read and l
 
 ##[[Using WordPress|wordpress]]
 If you are looking to work with WordPress you can find some suggestions [[here|wordpress]].
+
+## Our projects
+* [[Kienyke|kienyke]]
