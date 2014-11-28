@@ -30,7 +30,7 @@ Now you have to configure Shippable.
 
 - First, go to [Shippable](https://app.shippable.com/) and then go to `github/simian-lab` or `bitbucket/simian`, depending on where your repo is.
 - Click on `Sync Repos` and then on `Repos`. Search the name of your repo and click `Enable`.
-- Create a `shippable.yml` file like this:
+- Create a `shippable.yml` file like this (Remember to replace `PLACE_SOURCE_CODE_URL_HERE` with the Source Code URL from your openshift app:
 
 ```
 language: php
@@ -53,6 +53,16 @@ after_success:
 branches:
   only:
     - develop
+```
+- Add a UnitTest.php file like this one:
+```PHP
+<?php
+
+class UnitTest extends PHPUnit_Framework_TestCase {
+  public function testAlwaysTrue() {
+    $this->assertEquals(-1, -1);
+  }
+}
 ```
 
 After you have your code in OpenShift, you probably won't have a fully working app just yet. You'll need to:
