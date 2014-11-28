@@ -3,15 +3,26 @@ In order to do this you should already have an OpenShift account and you should 
 
 This instructions are for existing GitHub or BitBucket projects. New projects have somewhat different considerations.
 
+#Before anything
+You should check that there is a gear available for you app. to do this, simply see how many apps does the simian domain have (currently it has a top of 3 gears to use). If all gears are in use, delete an app (CAREFULLY!! Ask Which one is no longer being used) before you create the new one.
+
 # Creating the app
 This is simple enough. Just create a new application with a PHP 5.4 cartridge. You need to leave the _Source Code_ field blank, you'll sync the repo in the next step.
 
-Afterwards, add a MySQL 5.5 cartridge as well.
+Afterwards, add a MySQL 5.5 cartridge and a  phpMyAdmin 4.0 cartridge.
 
-# Adding the repo
-You need to add a new remote on your local git client (Repository->Add Remote in SourceTree). After adding it you'll need to sync your local `master` branch to the `openshift master` branch. To do this you can pull `openshift master` into your local `master`, resolve any conflicts (usually preffering local to remote changesets) and pushing back to `openshift master`.
+When you add the last two, it will show you the database name, root user and the root password. Store them for later use.
 
-Make sure the OpenShift stuff (namely the .openshift folder) is in all the important branches (develop, master). Afterwards, make sure you push to both BitBucket/Github and OpenShift.
+#Configure openshift on the proyect code
+Now, you'll have to configure the shippable deploy.
+
+In your WP Proyect you should add two folders (in case you don't have them yet): stack and .openshift.
+
+- For stack, place `openshift-config.php`, which is a copy of wp-config.php but replace the database name, root user and the root password for the ones given by openshift.
+- For .openshift you can copy the one created in, for example,[The monkey blog](https://github.com/simian-lab/blog/tree/develop/.openshift). This one already has the `post_deploy` hook that allows you to copy the `stack/openshift-config.php`.
+`cp $OPENSHIFT_REPO_DIR/stack/openshift-config.php $OPENSHIFT_REPO_DIR/wp-config.php`
+
+Make sure the OpenShift stuff (namely the .openshift folder) is in all the important branches (develop, master). 
 
 # Configuring the deployment process
 After you have your code in OpenShift, you probably won't have a fully working app just yet. You'll need to:
