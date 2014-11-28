@@ -31,6 +31,7 @@ Now you have to configure Shippable.
 - First, go to [Shippable](https://app.shippable.com/) and then go to `github/simian-lab` or `bitbucket/simian`, depending on where your repo is.
 - Click on `Sync Repos` and then on `Repos`. Search the name of your repo and click `Enable`.
 - Create a `shippable.yml` file like this:
+
 > language: php
 > php:
 >  - 5.4
