@@ -54,7 +54,7 @@ branches:
   only:
     - develop
 ```
-- Add a UnitTest.php file like this one:
+- Add a UnitTest.php file like this one (for now it makes a always true test):
 ```PHP
 <?php
 
@@ -65,11 +65,6 @@ class UnitTest extends PHPUnit_Framework_TestCase {
 }
 ```
 
-After you have your code in OpenShift, you probably won't have a fully working app just yet. You'll need to:
+- Push your changes to your remote Github/Bitbucket repo, and check your build on [Shippable](https://app.shippable.com/).
 
-- Add a `post_deploy` hook: Create the file `.openshift/action_hooks/post_deploy`. In there you'll probably want to add a command to copy a file, like so:
-
-`cp $OPENSHIFT_REPO_DIR/stack/openshift-config.php $OPENSHIFT_REPO_DIR/wp-config.php`
-
-- make sure your `openshift-config.php` has the proper MySQL credentials. You can get these in the application page in the OpenShift dashboard.
-- If you don't have a standard WordPress install (ie, your `index.php` and your `wp-config.php` are not in the root folder) you need to add an .htaccess to make sure the application responds properly.
+- Finally, test your app using the openshift URL of the app (or the alias if already configured)
