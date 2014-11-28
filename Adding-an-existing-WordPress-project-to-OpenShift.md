@@ -31,26 +31,26 @@ Now you have to configure Shippable.
 - First, go to [Shippable](https://app.shippable.com/) and then go to `github/simian-lab` or `bitbucket/simian`, depending on where your repo is.
 - Click on `Sync Repos` and then on `Repos`. Search the name of your repo and click `Enable`.
 - Create a `shippable.yml` file like this:
-``language: php
-php:
- - 5.4
+> language: php
+> php:
+>  - 5.4
 
-script: phpunit UnitTest
+> script: phpunit UnitTest
 
-env:
-  global:
-    - OPENSHIFT_REPO=PLACE_SOURCE_CODE_URL_HERE
+> env:
+>   global:
+>     - OPENSHIFT_REPO=PLACE_SOURCE_CODE_URL_HERE
 
-before_install:
-  - git remote -v | grep ^openshift || git remote add openshift $OPENSHIFT_REPO
+> before_install:
+>   - git remote -v | grep ^openshift || git remote add openshift $OPENSHIFT_REPO
 
-after_success:
-  - git push -f openshift $BRANCH:master
+> after_success:
+>   - git push -f openshift $BRANCH:master
 
-  # include
-branches:
-  only:
-    - develop``
+>   # include
+> branches:
+>   only:
+>     - develop
 After you have your code in OpenShift, you probably won't have a fully working app just yet. You'll need to:
 
 - Add a `post_deploy` hook: Create the file `.openshift/action_hooks/post_deploy`. In there you'll probably want to add a command to copy a file, like so:
