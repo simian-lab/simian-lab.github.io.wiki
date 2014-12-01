@@ -19,3 +19,61 @@ app.listen(process.env.PORT || 5000);
 ```
 
 If you want to test your local node.js server, head on the app folder on console and run `foreman start web`
+
+#Buildpacks
+
+On Heroku: On settings, go to `Config Vars` aand add one with key `BUILDPACK_URL` and value `http://hello.heroku.com/e/36622/oku-heroku-buildpack-multi-git/2rc718/432682833`
+
+On your code: add a `.buildpack` file on the root that contains the lines of all buildpacks you'll use. For example, add these:
+
+```
+https://github.com/heroku/heroku-buildpack-nodejs
+https://github.com/ejholmes/heroku-buildpack-bower
+```
+
+# Configuring the deployment process
+
+Now you have to configure Shippable.
+
+- First, go to [Shippable](https://app.shippable.com/) and then go to `github/simian-lab` or `bitbucket/simian`, depending on where your repo is.
+- Click on `Sync Repos` and then on `Repos`. Search the name of your repo and click `Enable`.
+- Create a `shippable.yml` file like this (Remember to replace `YOUR_APP_NAME` app name from your heroku app:
+
+```
+language: node_js
+
+node_js:
+ - 0.10.31
+
+env:
+  global:
+    - APP_NAME=YOUR_APP_NAME
+
+script:
+  - mocha
+
+after_success:
+  - git push -f git@heroku.com:$APP_NAME.git $BRANCH:master
+
+# include
+branches:
+  only:
+    - develop
+```
+- Add a test.js file like this one (for now it makes a always true test):
+```JS
+var assert = require("assert")
+describe('Array', function(){
+  describe('#indexOf()', function(){
+    it('should return -1 when the value is not present', function(){
+      assert.equal(-1, [1,2,3].indexOf(5));
+      assert.equal(-1, [1,2,3].indexOf(0));
+    })
+  })
+})
+
+```
+
+- Push your changes to your remote Github/Bitbucket repo, and check your build on [Shippable](https://app.shippable.com/).
+
+- Finally, test your app using the heroku URL of the app (or the alias if already configured)
