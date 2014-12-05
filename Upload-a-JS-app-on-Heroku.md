@@ -1,9 +1,9 @@
 # Create the app on Heroku
 
-Create a Heroku app its pretty simple. Just log in your Heroku account and click the `+` icon on the right top of the screen. There, write the app name and click `Create App`.
+Creating a Heroku frontend app its pretty simple. Just log in your Heroku account and click the `+` icon on the right top of the screen. There, write the app name and click `Create App`.
 
 # Create Procfile and web.js
-In order to use your app, you'll need to set a node.js server and instruct Heroku to run it. First create a `Procfile` with only this line
+In order to use your app, you'll need to set a node.js server and instruct Heroku to run it. First create a `Procfile` on the project's root with this line:
 
 `web: node web.js`
 
@@ -18,11 +18,11 @@ app.use('/', express.static(__dirname + '/public'));
 app.listen(process.env.PORT || 5000);
 ```
 
-If you want to test your local node.js server, head on the app folder on console and run `foreman start web`
+If you want to test your local node.js server, head on the app folder on console and run `node web.js`. Keep in mind that you'll have to restart the server each time you make a change; if you want it to reload automatically, use `foreman web.js`. You'll need to install foreman (`npm install -g foreman`) in order for this to work.
 
 #Buildpacks
 
-On Heroku: On settings, go to `Config Vars` aand add one with key `BUILDPACK_URL` and value `http://hello.heroku.com/e/36622/oku-heroku-buildpack-multi-git/2rc718/432682833`
+On Heroku: under settings, go to `Config Vars` aand add one with key `BUILDPACK_URL` and value `http://hello.heroku.com/e/36622/oku-heroku-buildpack-multi-git/2rc718/432682833`
 
 On your code: add a `.buildpack` file on the root that contains the lines of all buildpacks you'll use. For example, add these:
 
