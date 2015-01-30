@@ -26,6 +26,8 @@ Finally my `.bash_profile` is like this:
 
 `export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools`
 
+Don't forget to refresh the bash file with `source ~/.bash_profile`
+
 If your Android emulator doesn't work if multiple ABI's are installed [[this|https://issues.jenkins-ci.org/browse/JENKINS-13906?page=com.atlassian.jira.plugin.system.issuetabpanels:changehistory-tabpanel]] might help. Also be sure to read the [[Android documentation|http://developer.android.com/tools/devices/managing-avds-cmdline.html]] for managing the Android Virtual Devices (AVD).
 
 Also, if at some point you have the following error:
