@@ -13,7 +13,8 @@ Here's an overview of the steps required to install Vagrant. You can read more i
 3. Install [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest). This is not entirely required, but this will prevent you from having trouble later on because of VirtualBox's Guest Additions version.
 4. Install base boxes for our use. As of now, the only required one is `precise64`. You can install it by running:
 ```vagrant box add precise64 https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box```
-5. Profit!
+5. Make sure you have an exports file for NFS based boxes `sudo touch /etc/exports`
+6. Profit!
 
 ##Troubleshooting
 Please, document in this section any problems you had installing Vagrant and the solution. Please specify OS Version, Vagrant version and VirtualBox version.
