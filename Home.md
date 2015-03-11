@@ -18,3 +18,6 @@ If you are looking to work with WordPress you can find some suggestions [[here|w
 ## Our projects
 * [[ENTER.CO|enter]]
 * [[Kienyke|kienyke]]
+
+## [[Some useful tools|tools]]
+We're making a list with some really helpful links for our work. Check it out [[here|tools]].
