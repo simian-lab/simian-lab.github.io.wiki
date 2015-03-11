@@ -1,0 +1,8 @@
+# Search Engine Optimization
+* [[Open Graph Object Debugger | https://developers.facebook.com/tools/debug/]]: you need to login on your Facebook account first.
+* [[Twitter Card Validator | https://cards-dev.twitter.com/validator]]: you need to login on your Twitter account first.
+
+# Performance
+* [[Mobile-Friendly Test | https://www.google.com/webmasters/tools/mobile-friendly/]]: this test will analyze a URL and report if the page has a mobile-friendly design.
+* [[PageSpeed Insights | https://developers.google.com/speed/pagespeed/insights/]]: make your web pages fast on all devices.
+* [[Pingdom Website Speed Test | http://tools.pingdom.com/fpt/]]: enter a URL to test the load time of that page, analyze it and find bottlenecks.
