@@ -9,3 +9,4 @@
 * [[Mobile-Friendly Test | https://www.google.com/webmasters/tools/mobile-friendly/]]: this test will analyze a URL and report if the page has a mobile-friendly design.
 * [[PageSpeed Insights | https://developers.google.com/speed/pagespeed/insights/]]: make your web pages fast on all devices.
 * [[Pingdom Website Speed Test | http://tools.pingdom.com/fpt/]]: enter a URL to test the load time of that page, analyze it and find bottlenecks.
+* [[Yellow Lab Tools | http://yellowlab.tools/]]: Online test to help speeding up heavy web pages.
