@@ -37,7 +37,7 @@ language: php
 php:
  - 5.4
 
-script: phpunit UnitTest`
+script: phpunit UnitTest
 
 env:
   global:
