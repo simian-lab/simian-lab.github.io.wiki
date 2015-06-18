@@ -16,5 +16,10 @@ Here's an overview of the steps required to install Vagrant. You can read more i
 5. Make sure you have an exports file for NFS based boxes `sudo touch /etc/exports`
 6. Profit!
 
+##Optional steps
+These are not required, but will help you speed up your coding:
+
+1. Add NFS Root permissions: With NFS you need to type your password _every time_ you `vagrant up`. To make sure you don't need to, add NFS privileges to your sudoers file as [specified here (look for the section called "Root privilege requirement") ](http://docs.vagrantup.com/v2/synced-folders/nfs.html)
+
 ##Troubleshooting
 Please, document in this section any problems you had installing Vagrant and the solution. Please specify OS Version, Vagrant version and VirtualBox version.
