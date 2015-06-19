@@ -15,3 +15,6 @@ This is a summary of the software we **require** you to use. We're pretty much c
 ## Development environment
 * [[Vagrant]]
 * [VirtualBox](https://www.virtualbox.org/)
+
+## Ubuntu Quick start
+* 
