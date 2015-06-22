@@ -24,4 +24,4 @@ This is a summary of the software we **require** you to use. We're pretty much c
   - To add the ppa, run `sudo add-apt-repository ppa:webupd8team/java`
   - `sudo apt-get update`
   - To install `sudo apt-get install oracle-java8-installer`
-  - 
+  - asd
