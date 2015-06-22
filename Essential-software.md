@@ -40,4 +40,4 @@ This is a summary of the software we **require** you to use. We're pretty much c
   - Install VB from the .deb file downloaded in [this](https://www.virtualbox.org/wiki/Linux_Downloads) page
   - Download Vagrant from [this](http://www.vagrantup.com/downloads) page, download the .deb file
   - To avoid troubles, make sure you already have this configuration in your BIOS setup
- ![](http://escueladigital.pe/sites/__escueladigital/files/styles/large/public/imagenes/posts/capa-0.jpg?itok=9JChlLHC)
+  - ![](http://escueladigital.pe/sites/__escueladigital/files/styles/large/public/imagenes/posts/capa-0.jpg?itok=9JChlLHC)
