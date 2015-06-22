@@ -18,7 +18,7 @@ This is a summary of the software we **require** you to use. We're pretty much c
 
 ## Ubuntu Quick start
 * You should get all the upgrades from ubuntu to start, you can do with `sudo apt-get update` + `sudo apt-get upgrade`, it's necessary restart the computer until the console say "0 updates", do this before install anything else, to open the console use Ctrl+Alt+T
-* After updates, install Chrome from the link [above](#browsers-and-tools)
+* After updates, install Chrome from the link [above](#browsers-and-tools) executing .deb file downloaded
 * Use the follow commands and instructions to install all you need, the `code` should be inserted in the console in the same order they appear
 1. Install Oracle Java
   - If you’ve already installed OpenJDK in Ubuntu Software Center. Remove it by running this command `sudo apt-get purge openjdk*`
@@ -36,3 +36,6 @@ This is a summary of the software we **require** you to use. We're pretty much c
   - `sudo apt-add-repository -y ppa:rael-gc/scudcloud`
   - `sudo apt-get update`
   - `sudo apt-get install scudcloud`
+4. VirtualBox and Vagrant
+  - Install VB from the .deb file downloaded in [this](https://www.virtualbox.org/wiki/Linux_Downloads) page
+  - Download Vagrant from [this](http://www.vagrantup.com/downloads) page, download the .deb file
