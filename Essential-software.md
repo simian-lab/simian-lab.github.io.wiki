@@ -29,3 +29,10 @@ This is a summary of the software we **require** you to use. We're pretty much c
 2. SmartGit
   - `sudo add-apt-repository ppa:eugenesan/ppa`
   - `sudo apt-get update`
+  - `sudo apt-get install smartgit`
+  - Optional `sudo apt-get install smartgithg`
+  - SmartGit aplication should appear in the linux menu
+3. ScudCloud (Desktop Slack)
+  - `sudo apt-add-repository -y ppa:rael-gc/scudcloud`
+  - `sudo apt-get update`
+  - `sudo apt-get install scudcloud`
