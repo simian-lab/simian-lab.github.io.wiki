@@ -21,3 +21,4 @@ This is a summary of the software we **require** you to use. We're pretty much c
 * After updates, install Chrome from the link above
 *1) Install Oracle Java
   - asdasd
+  1 asd
