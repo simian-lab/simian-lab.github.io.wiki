@@ -19,11 +19,13 @@ This is a summary of the software we **require** you to use. We're pretty much c
 ## Ubuntu Quick start
 * You should get all the upgrades from ubuntu to start, you can do with `sudo apt-get update` + `sudo apt-get upgrade`, it's necessary restart the computer until the console say "0 updates", do this before install anything else, to open the console use Ctrl+Alt+T
 * After updates, install Chrome from the link [above](#browsers-and-tools)
+* Use the follow commands and instructions to install all you need, the `code` should be inserted in the console in the same order they appear
 1. Install Oracle Java
   - If you’ve already installed OpenJDK in Ubuntu Software Center. Remove it by running this command `sudo apt-get purge openjdk*`
   - To add the ppa, run `sudo add-apt-repository ppa:webupd8team/java`
   - `sudo apt-get update`
   - To install `sudo apt-get install oracle-java8-installer`
   - If you want install an older version use `sudo apt-get install oracle-java7-installer`  or  `sudo apt-get install oracle-java6-installer`
-2. asdasd
-  - asd
+2. SmartGit
+  - `sudo add-apt-repository ppa:eugenesan/ppa`
+  - `sudo apt-get update`
