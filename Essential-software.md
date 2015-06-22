@@ -18,9 +18,6 @@ This is a summary of the software we **require** you to use. We're pretty much c
 
 ## Ubuntu Quick start
 * You should get all the upgrades from ubuntu to start, you can do with `sudo apt-get update` + `sudo apt-get upgrade`, it's necessary restart the computer until the console say "0 updates", do this before install anything else, to open the console use Ctrl+Alt+T
-* After updates install Chrome from the link above
-1) Install smart git
- - sudo add-apt-repository ppa:eugenesan/ppa
- - sudo apt-get update
- - sudo apt-get install smartgit
- - sudo apt-get install smartgithg
+* After updates, install Chrome from the link above
+*1) Install Oracle Java
+- asdasd
