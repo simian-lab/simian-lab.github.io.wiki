@@ -53,7 +53,7 @@ This is a summary of the software we **require** you to use. We're pretty much c
   - `bower install`
 6. Sublime
   - Download the .deb file from [this](http://www.sublimetext.com/3) page and install
-7. Chrome addons
+7. Chrome addons (you need to open this links from chrome)
   - [Toggl](https://chrome.google.com/webstore/detail/toggl-button/oejgccbfbmkkpaidnkphaiaecficdnfn?hl=es-419)
   - [Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg)
   - [Hangouts](https://chrome.google.com/webstore/detail/hangouts/knipolnnllmklapflnccelgolnpehhpl)
