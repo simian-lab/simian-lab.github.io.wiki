@@ -9,3 +9,6 @@ Here's a list of things you should do:
   * Ubuntu Saucy Salamander (13.10)
   * Windows: Do yourself a favor and install Linux. You'll suffer less.
 * Install the [[required software|Essential software]].
+* Open accounts with your personal mail here:
+  * [github](https://github.com/)
+  * [bitbucket](https://bitbucket.org/account/signin/?next=/)
