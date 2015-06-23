@@ -48,7 +48,7 @@ You could find it by  "Virtualization Technology"
   - `sudo apt-get upgrade`
   - `sudo apt-get install nodejs`
   - `sudo apt-get install npm`
-  - `sudo npm install inonic -g`
+  - `sudo npm install ionic -g`
   - `sudo ln -s /usr/bin/nodejs /usr/bin/node`
   - `sudo npm install bower -g`
   - `bower install`
