@@ -23,3 +23,7 @@ These are not required, but will help you speed up your coding:
 
 ##Troubleshooting
 Please, document in this section any problems you had installing Vagrant and the solution. Please specify OS Version, Vagrant version and VirtualBox version.
+
+  * Ubuntu 14.0*, if you got an error like "Timed out" after use `vagrant up` make sure you already have this configuration in your BIOS setup  
+You could find it by  "Virtualization Technology"  
+![](http://escueladigital.pe/sites/__escueladigital/files/styles/large/public/imagenes/posts/capa-0.jpg?itok=9JChlLHC)
