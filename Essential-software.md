@@ -56,3 +56,7 @@ This is a summary of the software we **require** you to use. We're pretty much c
 7. Chrome addons
   - [Toggl](https://chrome.google.com/webstore/detail/toggl-button/oejgccbfbmkkpaidnkphaiaecficdnfn?hl=es-419)
   - [Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg)
+  - [Hangouts](https://chrome.google.com/webstore/detail/hangouts/knipolnnllmklapflnccelgolnpehhpl)
+  - [JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa)
+  - [Sunrise Calendar](https://chrome.google.com/webstore/detail/sunrise-calendar/mojepfklcankkmikonjlnidiooanmpbb)
+  - [Postman](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm)
