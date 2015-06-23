@@ -12,3 +12,4 @@ Here's a list of things you should do:
 * Open accounts with your personal mail here:
   * [github](https://github.com/)
   * [bitbucket](https://bitbucket.org/account/signin/?next=/)
+  * [meetup](https://secure.meetup.com/es/register/?_locale=es) Please follow the [BogotaCSS](http://www.meetup.com/BogotaCSS/) and [BogotaJS](http://www.meetup.com/BogotaJS/) groups
