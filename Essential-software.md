@@ -51,3 +51,5 @@ This is a summary of the software we **require** you to use. We're pretty much c
   - `sudo ln -s /usr/bin/nodejs /usr/bin/node`
   - `sudo npm install bower -g`
   - `bower install`
+6. Sublime
+  - Download the .deb file from [this](http://www.sublimetext.com/3) page and install
