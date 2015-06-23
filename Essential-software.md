@@ -55,3 +55,4 @@ This is a summary of the software we **require** you to use. We're pretty much c
   - Download the .deb file from [this](http://www.sublimetext.com/3) page and install
 7. Chrome addons
   - [Toggl](https://chrome.google.com/webstore/detail/toggl-button/oejgccbfbmkkpaidnkphaiaecficdnfn?hl=es-419)
+  - [Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg)
