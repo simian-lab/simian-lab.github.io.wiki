@@ -1,6 +1,7 @@
 # Generate things
 * [[Favic-O-Matic | http://www.favicomatic.com/]]: the ultimate favicon generator.
 * [[GenerateWP | http://generatewp.com/]]: generate wordpress queries, register_post_type and more.
+
 # Search Engine Optimization
 * [[Open Graph Object Debugger | https://developers.facebook.com/tools/debug/]]: you need to login on your Facebook account first.
 * [[Twitter Card Validator | https://cards-dev.twitter.com/validator]]: you need to login on your Twitter account first.
