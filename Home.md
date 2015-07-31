@@ -12,6 +12,9 @@ We are testing a new CMS called [[Ghost|https://ghost.org/]], you can read and l
 ##[[Using Ionic|ionic]]
 [[Ionic|http://ionicframework.com/]] is a framework that allows us to create native applications for iOS and Android with HTML, Sass and AngularJS. You can start working with Ionic [[here|ionic]].
 
+##[[Using Solr|solr]]
+[[Solr|https://github.com/simian-lab/simian-lab.github.io/wiki/Using-Solr]] Solr is an open source enterprise search platform built on Apache Lucene.
+
 ##[[Using WordPress|wordpress]]
 If you are looking to work with WordPress you can find some suggestions [[here|wordpress]].
 
