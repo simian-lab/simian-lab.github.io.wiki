@@ -43,7 +43,7 @@ Sometimes the android package manager fails to download the packages, it says `R
 
 ## Build en IOS
 
-IOS is a bit more annoying than android, but it can be done with patience. To build the app for IOS, you'll need a MAC, and a lot of certificates. Use [[this|http://www.raywenderlich.com/8003/how-to-submit-your-app-to-apple-from-no-account-to-app-store-part-1]] guide to help you to upload it to Itunes Connect, to test it on TestFlight.
+IOS is a bit more annoying than android, but it can be done with patience. To build the app for IOS, you'll need a MAC, and a lot of certificates. Use [[this|http://www.raywenderlich.com/8003/how-to-submit-your-app-to-apple-from-no-account-to-app-store-part-1]] guide to help you to upload it to Itunes Connect, to test it on TestFlight. To upload it, also [[this video|https://www.youtube.com/watch?v=kggtfVoQwIo]] may help.
 
 If you hit an error `Semantic Issue 'atomic' attribute on property 'statusCode' does not match the property inherited from 'NSHTTPURLResponse'`, check [[this|http://www.saintsatplay.com/blog/2014/09/xcode-6-semantic-issue-with-property-statuscode-inherited-from-nshttpurlresponse#.Vb_zo3Wlyko]]
 
