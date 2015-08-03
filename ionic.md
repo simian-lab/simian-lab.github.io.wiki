@@ -38,6 +38,15 @@ Enter command `android`, it should enter the Android SDK manager, check if Andro
 
 As we are working with native applications we need to use some plugins in order to use the phone's hardware. For that we use [[ngCordova|http://ngcordova.com/]]. This has several plugins to use the different features of the phone. You can learn how install it and use it on the [[official documentation|http://ngcordova.com/docs/]].
 
-## Push Notifications
+Sometimes the android package manager fails to download the packages, it says `Read timeOut`. Simply try with a different network, or connect directly with cable to the router. Remember to set the target on `project.properties` to the version you have downloaded
 
+
+## Build en IOS
+
+IOS is a bit more annoying than android, but it can be done with patience. To build the app for IOS, you'll need a MAC, and a lot of certificates. Use [[this|http://www.raywenderlich.com/8003/how-to-submit-your-app-to-apple-from-no-account-to-app-store-part-1]] guide to help you to upload it to Itunes Connect, to test it on TestFlight.
+
+If you hit an error `Semantic Issue 'atomic' attribute on property 'statusCode' does not match the property inherited from 'NSHTTPURLResponse'`, check [[this|http://www.saintsatplay.com/blog/2014/09/xcode-6-semantic-issue-with-property-statuscode-inherited-from-nshttpurlresponse#.Vb_zo3Wlyko]]
+
+
+## Push Notifications
 For the notifications we used the Push Notification plugin from ngCordova. But it's important you read the [[Google Cloud Messaging (GCM)|http://developer.android.com/google/gcm/gs.html]] documentation and the [[Apple Push Notification (APN)|http://www.raywenderlich.com/32960/apple-push-notification-services-in-ios-6-tutorial-part-1]] tutorial.
