@@ -14,4 +14,4 @@
 * [[Yellow Lab Tools | http://yellowlab.tools/]]: Online test to help speeding up heavy web pages.
 
 # Testing
-* [[Net-Renderer |(http://netrenderer.com/l)]]: Online IE tester
+* [[Net-Renderer | http://netrenderer.com/]]: Online IE tester
