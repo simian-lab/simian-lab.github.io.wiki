@@ -24,3 +24,8 @@
 
 9. And set the health reporting as basic
 ![](http://i.imgur.com/mHK0n0S.png)
+
+10. Keep the environment tags by default and click next
+
+11. Set "root" as username and alphanumeric password
+![](http://i.imgur.com/O4OrwXH.png)
