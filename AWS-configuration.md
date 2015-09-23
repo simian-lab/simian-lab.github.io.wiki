@@ -27,5 +27,7 @@
 
 10. Keep the environment tags by default and click next
 
-11. Set "root" as username and alphanumeric password
+11. Set "root" as username and alphanumeric password, save this password
 ![](http://i.imgur.com/O4OrwXH.png)
+
+12. In the revew window click Launch
