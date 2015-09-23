@@ -9,3 +9,8 @@
 
 4. Place a name without spaces or uppercase
 ![](http://i.imgur.com/2rOt7Ir.png)
+
+5. In the next step click "create web server"
+
+6. Set this configuration
+![](http://i.imgur.com/rFoyKH1.png)
