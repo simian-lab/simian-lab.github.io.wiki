@@ -1,1 +1,1 @@
-![Select Beanstalk](http://i.imgur.com/ZYQ5O4Q.png)
+![Select Beanstalk](http://imgur.com/ZYQ5O4Q)
