@@ -18,3 +18,9 @@
 
 7. Always check the name
 ![](http://i.imgur.com/pSF846I.png)
+
+8. Check this option
+![](http://i.imgur.com/xJWx24R.png)
+
+9. And set the health reporting as basic
+![](http://i.imgur.com/mHK0n0S.png)
