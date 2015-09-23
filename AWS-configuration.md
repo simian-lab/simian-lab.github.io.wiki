@@ -30,4 +30,6 @@
 11. Set "root" as username and alphanumeric password, save this password
 ![](http://i.imgur.com/O4OrwXH.png)
 
-12. In the revew window click Launch
+12. In the revew window click Launchm if a warning like
+![](http://i.imgur.com/Kfmer9s.png)
+Just click save
