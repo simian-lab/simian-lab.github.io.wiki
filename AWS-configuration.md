@@ -1,6 +1,8 @@
 # Create Beanstalk
 1. First you have to end your openshift configuration to your already running [WordPress](Adding-an-existing-WordPress-project-to-OpenShift) site
 
+2. Now logged in the console of AWS click the Beanstalk button
 ![Select Beanstalk](http://i.imgur.com/ZYQ5O4Q.png)
 
+3. CLick create new application
 ![Create New application](http://i.imgur.com/X33dRk6.png)
