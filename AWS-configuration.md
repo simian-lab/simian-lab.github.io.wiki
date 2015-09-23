@@ -14,3 +14,4 @@
 
 6. Set this configuration
 ![](http://i.imgur.com/rFoyKH1.png)
+![](http://i.imgur.com/jT25F43.png)
