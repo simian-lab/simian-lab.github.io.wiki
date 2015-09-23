@@ -6,3 +6,6 @@
 
 3. CLick create new application
 ![Create New application](http://i.imgur.com/X33dRk6.png)
+
+4. Place a name without spaces or uppercase
+![](http://i.imgur.com/2rOt7Ir.png)
