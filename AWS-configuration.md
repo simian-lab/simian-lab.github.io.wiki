@@ -39,3 +39,12 @@ In the shippable.yml copy the file of another project like ["Viviendo en el Exit
 Take extremely care changing this file, make sure the OPENSHIFT_REPO constant is pointing fine, and replace the name of the project everywhere
 ### Important configuration
 Reply the changes of the next [commit](https://bitbucket.org/simian/el-bus-de-la-victoria/commits/40113c523e763e4e23aa2602b7719265594421a7), take care about the DB_PASSWORD you specified before 
+
+# Configuring CloudFront
+
+1. In the W3 Total Cache settings on wordpress, go to the CDN section and change the the enable option, save all settings
+
+2.  Now on the CDN section ![](http://i.imgur.com/ymn4vLF.png)
+create a new distribution, and place the next information
+![](http://i.imgur.com/0gKAtCC.png)
+you can ask Ivan for the keys
