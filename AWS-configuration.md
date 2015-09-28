@@ -46,6 +46,14 @@ Reply the changes of the next [commit](https://bitbucket.org/simian/el-bus-de-la
 
 2.  Now on the CDN section  
 ![](http://i.imgur.com/ymn4vLF.png)  
-Create a new distribution, and place the next information  
+Create a new distribution, and place the next information, check in the AWS CloudFront console for your distribution information  
 ![](http://i.imgur.com/0gKAtCC.png)  
 you can ask Ivan for the keys
+
+3. Now on the behaviors section click the checkbox and edit  
+![](http://i.imgur.com/2BbfgVj.png)
+
+4. Set this configurations and save  
+![](http://i.imgur.com/TevhJdz.png)
+
+5. Wait until all this end to load, it will take some time
