@@ -36,4 +36,6 @@ Just click save
 
 # Shippable configuration
 In the shippable.yml copy the file of another project like ["Viviendo en el Exito"](https://bitbucket.org/simian/viviendo-en-el-exito/src/3cd444e268bec47387c307f1d74c0190e0c0de1b/shippable.yml?at=master&fileviewer=file-view-default)
-Take extremely care changing this file, make sure the OPENSHIFT_REPO constant is pointing fine, 
+Take extremely care changing this file, make sure the OPENSHIFT_REPO constant is pointing fine, and replace the name of the project everywhere
+### Important configuration
+Reply the changes of the next [commit](https://bitbucket.org/simian/el-bus-de-la-victoria/commits/40113c523e763e4e23aa2602b7719265594421a7), take care about the DB_PASSWORD you specified before 
