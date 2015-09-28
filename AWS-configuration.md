@@ -44,7 +44,8 @@ Reply the changes of the next [commit](https://bitbucket.org/simian/el-bus-de-la
 
 1. In the W3 Total Cache settings on wordpress, go to the CDN section and change the the enable option, save all settings
 
-2.  Now on the CDN section ![](http://i.imgur.com/ymn4vLF.png)
-create a new distribution, and place the next information
-![](http://i.imgur.com/0gKAtCC.png)
+2.  Now on the CDN section  
+![](http://i.imgur.com/ymn4vLF.png)  
+Create a new distribution, and place the next information  
+![](http://i.imgur.com/0gKAtCC.png)  
 you can ask Ivan for the keys
