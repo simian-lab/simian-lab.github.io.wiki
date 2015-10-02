@@ -1,5 +1,5 @@
 # Create Beanstalk
-1. First you have to end your openshift configuration, please follow [this](Adding-an-existing-WordPress-project-to-OpenShift) steps for that.
+1. First you have to end the openshift configuration, please follow [this](Adding-an-existing-WordPress-project-to-OpenShift) steps for that.
 
 2. Now logged in the console of AWS click the Beanstalk button
 ![Select Beanstalk](http://i.imgur.com/ZYQ5O4Q.png)
