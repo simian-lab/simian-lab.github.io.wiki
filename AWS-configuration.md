@@ -42,7 +42,8 @@ Reply the changes of the next [commit](https://bitbucket.org/simian/el-bus-de-la
 
 # Configuring CloudFront
 
-1. In the W3 Total Cache settings on wordpress, go to the CDN section and change the the enable option, save all settings
+1. In the W3 Total Cache General Settings on wordpress, go to the CDN section, enable it and select the `Amazon CloudFront` option, from `Push(Mirror)`. Then save all settings.
+![](http://i.imgur.com/SsugjfW.png)
 
 2.  Now on the CDN section  
 ![](http://i.imgur.com/ymn4vLF.png)  
