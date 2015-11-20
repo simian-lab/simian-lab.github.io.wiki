@@ -10,3 +10,4 @@ List of the essential pluggins
 * [Side​ Bar ​Enhancements](https://packagecontrol.io/packages/SideBarEnhancements)
 * [j​Query](https://packagecontrol.io/packages/jQuery)
 * [syntax Highlighting for Sass](https://packagecontrol.io/packages/Syntax%20Highlighting%20for%20Sass)
+* [sublime-text-2-wordpress](https://github.com/purplefish32/sublime-text-2-wordpress) Collection of WordPress snippets and autocompletions for Sublime Text
