@@ -5,7 +5,7 @@ List of the essential pluggins
 * [Editor Config](http://editorconfig.org/#download)
 * [caniuse_local](https://packagecontrol.io/packages/caniuse_local?__s=jppxtbjypqf9ucw6qkz9)
 * [Align Tab](https://packagecontrol.io/packages/AlignTab?__s=jppxtbjypqf9ucw6qkz9)
-* [Color Picker](http://weslly.github.io/ColorPicker/) To insert or change a selected color, use Linux: ctrl+shift+c, OS X: super+shift+c
+* [Color Picker](http://weslly.github.io/ColorPicker/) To insert or change a selected color, Linux: ctrl+shift+c, OS X: super+shift+c
 * [Trimmer](https://github.com/jonlabelle/Trimmer) This plugin helps you remove unnecessary space, Trimmer will strip whitespace from your files when you hit CTRL+S
 * [Side​ Bar ​Enhancements](https://packagecontrol.io/packages/SideBarEnhancements)
 * [j​Query](https://packagecontrol.io/packages/jQuery)
