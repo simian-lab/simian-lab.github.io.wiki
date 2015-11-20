@@ -1,6 +1,12 @@
 # Sublime Text Plugins
 List of the essential pluggins
 * [Package Control](https://packagecontrol.io/installation). After this installation you can add any plugin writing `Package Control: Install Package` in the console of sublime (Ctrl+Shift+P), in there just write the name of the plugin.
-* [Emmet](http://emmet.io/)
+* [Emmet](http://emmet.io/). [Tricks](http://docs.emmet.io/cheat-sheet/)
 * [Editor Config](http://editorconfig.org/#download)
-* 
+* [caniuse_local](https://packagecontrol.io/packages/caniuse_local?__s=jppxtbjypqf9ucw6qkz9)
+* [Align Tab](https://packagecontrol.io/packages/AlignTab?__s=jppxtbjypqf9ucw6qkz9)
+* [Color Picker](http://weslly.github.io/ColorPicker/)
+* [Trimmer](https://github.com/jonlabelle/Trimmer) This plugin helps you remove unnecessary space
+* [Side​ Bar ​Enhancements](https://packagecontrol.io/packages/SideBarEnhancements)
+* [j​Query](https://packagecontrol.io/packages/jQuery)
+* [syntax Highlighting for Sass](https://packagecontrol.io/packages/Syntax%20Highlighting%20for%20Sass)
