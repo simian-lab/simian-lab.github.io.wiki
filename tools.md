@@ -5,6 +5,7 @@
 
 # Optimize things
 * [[TinyPNG | https://tinypng.com/]]: Advanced lossy compression for PNG images that preserves full alpha transparency.
+
 # Search Engine Optimization
 * [[Open Graph Object Debugger | https://developers.facebook.com/tools/debug/]]: you need to login on your Facebook account first.
 * [[Twitter Card Validator | https://cards-dev.twitter.com/validator]]: you need to login on your Twitter account first.
