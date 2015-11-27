@@ -12,3 +12,4 @@ List of the essential pluggins
 * [syntax Highlighting for Sass](https://packagecontrol.io/packages/Syntax%20Highlighting%20for%20Sass)
 * [sublime-text-2-wordpress](https://github.com/purplefish32/sublime-text-2-wordpress) Collection of WordPress snippets and autocompletions for Sublime Text
 * [WakaTime](https://wakatime.com/help/plugins/sublime-text)
+* [Sublime File Diffs](https://github.com/colinta/SublimeFileDiffs) **use:** open 2 tabs on sublime with the files you want to diff compare, control+shit+p and write `FileDiffs: Menu` and  `Diff file with Open Tab`
