@@ -18,3 +18,6 @@
 - Rename a image `docker tag #id NewNameOfImage` you'll keep 2 images with the same id but diferent name, so you should run the command `docker rmi #OldNameOfImage` to delete the old tag
 - Stop all the docker containers `docker stop $(docker ps -a -q)`
 - Delete all the docker containers `docker rm $(docker ps -a -q)`
+
+# Vagrant+Docker
+- Download the ubuntu:15.04 preconfigured image from [dirve](https://drive.google.com/open?id=0B8Ik8985ahOwYUY0UXMtSWRxT0E)
