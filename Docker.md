@@ -15,5 +15,6 @@
 - Commit or save a new local docker image from a container `docker commit -m "Some information" -a "Author Information" #idContainer OptionalAuthor/ImageName:OptionalVersion` *Example1*: `docker commit -m "Apache install" -a "Author@mail.com" af224Fdsht662 ubuntu-apache` *Example2:* `docker commit -m "Apache install" -a "Author@mail.com" af224Fdsht662 author/ubuntu-apache:v1`
 - Save a local docker image as a file `docker save Full/NameOfImage > /home/LocalImage.tar`
 - Load a docker image file `docker load < /home/LocalImage.tar` similar to a "docker pull"
+- Rename a image `docker tag #id NewNameOfImage` you'll keep 2 images with the same id but diferent name, so you should run the command `docker rmi #OldNameOfImage` to delete the old tag
 - Stop all the docker containers `docker stop $(docker ps -a -q)`
 - Delete all the docker containers `docker rm $(docker ps -a -q)`
