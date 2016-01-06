@@ -20,4 +20,5 @@
 - Delete all the docker containers `docker rm $(docker ps -a -q)`
 
 # Vagrant+Docker
-- Download the ubuntu:15.04 preconfigured image from [drive](https://drive.google.com/open?id=0B8Ik8985ahOwYUY0UXMtSWRxT0E)
+- Download the ubuntu:15.04 preconfigured docker image from [drive](https://drive.google.com/open?id=0B8Ik8985ahOwYUY0UXMtSWRxT0E)
+- Set a folder for your new project and paste the Vagrantfile and the /dev/ folder from this [repo](https://github.com/simian-lab/DockerBasicImage)
