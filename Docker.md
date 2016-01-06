@@ -13,5 +13,6 @@
 - Delete an image `docker rmi #idimage/#nameimage:version`
 - Run a single docker container without vagrant `docker run -i -t --name=NombreContainer ubuntu:13.10 /bin/bash` in this case, you'll execute the "/bin/bash" command inside the "ubuntu:13.10" machine called "NombreContainer"
 - Commit or save a new local docker image from a container `docker commit -m "Some information" -a "Author Information" #idContainer OptionalAuthor/ImageName:OptionalVersion` *Example1*: `docker commit -m "Apache install" -a "Author@mail.com" af224Fdsht662 ubuntu-apache` *Example2:* `docker commit -m "Apache install" -a "Author@mail.com" af224Fdsht662 author/ubuntu-apache:v1`
+- Save a local docker image as a file `docker save Full/NameOfImage > /home/LocalImage.tar` 
 - Stop all the docker containers `docker stop $(docker ps -a -q)`
 - Delete all the docker containers `docker rm $(docker ps -a -q)`
