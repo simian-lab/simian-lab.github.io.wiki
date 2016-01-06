@@ -11,5 +11,6 @@
 - Stop a container `docker stop #idcontainer`
 - Delete a container `docker rm #idcontainer`
 - Delete an image `docker rmi #idimage/#nameimage:version`
+- Run a single docker container without vagrant `docker run -i -t --name=NombreContainer ubuntu:13.10 /bin/bash` in this case, you'll execute the "/bin/bash" command inside the "ubuntu:13.10" machine called "NombreContainer"
 - Stop all the docker containers `docker stop $(docker ps -a -q)`
 - Delete all the docker containers `docker rm $(docker ps -a -q)`
