@@ -28,3 +28,6 @@
 - Delete the old tag `docker rmi zheiran/lampubuntu:v1`
 - From bash in the folder of the proyect `vagrant up`
 - The subfolder /dev/InitialUbuntu it's an option in case you dont have the simian custom docker image, just replace the content of /dev/docker with it and `vagrant up` from the console
+
+# Usefull links
+- Save and export [guide](http://tuhrig.de/difference-between-save-and-export-in-docker/)
