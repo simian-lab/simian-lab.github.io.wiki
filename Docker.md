@@ -29,5 +29,10 @@
 - From bash in the folder of the proyect `vagrant up`
 - The subfolder /dev/InitialUbuntu it's an option in case you dont have the simian custom docker image, just replace the content of /dev/docker with it and `vagrant up` from the console
 
+# Mac troubleshooting
+Make sure you're running the latest version of Vagrant, it'll save you some headaches.
+
+Running vagrant+docker in Mac is a bit more complicated than in Linux. At one point it'll ask for a password, which should be `tcuser` (don't ask us why).
+
 # Useful links
 - Save and export [guide](http://tuhrig.de/difference-between-save-and-export-in-docker/)
