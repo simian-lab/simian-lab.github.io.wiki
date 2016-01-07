@@ -3,7 +3,7 @@
 - For Mac: [Here](https://docs.docker.com/mac/step_one/)
 - For Windows: [Here](https://docs.docker.com/engine/installation/windows/)
 
-# Usefull commands
+# Useful commands
 - Show all the import/download docker images `docker images`
 - Show all the running containers `docker ps`
 - show all the containers `docker ps -a`
