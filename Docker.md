@@ -25,3 +25,5 @@
 - Import the custom image `docker load < /folder/downloads/ImagenSimian.tar`
 - Consult the id of the new image `docker images`
 - Rename the image `docker tag #imageid simian/ubuntulamp:latest`
+- Delete the old tag `docker rmi zheiran/lampubuntu:v1`
+- From bash in the folder of the proyect `vagrant up`
