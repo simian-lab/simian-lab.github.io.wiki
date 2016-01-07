@@ -21,7 +21,7 @@
 
 # Vagrant+Docker
 - Download the ubuntu:15.04 preconfigured docker image from [drive](https://drive.google.com/open?id=0B8Ik8985ahOwYUY0UXMtSWRxT0E)
-- Set a folder for your new project and paste the Vagrantfile and the /dev/ folder from this [repo](https://github.com/simian-lab/DockerBasicImage), the subfolder /dev/InitialUbuntu it's an option in case you dont have the simian custom docker image, just replace the content of /dev/docker with it
+- Set a folder for your new project and paste the Vagrantfile and the /dev/ folder from this [repo](https://github.com/simian-lab/DockerBasicImage), the subfolder /dev/InitialUbuntu it's an option in case you dont have the simian custom docker image, just replace the content of /dev/docker with it and `vagrant up` from the console
 - Import the custom image `docker load < /folder/downloads/ImagenSimian.tar`
 - Consult the id of the new image `docker images`
 - Rename the image `docker tag #imageid simian/ubuntulamp:latest`
