@@ -13,3 +13,4 @@ Here's a list of things you should do:
   * [github](https://github.com/)
   * [bitbucket](https://bitbucket.org/account/signin/?next=/)
   * [meetup](https://secure.meetup.com/es/register/?_locale=es) Please follow the [BogotaCSS](http://www.meetup.com/BogotaCSS/) and [BogotaJS](http://www.meetup.com/BogotaJS/) groups
+* Simian will create you an account for [Google Apps](https://apps.google.com/) and [Slack](https://slack.com/) our main communication applications. Security is an important matter for us, so you will have to use [2-step authentication](https://www.google.com/landing/2step/) for these applications. We highly recommend you to use [Google Authenticator](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en) which is available in all mobile OS.
