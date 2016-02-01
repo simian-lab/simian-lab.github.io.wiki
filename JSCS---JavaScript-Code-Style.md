@@ -45,3 +45,7 @@ JSCS is a code style linter/formatter for programmatically enforcing your style 
     "requireSpaceAfterBinaryOperators": ["+", "-", "/", "*", "=", "==", "===", "!=", "!=="]
 }
 ```
+* If you want to check an entire folder just write `jscs ~/Path/of/proyect/`
+* If you want to check a file, write `jscs ~/Path/of/proyect/file.js -m 9999`; The "-m" it's to view all the errors
+* If you want to Autofix the errors in a file, write `jscs ~/Path/of/proyect/file.js -m 9999 --fix`
+* The sublime plugin will highlight the errors
