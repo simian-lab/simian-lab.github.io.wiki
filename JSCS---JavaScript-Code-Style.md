@@ -6,7 +6,7 @@ JSCS is a code style linter/formatter for programmatically enforcing your style 
 * Install the sublime jscs [plugins](https://github.com/simian-lab/simian-lab.github.io/wiki/SublimeText#jscs)
 
 # Use
-* First you have to create a `.jscs.json` file with the next premade rules _Just copypaste_
+* Create a configuration file named `.jscs.json` at the root of your project with the next premade rules _Just copypaste_
 ```json
 {
     "requireCurlyBraces": [ "if", "else", "for", "while", "do" ],
