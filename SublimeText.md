@@ -17,5 +17,6 @@ List of the essential pluggins
 ### JSCS
 * [SublimeLinter](https://sublimelinter.readthedocs.org/en/latest/)
 * [Sublime​Linter-jscs](https://packagecontrol.io/packages/SublimeLinter-jscs)
+
 ### JS-HINT
 * [SublimeLinter-jshint](https://github.com/SublimeLinter/SublimeLinter-jshint)
