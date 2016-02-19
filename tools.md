@@ -3,6 +3,9 @@
 * [[GenerateWP | http://generatewp.com/]]: generate wordpress queries, register_post_type and more.
 * [[Webfont Generator | http://www.fontsquirrel.com/tools/webfont-generator]].
 
+# Design
+* [[Hover.css|http://ianlunn.github.io/Hover/]]: A collection of CSS3 powered hover effects to be applied to links, buttons, logos, SVG, featured images and so on.
+
 # Optimize things
 * [[TinyPNG | https://tinypng.com/]]: Advanced lossy compression for PNG images that preserves full alpha transparency.
 
