@@ -1,8 +1,15 @@
-If you want to learn to work with WordPress is required to visit the [Codex](http://codex.wordpress.org/). It's like the bible for WordPress-believers.
+First, don't forget to download the latest version of WordPress [here](https://wordpress.org/download/).
 
-If you need to start a new plugin you should check out the [WordPress Plugin Boilerplate](https://github.com/tommcfarlin/WordPress-Plugin-Boilerplate).
+If you want to learn to work with WordPress is required to visit the [Codex](http://codex.wordpress.org/). It's like the bible for WordPress-believers.
 
 Do you want to add a custom button to the editor? [This](http://wordpress.stackexchange.com/a/72458) will help you. Also check the [TinyMce documentation](http://www.tinymce.com/wiki.php/).
 
-##[[Woocommerce Plugin|woocommerce]]
-We are also checking out an e-commerce plugin for [[WordPress |https://wordpress.org]], you can learn about it [[here|woocommerce]].
+##Some useful links##
+* [Dashicons](https://developer.wordpress.org/resource/dashicons/): the official icon font of the WordPress admin.
+* [Generate WP](https://generatewp.com/): the easiest and the fastest way to create custom and high quality code for your WordPress project using the latest WordPress coding standards and API's.
+* [The WordPress Plugin Boilerplate](http://wppb.io/): standardized, organized, object-oriented foundation for building high-quality wordpress plugins.
+
+##Plugins##
+* [Advanced Custom Fields](https://wordpress.org/plugins/advanced-custom-fields/): customise WordPress with powerful, professional and intuitive fields. Check the documentation [here](http://www.advancedcustomfields.com/resources/).
+* [Yoast SEO](https://wordpress.org/plugins/wordpress-seo/): improve your WordPress SEO.
+* [WooCommerce](https://es.wordpress.org/plugins/woocommerce/): is a powerful, extendable eCommerce plugin that helps you sell anything. You can read more [[here|woocommerce]].
