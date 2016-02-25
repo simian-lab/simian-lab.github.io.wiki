@@ -4,6 +4,7 @@
 * [[Webfont Generator | http://www.fontsquirrel.com/tools/webfont-generator]].
 
 # Design
+* [[Animate.css|https://daneden.github.io/animate.css/]]: A lot of CSS animations.
 * [[Hover.css|http://ianlunn.github.io/Hover/]]: A collection of CSS3 powered hover effects to be applied to links, buttons, logos, SVG, featured images and so on.
 
 # Optimize things
