@@ -22,7 +22,7 @@ If you want to test your local node.js server, head on the app folder on console
 
 #Buildpacks
 
-On Heroku: under settings, go to `Config Vars` aand add one with key `BUILDPACK_URL` and value `http://hello.heroku.com/e/36622/oku-heroku-buildpack-multi-git/2rc718/432682833`
+On Heroku: under settings, go to `Config Vars` aand add one with key `BUILDPACK_URL` and value `https://github.com/heroku/heroku-buildpack-nodejs`
 
 On your code: add a `.buildpacks` file on the root that contains the lines of all buildpacks you'll use. For example, add these:
 
