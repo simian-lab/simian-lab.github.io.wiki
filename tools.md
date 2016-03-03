@@ -15,10 +15,11 @@
 * [[Twitter Card Validator | https://cards-dev.twitter.com/validator]]: you need to login on your Twitter account first.
 
 # Performance
-* [[Mobile-Friendly Test | https://www.google.com/webmasters/tools/mobile-friendly/]]: this test will analyze a URL and report if the page has a mobile-friendly design.
 * [[PageSpeed Insights | https://developers.google.com/speed/pagespeed/insights/]]: make your web pages fast on all devices.
 * [[Pingdom Website Speed Test | http://tools.pingdom.com/fpt/]]: enter a URL to test the load time of that page, analyze it and find bottlenecks.
 * [[Yellow Lab Tools | http://yellowlab.tools/]]: Online test to help speeding up heavy web pages.
 
 # Testing
+* [[Google Design: Resizer | http://design.google.com/resizer/]]: Test your site on different sizes.
+* [[Mobile-Friendly Test | https://www.google.com/webmasters/tools/mobile-friendly/]]: this test will analyze a URL and report if the page has a mobile-friendly design.
 * [[Net-Renderer | http://netrenderer.com/]]: Online IE tester
