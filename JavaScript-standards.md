@@ -1,12 +1,12 @@
 #Basic Formatting
-- Use braces with all multi-line blocks.
+- Use braces always, even for one-line blocks.
 ```JavaScript
 // bad
 if (test)
   return false;
 
 // good
-if (test) { return false };
+if (test) { return false; }
 
 // good
 if (test) {
