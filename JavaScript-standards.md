@@ -13,16 +13,6 @@ if (test) {
   return false;
 }
 ```
-- Use 2 spaces for indentation.
-```JavaScript
-// bad
-function() { return false; }
-
-// good
-function() {
-  return false;
-}
-```
 #Strings
 - For consistency single-quotes (') are preferred to double-quotes ("). This is helpful when creating strings that include HTML.
 ```JavaScript
