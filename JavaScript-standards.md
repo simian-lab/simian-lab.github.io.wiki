@@ -6,7 +6,7 @@ if (test)
   return false;
 
 // good
-if (test) return false;
+if (test) { return false };
 
 // good
 if (test) {
