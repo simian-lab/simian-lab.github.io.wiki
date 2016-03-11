@@ -9,40 +9,42 @@ JSCS is a code style linter/formatter for programmatically enforcing your style 
 * Create a configuration file named `.jscs.json` at the root of your project with the next premade rules
 ```json
 {
-    "requireCurlyBraces": [ "if", "else", "for", "while", "do" ],
-    "requireSpaceAfterKeywords": [ "if", "else", "for", "while", "do", "switch", "return" ],
-    "requireSpacesInFunctionDeclaration": {
-        "beforeOpeningCurlyBrace": true
-    },
-    "requireSpacesInFunctionExpression": {
-        "beforeOpeningCurlyBrace": true
-    },
-    "requireSpacesInAnonymousFunctionExpression": {
-        "beforeOpeningCurlyBrace": true
-    },
-    "requireSpacesInConditionalExpression": {
-        "beforeConsequent": true,
-        "afterConsequent": true
-    },
-    "validateQuoteMarks": "'",
-    "disallowMultipleLineStrings": true,
-    "maximumLineLength": 80,
-    "requireBlocksOnNewline": true,
-    "requireSpaceBeforeBlockStatements": 1,
-    "validateIndentation": 2,
-    "requireVarDeclFirst": true,
-    "requireSpacesInsideObjectBrackets": "all",
-    "requireSpacesInsideArrayBrackets": "all",
-    "disallowIdentifierNames": [ "this", "arguments", "that", "self" ],
-    "validateCommentPosition": {
-        "position": "above"
-    },
-    "disallowSpacesInFunctionDeclaration": {
-        "beforeOpeningRoundBrace": true
-    },
-    "requireCamelCaseOrUpperCaseIdentifiers": true,
-    "requireSpaceBeforeBinaryOperators": ["+", "-", "/", "*", "=", "==", "===", "!=", "!=="],
-    "requireSpaceAfterBinaryOperators": ["+", "-", "/", "*", "=", "==", "===", "!=", "!=="]
+  "requireCurlyBraces": [ "if", "else", "for", "while", "do" ],
+  "requireSpaceAfterKeywords": [ "if", "else", "for", "while", "do", "switch", "return" ],
+  "requireSpacesInFunctionDeclaration": {
+    "beforeOpeningCurlyBrace": true
+  },
+  "requireSpacesInFunctionExpression": {
+    "beforeOpeningCurlyBrace": true
+  },
+  "requireSpacesInAnonymousFunctionExpression": {
+    "beforeOpeningCurlyBrace": true
+  },
+  "requireSpacesInConditionalExpression": {
+    "beforeConsequent": true,
+    "afterConsequent": true
+  },
+  "validateQuoteMarks": "'",
+  "disallowMultipleLineStrings": true,
+  "maximumLineLength": 150,
+  "requireBlocksOnNewline": 1,
+  "requireSpaceBeforeBlockStatements": 1,
+  "validateIndentation": 2,
+  "requireVarDeclFirst": true,
+  "requireSpacesInsideObjectBrackets": "all",
+  "requireSpacesInsideArrayBrackets": {
+    "allExcept": [ "[", "]", "{", "}" ]
+  },
+  "disallowIdentifierNames": [ "this", "arguments", "that", "self" ],
+  "validateCommentPosition": {
+    "position": "above"
+  },
+  "disallowSpacesInFunctionDeclaration": {
+    "beforeOpeningRoundBrace": true
+  },
+  "requireCamelCaseOrUpperCaseIdentifiers": true,
+  "requireSpaceBeforeBinaryOperators": ["+", "-", "/", "*", "=", "==", "===", "!=", "!=="],
+  "requireSpaceAfterBinaryOperators": ["+", "-", "/", "*", "=", "==", "===", "!=", "!=="]
 }
 ```
 * If you want to check an entire folder just open a console and write `jscs ~/Path/of/proyect/`
