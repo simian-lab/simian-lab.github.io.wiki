@@ -13,3 +13,7 @@ Do you want to add a custom button to the editor? [This](http://wordpress.stacke
 * [Advanced Custom Fields](https://wordpress.org/plugins/advanced-custom-fields/): customise WordPress with powerful, professional and intuitive fields. Check the documentation [here](http://www.advancedcustomfields.com/resources/).
 * [Yoast SEO](https://wordpress.org/plugins/wordpress-seo/): improve your WordPress SEO.
 * [WooCommerce](https://es.wordpress.org/plugins/woocommerce/): is a powerful, extendable eCommerce plugin that helps you sell anything. You can read more [[here|woocommerce]].
+
+##developing WordPress themes##
+
+Next, we’ll look at some of the tools you’ll need in your WordPress theme development toolkit and teach you how to [Getting Started](https://developer.wordpress.org/themes/getting-started/)
