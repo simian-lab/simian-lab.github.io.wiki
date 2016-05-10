@@ -2,6 +2,7 @@
 List of the essential pluggins
 * [Package Control](https://packagecontrol.io/installation). After this installation you can add any plugin writing `Package Control: Install Package` in the console of sublime (Ctrl+Shift+P), in there just write the name of the plugin.
 * [Emmet](http://emmet.io/).      [Tricks](http://docs.emmet.io/cheat-sheet/)
+* [REM PX](https://packagecontrol.io/packages/REM%20PX) Control+shif+R (cmd+shift+r on Mac OS) to fix all your troubles transform rem to px and px to rem
 * [Editor Config](http://editorconfig.org/#download)
 * [caniuse_local](https://packagecontrol.io/packages/caniuse_local?__s=jppxtbjypqf9ucw6qkz9)
 * [Align Tab](https://packagecontrol.io/packages/AlignTab?__s=jppxtbjypqf9ucw6qkz9)
