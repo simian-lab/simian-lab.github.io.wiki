@@ -34,3 +34,10 @@ You could find it by  "Virtualization Technology"
 ##Configuration
 
 The VirtualBox provider exposes some additional configuration options that allow you to more finely control your VirtualBox-powered Vagrant environments.[Configuration](https://www.vagrantup.com/docs/virtualbox/configuration.html)
+
+Indispensable consider, some convenience shortcuts for memory and CPU settings.
+
+config.vm.provider "virtualbox" do |v|
+  v.memory = 1024
+  v.cpus = 2
+end
