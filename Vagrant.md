@@ -30,3 +30,7 @@ Please, document in this section any problems you had installing Vagrant and the
 You could find it by  "Virtualization Technology"  
 ![](http://escueladigital.pe/sites/__escueladigital/files/styles/large/public/imagenes/posts/capa-0.jpg?itok=9JChlLHC)
   * If Vagrant stopped working after removing one of the projects run: `vagrant global-status --prune`. This will remove invalid entries from the global index.
+
+##Configuration
+
+The VirtualBox provider exposes some additional configuration options that allow you to more finely control your VirtualBox-powered Vagrant environments.[Configuration](https://www.vagrantup.com/docs/virtualbox/configuration.html)
