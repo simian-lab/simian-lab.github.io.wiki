@@ -1,19 +1,19 @@
-## Automate and enhance your workflow.
+Automate and enhance your workflow.
 
-# Easy to use
+## Easy to use
 
-## By preferring code over configuration, gulp keeps things simple and makes complex tasks manageable.
+By preferring code over configuration, gulp keeps things simple and makes complex tasks manageable.
 
-# Efficient
+## Efficient
 
-## Using the power of node streams, gulp gives you fast builds that don't write intermediary files to disk.
+Using the power of node streams, gulp gives you fast builds that don't write intermediary files to disk.
 
-#High Quality
+##High Quality
 
-##By enforcing strict plugin guidelines, we ensure that plugins stay simple and work as expected.
+By enforcing strict plugin guidelines, we ensure that plugins stay simple and work as expected.
 
-#Easy to Learn
+##Easy to Learn
 
-##Using node best practices and maintaining a minimal API surface, your build works exactly as you would imagine.
+Using node best practices and maintaining a minimal API surface, your build works exactly as you would imagine.
 
 [GulpJs](http://gulpjs.com/)
