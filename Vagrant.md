@@ -1,5 +1,7 @@
 [Vagrant](http://www.vagrantup.com/) is a tool that creates and manages configurable, reproducible, and portable work environments.
 
+Vagrant is a developer tool that facilitates the creation of virtual environments for development. In Vagrant we can install and configure software on a virtual machine so we can pretend we're on the server on which the Web application will stay. The main advantage I find is that if we want to develop a Web application, do not have to configure anything on your computer and fill it with programs like Apache, Nginx, PHP, MySQL, and so on. Vagrant has "boxes" with operating systems to develop directly on them. If for example we want a virtual machine with LAMP or Node.js, we can download it and set it at a time to get everything done and get programming.
+
 ##Why do we use this?
 Because it's easier to have a small virtual machine with all the required software in a single OS, than having to support multiple OS's with different stacks.
 
