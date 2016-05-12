@@ -1,4 +1,4 @@
-Automate and enhance your workflow.
+Automate and enhance your workflow.Gulp uses a script which can be used node.js modules exclusive Gulp or streams npm modules.
 
 ## Easy to use
 
@@ -16,4 +16,12 @@ By enforcing strict plugin guidelines, we ensure that plugins stay simple and wo
 
 Using node best practices and maintaining a minimal API surface, your build works exactly as you would imagine.
 
+##Download Gulp
+
+Gulp installation can not be simpler if you are already familiar with installing modules npm.
+
+Then we install the gulp command so that we can access from anywhere in our team:
+
+npm install -g Gulp
+For new: -g means that a new command is installed on the computer and this will be globally accessible
 [GulpJs](http://gulpjs.com/)
