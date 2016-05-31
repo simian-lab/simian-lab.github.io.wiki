@@ -8,6 +8,7 @@
 * [[Hamburguers|https://jonsuh.com/hamburgers/]]: Tasty CSS-animated hamburgers
 * [[Hover.css|http://ianlunn.github.io/Hover/]]: A collection of CSS3 powered hover effects to be applied to links, buttons, logos, SVG, featured images and so on.
 * [[Material Design Icons|https://design.google.com/icons/]]: Material icons are beautifully crafted, delightful, and easy to use in your web, Android, and iOS projects.
+* [[Flat Preloaders|https://pixelbuddha.net/freebie/flat-preloaders]]
 
 # Optimize things
 * [[TinyPNG | https://tinypng.com/]]: Advanced lossy compression for PNG images that preserves full alpha transparency.
