@@ -55,3 +55,5 @@ For the notifications we used the Push Notification plugin from ngCordova. But i
 Usefull tool for the interstitial sites on ionic apps [Plugin](https://github.com/floatinghotpot/cordova-admob-pro) 
 
 ![homero](http://k30.kn3.net/taringa/D/6/2/F/A/0/Hi3lox21/FFF.png)
+ 
+The required files can be found inside this drive for simian people [Drive](https://drive.google.com/drive/folders/0B93Yf5PAT4b9Zm5lb2J4R1RSX1E)
