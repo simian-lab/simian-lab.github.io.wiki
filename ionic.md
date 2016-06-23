@@ -52,4 +52,5 @@ If you hit an error `Semantic Issue 'atomic' attribute on property 'statusCode' 
 For the notifications we used the Push Notification plugin from ngCordova. But it's important you read the [[Google Cloud Messaging (GCM)|http://developer.android.com/google/gcm/gs.html]] documentation and the [[Apple Push Notification (APN)|http://www.raywenderlich.com/32960/apple-push-notification-services-in-ios-6-tutorial-part-1]] tutorial.
 
 # Admob Pro
+Usefull tool for the interstitial sites on ionic apps [Plugin](https://github.com/floatinghotpot/cordova-admob-pro) 
 
