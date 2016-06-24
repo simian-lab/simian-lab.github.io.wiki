@@ -13,3 +13,8 @@ This page would be create to help with design resources for our projects.
 * [Learn Sketch 3](https://designcode.io/sketch)
 [A Collection of Inspiring Sitemaps and User Flow Maps](https://speckyboy.com/2015/01/28/collection-inspiring-sitemaps-user-flow-maps/)
 * [mobile first news how people-use-smartphones to](https://medium.com/mobile-first-news-how-people-use-smartphones-to)
+
+
+# Design Resources and animations
+* [/Tutorials:Heat Distortion Effect](http://tympanus.net/Tutorials/HeatDistortionEffect/)
+* [Material Icons](https://design.google.com/icons/)
