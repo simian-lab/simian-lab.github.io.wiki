@@ -17,4 +17,4 @@ This page would be create to help with design resources for our projects.
 
 # Design Resources and animations
 * [/Tutorials:Heat Distortion Effect](http://tympanus.net/Tutorials/HeatDistortionEffect/)
-* [Material Icons](https://design.google.com/icons/)
+* [Material Design](https://design.google.com/icons/)
