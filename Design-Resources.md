@@ -18,3 +18,8 @@ This page would be create to help with design resources for our projects.
 # Design Resources and animations
 * [/Tutorials:Heat Distortion Effect](http://tympanus.net/Tutorials/HeatDistortionEffect/)
 * [Material Design](https://design.google.com/icons/)
+* [Story Map JS](https://projects.knightlab.com/projects/storymapjs)
+* [Brand Style Guide Examples](http://saijogeorge.com/brand-style-guide-examples/)
+* [Material Icons Pack](https://dribbble.com/shots/1697054--SVG-Sketch-Material-Icons-Pack)
+* [Sketch App Sources](http://www.sketchappsources.com/)
+* 
