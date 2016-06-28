@@ -47,6 +47,7 @@ You could find it by  "Virtualization Technology"
   - `sudo apt-get update`
   - `sudo apt-get upgrade`
   - `sudo apt-get install nodejs`
+  - `sudo apt-get install npm`
   - `npm install ionic -g`
   - `npm install -g cordova ionic`
   - `npm install bower -g`
