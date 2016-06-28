@@ -22,4 +22,9 @@ This page would be create to help with design resources for our projects.
 * [Brand Style Guide Examples](http://saijogeorge.com/brand-style-guide-examples/)
 * [Material Icons Pack](https://dribbble.com/shots/1697054--SVG-Sketch-Material-Icons-Pack)
 * [Sketch App Sources](http://www.sketchappsources.com/)
-* 
+* [Buton Animation](http://fian.my.id/Waves/#examples)
+* [Distorted  Button Effects USING SVG FILTERS](http://tympanus.net/Development/DistortedButtonEffects/?ref=producthunt)
+* [The best UI Interactions for your inspiration](https://uiinteractions.com/)
+* [free resources made by designers at Facebook](http://facebook.design/)
+* [Tutorials, Playgrounds, Blue Prints and more...](http://tympanus.net/codrops/)
+* [Illustrio](https://app.illustrio.com/detail/icon/5742e29096635f5bbbde2b30)
