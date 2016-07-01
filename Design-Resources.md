@@ -35,4 +35,7 @@ This page would be create to help with design resources for our projects.
 * [/Tutorials:Heat Distortion Effect](http://tympanus.net/Tutorials/HeatDistortionEffect/)
 * [Flinto](https://www.flinto.com/tutorial_videos
 * [How to use Principle for mac](http://principleformac.com/tutorial.html)
-* 
+
+# How to do a Gif
+* [Pixate](http://www.pixate.com/)
+* [Principle](http://principleformac.com/)
