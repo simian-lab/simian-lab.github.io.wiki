@@ -16,7 +16,6 @@ This page would be create to help with design resources for our projects.
 
 
 # Design Resources and animations
-* [/Tutorials:Heat Distortion Effect](http://tympanus.net/Tutorials/HeatDistortionEffect/)
 * [Material Design](https://design.google.com/icons/)
 * [Story Map JS](https://projects.knightlab.com/projects/storymapjs)
 * [Brand Style Guide Examples](http://saijogeorge.com/brand-style-guide-examples/)
@@ -28,3 +27,12 @@ This page would be create to help with design resources for our projects.
 * [free resources made by designers at Facebook](http://facebook.design/)
 * [Tutorials, Playgrounds, Blue Prints and more...](http://tympanus.net/codrops/)
 * [Illustrio](https://app.illustrio.com/detail/icon/5742e29096635f5bbbde2b30)
+* [Fresh Designs Daily](https://www.logolounge.com/)
+* [Reference of Style Tile](http://styleguide.devbproto.com/styleguide/#3)
+* [Uplabs (Many resources)](http://www.uplabs.com/)
+
+# Tutorials
+* [/Tutorials:Heat Distortion Effect](http://tympanus.net/Tutorials/HeatDistortionEffect/)
+* [Flinto](https://www.flinto.com/tutorial_videos
+* [How to use Principle for mac](http://principleformac.com/tutorial.html)
+* 
