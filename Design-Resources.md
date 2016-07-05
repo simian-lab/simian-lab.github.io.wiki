@@ -40,7 +40,7 @@ This page would be create to help with design resources for our projects.
 * [Pixate](http://www.pixate.com/)
 * [Principle](http://principleformac.com/)
 
-**Free Stock Photos** [List of best sites](https://bootstrapbay.com/blog/free-stock-photos/)
+# Free Stock Photos [List of best sites](https://bootstrapbay.com/blog/free-stock-photos/)
 * [Gratisography](http://www.gratisography.com/)
 * [Unsplash](https://unsplash.com/)
 * [Negative Space](http://negativespace.co/)
