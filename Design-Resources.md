@@ -41,7 +41,15 @@ This page would be create to help with design resources for our projects.
 * [Principle](http://principleformac.com/)
 
 # Free Stock Photos [List of best sites](https://bootstrapbay.com/blog/free-stock-photos/)
+* [Pexels](https://www.pexels.com/)
 * [Gratisography](http://www.gratisography.com/)
 * [Unsplash](https://unsplash.com/)
 * [Negative Space](http://negativespace.co/)
 * [Stock Took a Pic](https://stock.tookapic.com/photos?filter=free)
+
+# Sketch Plugins
+* [Animate Mate](https://drive.google.com/a/puntomob.com/file/d/0B7sO170B9dSvUjJRY2tIYTZ5UDQ/view?usp=sharing)
+* [Flinto](https://drive.google.com/a/puntomob.com/file/d/0B7sO170B9dSvdE9EVXJFaDFZQjg/view?usp=sharing)
+* [Constraints](https://drive.google.com/a/puntomob.com/file/d/0B7sO170B9dSvZjg2VE4wb09ySGs/view?usp=sharing)
+* [Runner Sketch Plugin](https://drive.google.com/a/puntomob.com/folderview?id=0B7sO170B9dSvQk1lWDRrbjVZa00&usp=sharing)
+
