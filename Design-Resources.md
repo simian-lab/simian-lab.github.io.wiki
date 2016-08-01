@@ -46,6 +46,8 @@ This page would be create to help with design resources for our projects.
 * [Unsplash](https://unsplash.com/)
 * [Negative Space](http://negativespace.co/)
 * [Stock Took a Pic](https://stock.tookapic.com/photos?filter=free)
+* [Gratisography](http://www.gratisography.com/)
+* [Littlevisuals.co](http://littlevisuals.co/)
 
 # Sketch Plugins
 * [Animate Mate](https://drive.google.com/a/puntomob.com/file/d/0B7sO170B9dSvUjJRY2tIYTZ5UDQ/view?usp=sharing)
