@@ -47,9 +47,10 @@ You could find it by  "Virtualization Technology"
   - `sudo apt-get install nodejs`
   - `sudo apt-get install npm`
   - Follow [this](https://docs.npmjs.com/getting-started/fixing-npm-permissions) guide
-  - Update node: `npm install -g npm` and ```sudo npm cache clean -f
-sudo npm install -g n
-sudo n stable```
+  - Update node: `npm install -g npm` and
+   `sudo npm cache clean -f`
+   `sudo npm install -g n`
+   `sudo n stable`
   - `npm install -g cordova ionic bower`
   - These are some extra commands to fix permmision errors in Bower:`sudo ln -s /usr/bin/nodejs /usr/bin/node`
 6. Sublime
