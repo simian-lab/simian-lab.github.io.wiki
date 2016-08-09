@@ -48,6 +48,7 @@ You could find it by  "Virtualization Technology"
   - `sudo apt-get install npm`
   - Follow [this](https://docs.npmjs.com/getting-started/fixing-npm-permissions) guide
   - `npm install -g cordova ionic bower`
+  - These are some extra commands to fix permmision errors Bower:`sudo ln -s /usr/bin/nodejs /usr/bin/node`  others: `sudo chown -R $USER:$GROUP ~/.npm` `sudo chown -R $USER:$GROUP ~/.config`
 6. Sublime
   - Download the .deb file from [this](http://www.sublimetext.com/3) page and install
 7. Chrome addons (you need to open this links from chrome)
