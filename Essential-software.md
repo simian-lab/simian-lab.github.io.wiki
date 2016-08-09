@@ -44,7 +44,6 @@ You could find it by  "Virtualization Technology"
 5. Node and Ionic
   - `sudo apt-get update`
   - `sudo apt-get upgrade`
-  - `sudo apt-get install nodejs`
   - `sudo apt-get install npm`
   - Follow [this](https://docs.npmjs.com/getting-started/fixing-npm-permissions) guide
   - Update node: `npm install -g npm`
