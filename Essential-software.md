@@ -46,8 +46,8 @@ You could find it by  "Virtualization Technology"
   - `sudo apt-get upgrade`
   - `sudo apt-get install nodejs`
   - `sudo apt-get install npm`
+  - Follow [this](https://docs.npmjs.com/getting-started/fixing-npm-permissions) guide
   - `npm install -g cordova ionic bower`
-  - `sudo ln -s /usr/bin/nodejs /usr/bin/node`
 6. Sublime
   - Download the .deb file from [this](http://www.sublimetext.com/3) page and install
 7. Chrome addons (you need to open this links from chrome)
