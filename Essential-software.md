@@ -53,6 +53,7 @@ You could find it by  "Virtualization Technology"
   - `sudo n stable`
   - `npm install -g cordova ionic bower`
   - Use this to fix permmision errors in Bower:`sudo ln -s /usr/bin/nodejs /usr/bin/node`
+  - Fix ENOSPC `echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p`
 6. Sublime
   - Download the .deb file from [this](http://www.sublimetext.com/3) page and install
 7. Chrome addons (you need to open this links from chrome)
