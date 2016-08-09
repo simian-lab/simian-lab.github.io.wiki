@@ -32,10 +32,8 @@ This is a summary of the software we **require** you to use. We're pretty much c
   - `sudo apt-get install smartgit`
   - Optional `sudo apt-get install smartgithg`
   - SmartGit aplication should appear in the linux menu
-3. ScudCloud (Desktop Slack)
-  - `sudo apt-add-repository -y ppa:rael-gc/scudcloud`
-  - `sudo apt-get update`
-  - `sudo apt-get install scudcloud`
+3. Desktop Slack
+  - [Download and Install](https://slack.com/downloads)
 4. VirtualBox and Vagrant
   - Install VB from the .deb file downloaded in [this](https://www.virtualbox.org/wiki/Linux_Downloads) page
   - Download Vagrant from [this](http://www.vagrantup.com/downloads) page, download the .deb file
@@ -48,9 +46,7 @@ You could find it by  "Virtualization Technology"
   - `sudo apt-get upgrade`
   - `sudo apt-get install nodejs`
   - `sudo apt-get install npm`
-  - `npm install ionic -g`
-  - `npm install -g cordova ionic`
-  - `npm install bower -g`
+  - `npm install -g cordova ionic bower`
   - `sudo ln -s /usr/bin/nodejs /usr/bin/node`
 6. Sublime
   - Download the .deb file from [this](http://www.sublimetext.com/3) page and install
