@@ -24,8 +24,8 @@ This is a summary of the software we **require** you to use. We're pretty much c
   - If you’ve already installed OpenJDK in Ubuntu Software Center. Remove it by running this command `sudo apt-get purge openjdk*`
   - To add the ppa, run `sudo add-apt-repository ppa:webupd8team/java`
   - `sudo apt-get update`
-  - To install `sudo apt-get install oracle-java8-installer`
-  - If you want install an older version use `sudo apt-get install oracle-java7-installer`  or  `sudo apt-get install oracle-java6-installer`
+  - To install `sudo apt-get install oracle-java9-installer`
+  - If you want install an older version use `sudo apt-get install oracle-java8-installer`  or  `sudo apt-get install oracle-java6-installer`
 2. SmartGit
   - `sudo add-apt-repository ppa:eugenesan/ppa`
   - `sudo apt-get update`
