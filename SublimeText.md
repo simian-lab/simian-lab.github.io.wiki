@@ -4,7 +4,7 @@ List of the essential pluggins
 * [Emmet](http://emmet.io/).      [Tricks](http://docs.emmet.io/cheat-sheet/)
 * [REM PX](https://packagecontrol.io/packages/REM%20PX) Control+shif+R (cmd+shift+r on Mac OS) to fix all your troubles transform rem to px and px to rem
 * [Editor Config](http://editorconfig.org/#download)
-* [caniuse_local](https://packagecontrol.io/packages/caniuse_local?__s=jppxtbjypqf9ucw6qkz9)
+* [caniuse_local](https://packagecontrol.io/packages/caniuse_local?__s=jppxtbjypqf9ucw6qkz9) //not working
 * [Align Tab](https://packagecontrol.io/packages/AlignTab?__s=jppxtbjypqf9ucw6qkz9)
 * [Color Picker](http://weslly.github.io/ColorPicker/) To insert or change a selected color, Linux: ctrl+shift+c, OS X: super+shift+c
 * [Trimmer](https://github.com/jonlabelle/Trimmer) This plugin helps you remove unnecessary space, Trimmer will strip whitespace from your files when you hit CTRL+S
