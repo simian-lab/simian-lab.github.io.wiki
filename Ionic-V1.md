@@ -50,5 +50,3 @@ If you hit an error `Semantic Issue 'atomic' attribute on property 'statusCode' 
 
 ## Push Notifications
 For the notifications we used the Push Notification plugin from ngCordova. But it's important you read the [[Google Cloud Messaging (GCM)|http://developer.android.com/google/gcm/gs.html]] documentation and the [[Apple Push Notification (APN)|http://www.raywenderlich.com/32960/apple-push-notification-services-in-ios-6-tutorial-part-1]] tutorial.
-Another way to use it's by Ionic Native push notifications, these are some tutorials:
-- 
