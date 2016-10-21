@@ -53,42 +53,42 @@ For the notifications we used the Push Notification plugin from ngCordova. But i
 
 ## On iOS 10 the permissions of execution has changed, in the `<meta>` of `Content-Security-Policy` place:
 `<meta http-equiv="Content-Security-Policy"
-      content="
-      default-src gap://ready
-                  file://*
-                  *
-                  ;
-      script-src  'self'
-                  data:
-                  *
-                  'unsafe-eval'
-                  'unsafe-inline'
-                  ;
-      object-src  *
-                  ;
-      style-src   'self'
-                  data:
-                  127.0.0.1:*
-                  http://*.gstatic.com
-                  http://*.googleapis.com
-                  https://*.gstatic.com
-                  https://*.googleapis.com
-                  'unsafe-inline'
-                  ;
-      img-src     'self'
-                  data:
-                  *
-                  ;
-      media-src   'self'
-                  data:
-                  ;
-      font-src    'self'
-                  data:
-                  ;
-      connect-src *
-                  ;
-      frame-src   gap://ready
-                  ;
-      child-src   *
-                  gap://ready
-      ">`
+    content="
+    default-src gap://ready
+            file://*
+            *
+            ;
+    script-src  'self'
+            data:
+            *
+            'unsafe-eval'
+            'unsafe-inline'
+            ;
+    object-src  *
+            ;
+    style-src   'self'
+            data:
+            127.0.0.1:*
+            http://*.gstatic.com
+            http://*.googleapis.com
+            https://*.gstatic.com
+            https://*.googleapis.com
+            'unsafe-inline'
+            ;
+    img-src     'self'
+            data:
+            *
+            ;
+    media-src   'self'
+            data:
+            ;
+    font-src    'self'
+            data:
+            ;
+    connect-src *
+            ;
+    frame-src   gap://ready
+            ;
+    child-src   *
+            gap://ready
+    ">`
