@@ -48,7 +48,8 @@ IOS is a bit more annoying than android, but it can be done with patience. To bu
 If you hit an error `Semantic Issue 'atomic' attribute on property 'statusCode' does not match the property inherited from 'NSHTTPURLResponse'`, check [[this|http://www.saintsatplay.com/blog/2014/09/xcode-6-semantic-issue-with-property-statuscode-inherited-from-nshttpurlresponse#.Vb_zo3Wlyko]]
 
 
-## On iOS 10 the permissions of execution has changed, in the `<meta>` of `Content-Security-Policy` place:
+### Permissions
+On iOS 10 the content permissions have changed. It is often necessary to define a [[Content Security Policy|https://developers.google.com/web/fundamentals/security/csp/]] such as this one:
     `<meta http-equiv="Content-Security-Policy"
     content="
     default-src gap://ready
