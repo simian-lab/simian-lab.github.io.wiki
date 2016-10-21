@@ -48,9 +48,6 @@ IOS is a bit more annoying than android, but it can be done with patience. To bu
 If you hit an error `Semantic Issue 'atomic' attribute on property 'statusCode' does not match the property inherited from 'NSHTTPURLResponse'`, check [[this|http://www.saintsatplay.com/blog/2014/09/xcode-6-semantic-issue-with-property-statuscode-inherited-from-nshttpurlresponse#.Vb_zo3Wlyko]]
 
 
-## Push Notifications
-For the notifications we used the Push Notification plugin from ngCordova. But it's important you read the [[Google Cloud Messaging (GCM)|http://developer.android.com/google/gcm/gs.html]] documentation and the [[Apple Push Notification (APN)|http://www.raywenderlich.com/32960/apple-push-notification-services-in-ios-6-tutorial-part-1]] tutorial.
-
 ## On iOS 10 the permissions of execution has changed, in the `<meta>` of `Content-Security-Policy` place:
     `<meta http-equiv="Content-Security-Policy"
     content="
