@@ -50,6 +50,7 @@ If you hit an error `Semantic Issue 'atomic' attribute on property 'statusCode' 
 
 ### Permissions
 On iOS 10 the content permissions have changed. It is often necessary to define a [[Content Security Policy|https://developers.google.com/web/fundamentals/security/csp/]] such as this one:
+
     `<meta http-equiv="Content-Security-Policy"
     content="
     default-src gap://ready
