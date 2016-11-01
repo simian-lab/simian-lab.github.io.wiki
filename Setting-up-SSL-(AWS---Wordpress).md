@@ -22,3 +22,14 @@ This lines are used to force SSL on the admin (and correct the too many redirect
     if (strpos($_SERVER['HTTP_X_FORWARDED_PROTO'], 'https') !== false)
        $_SERVER['HTTPS']='on';
 
+For easier testing and avoid breaking the site, you can place those sentences on an if and crontrol them with envirorment variables
+
+    if($_SERVER['SSL_ENABLE'] == 'yes'){
+	define('WP_HOME', $_SERVER['HOME_URL']);
+	define('WP_SITEURL', $_SERVER['HOME_URL']);
+
+	//SSL 
+	define('FORCE_SSL_ADMIN', true);
+	if (strpos($_SERVER['HTTP_X_FORWARDED_PROTO'], 'https') !== false)
+	       $_SERVER['HTTPS']='on';
+    }
