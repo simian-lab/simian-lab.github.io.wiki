@@ -4,22 +4,22 @@ To ensure the security is optimal for a Wordpress installation, there are a coup
 
 2. Limit the access to `wp-includes` folder from the `.htaccess` with this
 
-     \# Block the include-only files.
-     <IfModule mod_rewrite.c>
-     RewriteEngine On
-     RewriteBase /
-     RewriteRule ^wp-admin/includes/ - [F,L]
-     RewriteRule !^wp-includes/ - [S=3]
-     RewriteRule ^wp-includes/[^/]+\.php$ - [F,L]
-     RewriteRule ^wp-includes/js/tinymce/langs/.+\.php - [F,L]
-     RewriteRule ^wp-includes/theme-compat/ - [F,L]
-     </IfModule>
+     > \# Block the include-only files.
+>      <IfModule mod_rewrite.c>
+>      RewriteEngine On
+>      RewriteBase /
+>      RewriteRule ^wp-admin/includes/ - [F,L]
+>      RewriteRule !^wp-includes/ - [S=3]
+>      RewriteRule ^wp-includes/[^/]+\.php$ - [F,L]
+>      RewriteRule ^wp-includes/js/tinymce/langs/.+\.php - [F,L]
+>      RewriteRule ^wp-includes/theme-compat/ - [F,L]
+>      </IfModule>
 
-     \# BEGIN WordPress
+>      \# BEGIN WordPress
 
 3. Block the access to `wp-config.php` fron the `.htaccess`. Place this at the beginning of the file.
 
-     <files wp-config.php>
-     order allow,deny
-     deny from all
-     </files>
+>      <files wp-config.php>
+>      order allow,deny
+>      deny from all
+>      </files>
