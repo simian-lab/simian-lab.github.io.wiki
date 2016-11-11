@@ -4,7 +4,7 @@ To ensure the security is optimal for a Wordpress installation, there are a coup
 
 2. Limit the access to `wp-includes` folder from the `.htaccess` with this
 
-     # Block the include-only files.
+     `# Block the include-only files.
      <IfModule mod_rewrite.c>
      RewriteEngine On
      RewriteBase /
@@ -15,7 +15,7 @@ To ensure the security is optimal for a Wordpress installation, there are a coup
      RewriteRule ^wp-includes/theme-compat/ - [F,L]
      </IfModule>
 
-     # BEGIN WordPress
+     # BEGIN WordPress`
 
 3. Block the access to `wp-config.php` fron the `.htaccess`. Place this at the beginning of the file.
 
