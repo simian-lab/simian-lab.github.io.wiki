@@ -25,4 +25,6 @@ To ensure the security is optimal for a Wordpress installation, there are a coup
 
 Now, if the envirorment is on AWS Elastic Beanstalk, Amazon automatically creates Security Groups to restrict the ports that the instance is allowed to use ( the load balancer has port 80 and 443 open, the RDS database 3306 and the EC2 instance the 80 and 43) so you should not worry about that.
 
-Additionally you should implement HTTPS and force SSL login throught wp-admin. You can check out [Setting up SSL (AWS Wordpress)]
+Additionally you should implement HTTPS and force SSL login throught wp-admin. You can check out [our guide to set up SSL](https://github.com/simian-lab/simian-lab.github.io/wiki/Setting-up-SSL-(AWS---Wordpress)). 
+
+If you want to implement Two Factor authentication, you can use [this plugin](https://es.wordpress.org/plugins/two-factor-authentication/), it works on wp-admin login by default, and provides the shortcode `[twofactor_user_settings]` to display the settings on a front page for each user. It shows you a QR code you can scan from the Google Authenticator app, and enable the two factor authentication, so it will ask you for the code. If you need to implement it on a front page login, you can validate if the user has Two factor Authentication enabled and then show the field by JS (check out [this JS](https://bitbucket.org/simian/samsung-smart-school/src/81dbad1aef77c114481c52ff23732d178e12e24a/wp-content/themes/Avada-Child-Theme/js/two-factor-login.js?at=develop&fileviewer=file-view-default)).
