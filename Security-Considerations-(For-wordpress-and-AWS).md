@@ -22,3 +22,7 @@ To ensure the security is optimal for a Wordpress installation, there are a coup
 >      order allow,deny
 >      deny from all
 >      </files>
+
+Now, if the envirorment is on AWS Elastic Beanstalk, Amazon automatically creates Security Groups to restrict the ports that the instance is allowed to use ( the load balancer has port 80 and 443 open, the RDS database 3306 and the EC2 instance the 80 and 43) so you should not worry about that.
+
+Additionally you should implement HTTPS and force SSL login throught wp-admin. You can check out [Setting up SSL (AWS Wordpress)]
