@@ -1,0 +1,3 @@
+To ensure the security is optimal for a Wordpress installation, there are a couple of consiferations that you need to apply to ensure good security. This considerations are taken from [Hardening Wordpress](https://codex.wordpress.org/Hardening_WordPress)
+
+1. Make sure all the wordpress core folders (wp-admin and wp-include) and plugins/themes folder (wp-content), as well as configuration files (/stack, /.ebextensions) have according file permission (only writable from your user account). To do this, simply run `find /path/to/your/wordpress/install/ -type d -exec chmod 755 {} \;` for folders, and `find /path/to/your/wordpress/install/ -type f -exec chmod 644 {} \;` for files.
