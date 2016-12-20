@@ -50,6 +50,10 @@ This guide describes the installation of solr-5.3.1 on Ubuntu, all commands shou
 
 -`su solr -c "/opt/solr-5.3.1/bin/solr delete -c Core_Name"`
 
+- **If you need to clean an core index go to `www.yoursite.com:8983/solr/Core_Name/update?stream.body=%3Cdelete%3E%3Cquery%3E*:*%3C/query%3E%3C/delete%3E&commit=true`**
+
+-`su solr -c "/opt/solr-5.3.1/bin/solr delete -c Core_Name"`
+
 - If you need to uninstall Solr, these are the commands "Translated to ubuntu"
 
 -`yum remove java-1.7.0-openjdk` or `apt-get purge java-1.7.0-openjdk`
