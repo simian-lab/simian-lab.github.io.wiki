@@ -4,11 +4,9 @@ This page contains all solr related information
 - there is no better description than "open source enterprise search platform", you could find more information [here](http://lucene.apache.org/solr/)
 
 #Solr Instalation
--This guide describes the installation of solr-5.3.1 on Ubuntu
+-This guide describes the installation of solr-5.3.1 on Ubuntu, all commands should be executed as root
 
--You need to have installed apache
-
--First install java
+-You need to have installed apache and now install java with the following commands
 
 -`add-apt-repository ppa:webupd8team/java -y`
 
@@ -20,7 +18,7 @@ This page contains all solr related information
 
 -`apt-get -y -q install oracle-java8-installer`
 
--Download solr-5.3.1
+-Now download solr-5.3.1 on a tmp dir
 
 -`wget http://archive.apache.org/dist/lucene/solr/5.3.1/solr-5.3.1.tgz -P /tmp`
 
@@ -28,9 +26,13 @@ This page contains all solr related information
 
 -`tar xzf /tmp/solr-5.3.1.tgz solr-5.3.1/bin/install_solr_service.sh -C /tmp --strip-components=2`
 
--`chmod +x /home/vagrant/install_solr_service.sh`
+-Enable Execution on the installation file
 
--`bash /home/vagrant/./install_solr_service.sh /tmp/solr-5.3.1.tgz`
+-`chmod +x ~/install_solr_service.sh`
+
+-This will execute the installation file to create all solr related (services, conf files, users, groups, etc...)
+
+-`bash ~/./install_solr_service.sh /tmp/solr-5.3.1.tgz`
 
 -solr core
 
