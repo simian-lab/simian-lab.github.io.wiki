@@ -41,6 +41,7 @@ This guide describes the installation of solr-5.3.1 on Ubuntu, all commands shou
 - The solr configuration files are inside /var/solr/data/Core_Name/conf/
 
 - If you need to delete a core use:
+
 -`su solr -c "/opt/solr-5.3.1/bin/solr delete -c Core_Name"`
 
 - If you need to uninstall Solr these are the commands "Translated to ubuntu"
