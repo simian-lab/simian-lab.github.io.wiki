@@ -5,7 +5,7 @@ This page contains all solr related information
 
 #Solr Instalation
 -This guide describes the installation of solr-5.3.1 on Ubuntu
--    `#You need to have installed apache
+-    ```#You need to have installed apache
 #First install java
 add-apt-repository ppa:webupd8team/java -y
 apt-get -y -q update
@@ -36,4 +36,4 @@ cp /vagrant/stack/solr/solrconfig.xml /opt/solr-5.3.1/example/files/conf/
 cp /vagrant/stack/solr/schema.xml /opt/solr-5.3.1/example/files/conf/
 
 service solr restart
-    `
+    ```
