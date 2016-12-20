@@ -40,6 +40,8 @@ This guide describes the installation of solr-5.3.1 on Ubuntu, all commands shou
 
 -`su solr -c "/opt/solr-5.3.1/bin/solr create_core -c Core_Name"`
 
+-`service solr restart`
+
 - The solr configuration files are inside /var/solr/data/Core_Name/conf/
 
 - You can access to the solr admin on the URL `www.yoursite.com:8983/solr`
@@ -70,14 +72,20 @@ This guide describes the installation of solr-5.3.1 on Ubuntu, all commands shou
 
 -`groupdel solr`
 
+# WP-SOLR
 
+- [User Guide](https://www.wpsolr.com/guide-category/user-guide/)
 
--`cp /vagrant/stack/solr/solrconfig.xml /var/solr/data/indexEn/conf/`
+- wp-solr needs [THIS](https://www.wpsolr.com/kb/apache-solr/apache-solr-configuration-files/) configurations files 
 
--`cp /vagrant/stack/solr/schema.xml /var/solr/data/indexEn/conf/`
+- Copy the conf files on your core like this:
 
--`cp /vagrant/stack/solr/solrconfig.xml /opt/solr-5.3.1/example/files/conf/`
+-`cp ~/solrconfig.xml /var/solr/data/Core_Name/conf/`
 
--`cp /vagrant/stack/solr/schema.xml /opt/solr-5.3.1/example/files/conf/`
+-`cp ~/schema.xml /var/solr/data/Core_Name/conf/`
+
+-`cp ~/solrconfig.xml /opt/solr-5.3.1/example/files/conf/`
+
+-`cp ~/schema.xml /opt/solr-5.3.1/example/files/conf/`
 
 -`service solr restart`
