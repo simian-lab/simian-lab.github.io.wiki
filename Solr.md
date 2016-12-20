@@ -34,12 +34,32 @@ This guide describes the installation of solr-5.3.1 on Ubuntu, all commands shou
 
 -`bash ~/./install_solr_service.sh /tmp/solr-5.3.1.tgz`
 
-- This will create a core you could find it in /var/solr/data
+- This will create a core, you could find it in /var/solr/data
 
 -`su solr -c "/opt/solr-5.3.1/bin/solr create_core -c Core_Name"`
 
 - The solr configuration files are inside /var/solr/data/Core_Name/conf/
 
+- If you need to delete a core use:
+-`su solr -c "/opt/solr-5.3.1/bin/solr delete -c Core_Name"`
+
+- If you need to uninstall Solr these are the commands "Translated to ubuntu"
+
+-`yum remove java-1.7.0-openjdk` or `apt-get purge java-1.7.0-openjdk`
+
+-`service solr stop`
+
+-`rm -rf /var/solr`
+
+-`rm -rf /opt/solr`
+
+-`rm -rf /opt/solr-5.3.1/`
+
+-`rm -rf /etc/init.d/solr `
+
+-`userdel --remove solr`
+
+-`groupdel solr`
 
 
 
