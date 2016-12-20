@@ -34,6 +34,8 @@ This guide describes the installation of solr-5.3.1 on Ubuntu, all commands shou
 
 -`bash ~/./install_solr_service.sh /tmp/solr-5.3.1.tgz`
 
+- Sometimes core creation fails, this fix the error `chown -R solr:solr /var/solr/ `
+
 - This will create a core, you could find it in /var/solr/data
 
 -`su solr -c "/opt/solr-5.3.1/bin/solr create_core -c Core_Name"`
