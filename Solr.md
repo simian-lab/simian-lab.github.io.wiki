@@ -40,6 +40,10 @@ This guide describes the installation of solr-5.3.1 on Ubuntu, all commands shou
 
 - The solr configuration files are inside /var/solr/data/Core_Name/conf/
 
+- You can access to the solr admin on the URL `www.yoursite.com:8983/solr`
+
+- **More info could be find [Here](https://cwiki.apache.org/confluence/display/solr/Installing+Solr)**
+
 - If you need to delete a core use:
 
 -`su solr -c "/opt/solr-5.3.1/bin/solr delete -c Core_Name"`
