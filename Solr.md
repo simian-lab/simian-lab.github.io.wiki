@@ -34,27 +34,18 @@ This guide describes the installation of solr-5.3.1 on Ubuntu, all commands shou
 
 -`bash ~/./install_solr_service.sh /tmp/solr-5.3.1.tgz`
 
--solr core
+- This will create a core you could find it in /var/solr/data
 
--`su solr -c "/opt/solr-5.3.1/bin/solr create_core -c indexEn"`
+-`su solr -c "/opt/solr-5.3.1/bin/solr create_core -c Core_Name"`
 
--`su solr -c "/opt/solr-5.3.1/bin/solr create_core -c indexEs"`
+- The solr configuration files are inside /var/solr/data/Core_Name/conf/
 
--`su solr -c "/opt/solr-5.3.1/bin/solr create_core -c indexFr"`
 
--wp-solr configuration files
+
 
 -`cp /vagrant/stack/solr/solrconfig.xml /var/solr/data/indexEn/conf/`
 
 -`cp /vagrant/stack/solr/schema.xml /var/solr/data/indexEn/conf/`
-
--`cp /vagrant/stack/solr/solrconfig.xml /var/solr/data/indexEs/conf/`
-
--`cp /vagrant/stack/solr/schema.xml /var/solr/data/indexEs/conf/`
-
--`cp /vagrant/stack/solr/solrconfig.xml /var/solr/data/indexFr/conf/`
-
--`cp /vagrant/stack/solr/schema.xml /var/solr/data/indexFr/conf/`
 
 -`cp /vagrant/stack/solr/solrconfig.xml /opt/solr-5.3.1/example/files/conf/`
 
