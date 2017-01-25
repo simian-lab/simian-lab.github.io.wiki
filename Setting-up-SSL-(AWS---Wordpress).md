@@ -42,6 +42,7 @@ On AWS, EB and Cloudflare, I found [this solution](http://serverfault.com/questi
     {$_SERVER['HTTPS']='on';}
 
 Also, for the `.htaccess` you can put this line to force the HTTPS for all the side (the first line is to tell AWS that the https is being used, so it stops redirecting itself)
+    
     SetEnvIfNoCase X-FORWARDED-PROTO "^https$" HTTPS
     RewriteCond %{HTTP:X-Forwarded-Proto} ^http$
     RewriteRule .* https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
