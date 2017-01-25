@@ -34,11 +34,14 @@ For easier testing and avoid breaking the site, you can place those sentences on
 	       $_SERVER['HTTPS']='on';
     }
 
-On AWS, EB and Cloudflare, I found this solution and it worked, so if you found the "Too may redirects" problem still, try to replace the HTTP_X_FORWARDED_PROTO validation for this one
+On AWS, EB and Cloudflare, I found [this solution](http://serverfault.com/questions/304621/endless-redirect-loop-with-aws-elb-and-wordpress-site-using-wordpress-https-plug) and it worked, so if you found the "Too may redirects" problem still, try to replace the HTTP_X_FORWARDED_PROTO validation for this one
 
     /** Detect if SSL is used. This is required since we are
     terminating SSL either on CloudFront or on ELB */
     if (($_SERVER['HTTP_CLOUDFRONT_FORWARDED_PROTO'] == 'https') OR ($_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https'))
     {$_SERVER['HTTPS']='on';}
 
-
+Also, for the `.htaccess` you can put this line to force the HTTPS for all the side (the first line is to tell AWS that the https is being used, so it stops redirecting itself)
+    SetEnvIfNoCase X-FORWARDED-PROTO "^https$" HTTPS
+    RewriteCond %{HTTP:X-Forwarded-Proto} ^http$
+    RewriteRule .* https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
