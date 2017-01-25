@@ -22,7 +22,7 @@ This lines are used to force SSL on the admin (and correct the too many redirect
     if (strpos($_SERVER['HTTP_X_FORWARDED_PROTO'], 'https') !== false)
        $_SERVER['HTTPS']='on';
 
-For easier testing and avoid breaking the site, you can place those sentences on an if and crontrol them with envirorment variables
+For easier testing and avoid breaking the site, you can place those sentences on an if and control them with envirorment variables
 
     if($_SERVER['SSL_ENABLE'] == 'yes'){
 	define('WP_HOME', $_SERVER['HOME_URL']);
@@ -33,3 +33,12 @@ For easier testing and avoid breaking the site, you can place those sentences on
 	if (strpos($_SERVER['HTTP_X_FORWARDED_PROTO'], 'https') !== false)
 	       $_SERVER['HTTPS']='on';
     }
+
+On AWS, EB and Cloudflare, I found this solution and it worked, so if you found the "Too may redirects" problem still, try to replace the HTTP_X_FORWARDED_PROTO validation for this one
+
+    /** Detect if SSL is used. This is required since we are
+    terminating SSL either on CloudFront or on ELB */
+    if (($_SERVER['HTTP_CLOUDFRONT_FORWARDED_PROTO'] == 'https') OR ($_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https'))
+    {$_SERVER['HTTPS']='on';}
+
+
