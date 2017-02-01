@@ -46,3 +46,7 @@ Also, for the `.htaccess` you can put this line to force the HTTPS for all the s
     SetEnvIfNoCase X-FORWARDED-PROTO "^https$" HTTPS
     RewriteCond %{HTTP:X-Forwarded-Proto} ^http$
     RewriteRule .* https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+## Important considerations
+
+On AWS, requests are handled by the load balancer, which then sends the request through port 80 to the EC2 instance. On several proyects we usually implement a varnish service to catch those requests and serve cache if able, but varnish can mes up the redirection process. In such cases, you must still manage the redirect through apache (via .htaccess) and let those http request pass through varnish, not answer them by cache. Check the header X-FORWARDED-PROTO that AWS puts.
