@@ -58,6 +58,8 @@ You could find it by  "Virtualization Technology"
   - `sudo npm install -g n`
   - `sudo n stable`
   - `sudo ln -sf /usr/local/n/versions/node/<VERSION>/bin/node /usr/bin/node`
+  - if you got troubles between sudo and user versions you can clear it by `sudo apt-get purge nodejs`
+`sudo apt-get autoremove`
 6. Sublime
   - Download the .deb file from [this](http://www.sublimetext.com/3) page and install
 7. Chrome addons (you need to open this links from chrome)
