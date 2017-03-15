@@ -9,6 +9,7 @@ Do you want to add a custom button to the editor? [This](http://wordpress.stacke
 * [Generate WP](https://generatewp.com/): the easiest and the fastest way to create custom and high quality code for your WordPress project using the latest WordPress coding standards and API's.
 * [The WordPress Plugin Boilerplate](http://wppb.io/): standardized, organized, object-oriented foundation for building high-quality wordpress plugins.
 *  Having troubles with Easy WP SMTP? follow the next steps [SMTP Google Support](https://support.google.com/mail/answer/14257?rd=1)
+*  Having troubles sending emails, like recovering your password? This can be a solution (http://stackoverflow.com/questions/8803994/php-mail-not-working-for-some-reason/21221773#21221773)
 
 ##Plugins##
 * [Advanced Custom Fields](https://wordpress.org/plugins/advanced-custom-fields/): customise WordPress with powerful, professional and intuitive fields. Check the documentation [here](http://www.advancedcustomfields.com/resources/).
