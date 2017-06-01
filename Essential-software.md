@@ -39,7 +39,7 @@ This is a summary of the software we **require** you to use. We're pretty much c
   - Download Vagrant from [this](https://www.vagrantup.com/downloads.html) page, download the .deb file
   - To avoid troubles, make sure you already have this configuration in your BIOS setup  
 You could find it by  "Virtualization Technology"  
-![](http://imgur.com/IxQ21NH)
+![](http://i.imgur.com/IxQ21NH.gif)
   - `vagrant box add precise64 https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box`
   - `vagrant box add saucy64 https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box`
 5. Node and Ionic
