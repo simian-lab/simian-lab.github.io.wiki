@@ -2,6 +2,7 @@
 * [[Favic-O-Matic | http://www.favicomatic.com/]]: the ultimate favicon generator.
 * [[GenerateWP | http://generatewp.com/]]: generate wordpress queries, register_post_type and more.
 * [[Webfont Generator | http://www.fontsquirrel.com/tools/webfont-generator]].
+* [Fonts Converter](https://everythingfonts.com/otf-to-svg)
 
 # Design
 * [[Animate.css|https://daneden.github.io/animate.css/]]: A lot of CSS animations.
