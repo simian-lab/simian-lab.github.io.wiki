@@ -4,6 +4,7 @@
 - The AWS databases its UTF8
 - Mysqldump reads the database as latin1 and tranform it to UTF8
 - The exported database appears as UTF8 but the special characters are corrupted
+- Wordpress creates UTF8 tables even inside a latin database
 
 # Solution
 - Follow up this steps to import it right
