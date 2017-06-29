@@ -1,6 +1,6 @@
 # Description
 - The server enviroments we are using on AWS just have one way to export the databases, thats through
- ssh using `mysqldump` and download it by scp, the trouble shows up when you try to import that sql file somewhere, the special characters like `á, ñ, ü` can't get imported fine even defining the reciever database as UTF8. This is caused by a group of "no universal" definitions between the application parts
+ ssh using `mysqldump` and download it by scp; the trouble shows up when you try to import that sql file somewhere, the special characters like `á, ñ, ü` can't get imported fine even defining the reciever database as UTF8. This is caused by a group of "no universal" definitions between the application parts
 - The AWS databases its UTF8
 - Mysqldump reads the database as latin1 and tranform it to UTF8
 - The exported database appears as UTF8 but the special characters are corrupted
