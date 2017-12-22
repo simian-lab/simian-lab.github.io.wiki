@@ -17,3 +17,6 @@ Also you may need to add a new Load Balancer on this step. On this step, if you 
 In here, just as you added the layer, on the "Apps" menu, click on "Add App".
 Basic on Apps can be read [on this aws page](http://docs.aws.amazon.com/opsworks/latest/userguide/workingapps.html). The important stuff here is make sure you fill the Repository URL with your project repo url, and place a ssh key to access said repo. Also remember to place the Envirorment variables you'll need your instances to have (For example, wordpress needs DB_HOST, DB_USER, DB_NAME and DB_PASSWORD)
 
+## 4. Add an Instance
+
+Now if everything is working well, add an instance on "Instances" (create a small one to begin with, later you can add a bigger one) and hit the start button on it. If you have an error on boot or setup, check the logs, its linked on the error text.
