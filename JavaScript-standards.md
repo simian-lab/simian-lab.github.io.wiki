@@ -177,6 +177,7 @@ function() {
 4. **Booleans** evaluate to the value of the boolean
 5. **Numbers** evaluate to **false** if **+0, -0, or NaN**, otherwise **true**
 6. **Strings** evaluate to **false** if an empty string '', otherwise **true**
+
 ````JavaScript
 // bad
 if (name !== '') {
@@ -198,9 +199,10 @@ if (collection.length) {
   // ...stuff...
 }
 ```
+
 # Comments
-- Use ``//`` for one line comments and ``/** ... */`` for multi-line comments.
-- Use prefixes like `FIXME` and `TODO` to point out issues. The actions are ``FIXME -- need to figure this out`` or ``TODO -- need to implement``.
+- Use `//` for one line comments and `/** ... */` for multi-line comments.
+- Use prefixes like `FIXME` and `TODO` to point out issues. The actions are `FIXME -- need to figure this out` or `TODO -- need to implement`.
 
 # Some helpful links
 
