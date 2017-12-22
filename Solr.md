@@ -1,9 +1,9 @@
 This page contains all solr related information
 
-#What is Solr
+# What is Solr
 - there is no better description than "open source enterprise search platform", you could find more information [here](http://lucene.apache.org/solr/)
 
-#Solr Instalation
+# Solr Instalation
 This guide describes the installation of solr-5.3.1 on Ubuntu, all commands should be executed as root
 
 - You need to have installed apache and now install java with the following commands
