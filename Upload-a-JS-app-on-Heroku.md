@@ -20,7 +20,7 @@ app.listen(process.env.PORT || 5000);
 
 If you want to test your local node.js server, head on the app folder on console and run `node web.js`. Keep in mind that you'll have to restart the server each time you make a change; if you want it to reload automatically, use `foreman web.js`. You'll need to install foreman (`npm install -g foreman`) in order for this to work.
 
-#Buildpacks
+# Buildpacks
 
 On Heroku: under settings, go to `Config Vars` aand add one with key `BUILDPACK_URL` and value `https://github.com/heroku/heroku-buildpack-nodejs`
 
