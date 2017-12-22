@@ -16,17 +16,17 @@ Remember to select the proper security groups (if you're gonna interact with thi
 Also you may need to add a new Load Balancer on this step. On this step, if you need HTTPS, set the listener from port 443 to the according port on the instances (usually port 80) and later, select the apropiate certificate (to generate a SSL certificate, check [this wiki page](https://github.com/simian-lab/simian-lab.github.io/wiki/Setting-up-SSL-(AWS---Wordpress)). Make sure you set the appropiate security groups for the load balancer
 
 IMPORTANT: When you create a Wordpress stack,add this on the "Custom JSON"
-``{
-  "apache" : {
-    "mpm" : "prefork",
-    "listen" : ["*:8080", "*:443"]
-  },
-  "php" : {
-    "directives" : {
-      "variables_order" : "EGPCS"
+    {
+      "apache" : {
+        "mpm" : "prefork",
+        "listen" : ["*:8080", "*:443"]
+      },
+      "php" : {
+        "directives" : {
+          "variables_order" : "EGPCS"
+        }
+      }
     }
-  }
-}``
 
 ## 3. Create the App
 In here, just as you added the layer, on the "Apps" menu, click on "Add App".
