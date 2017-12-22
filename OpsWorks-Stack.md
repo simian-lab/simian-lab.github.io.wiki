@@ -12,3 +12,6 @@ Basics of layers are on [this aws page](http://docs.aws.amazon.com/opsworks/late
 
 Also you may need to add a new Load Balancer on this step. On this step, if you need HTTPS, set the listener from port 443 to the according port on the instances (usually port 80). Make sure you set the appropiate security groups for the load balancer
 
+## 3. Create the App
+
+
