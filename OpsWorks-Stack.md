@@ -9,7 +9,7 @@ IMPORTANT: On "Default operating system", choose "Ubuntu 16.04 LTS", the recipie
 ## 2. Create the layer
 
 On your new created stack, press the "Add layer" button, or go to the "Layers" menu and add a new one. 
-Basics of layers are on [this aws page](http://docs.aws.amazon.com/opsworks/latest/userguide/workinglayers-basics.html). When created, you need to to go to "Recipes" and add the proper ones (if you're unsure which one to use, read what they do on https://github.com/simian-lab/cookbooks, or guide yourself with an existing project similar to the one you're setting up).
+Basics of layers are on [this aws page](http://docs.aws.amazon.com/opsworks/latest/userguide/workinglayers-basics.html). When created, you need to to go to "Recipes" and add the proper ones (if you're unsure which one to use, read what they do on https://github.com/simian-lab/cookbooks, or guide yourself with an existing project similar to the one you're setting up). For example, usually our wordpress sites use wordpress::deploy, wordpress::default and wordpress::multiserver on setup, and wordpress::deploy on deploy, these installs the required dependencies on the instances on start, and executes the necessary commands for the deploys.
 
 Also you may need to add a new Load Balancer on this step. On this step, if you need HTTPS, set the listener from port 443 to the according port on the instances (usually port 80) and later, select the apropiate certificate (to generate a SSL certificate, check [this wiki page](https://github.com/simian-lab/simian-lab.github.io/wiki/Setting-up-SSL-(AWS---Wordpress)). Make sure you set the appropiate security groups for the load balancer
 
