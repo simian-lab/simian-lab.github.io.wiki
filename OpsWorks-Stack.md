@@ -4,6 +4,7 @@ So, you want to run a new application (either on a production envirorment or a d
 
 This step is simple, simple log into your AWS account, go to OpsWorks, click on "Go to OpsWorks Stacks" and "Add Stack". If you want further details, check [this aws page](http://docs.aws.amazon.com/opsworks/latest/userguide/workingstacks-creating.html), but to sumarize, select "Chef 12 Stack", and mark "Use custom Chef cookbooks" as "Yes". Here we use https://github.com/simian-lab/cookbooks.git as the cookbooks repository URL. Remember to select the proper security groups (if you're gonna interact with things outside the stack, for example, a RDS database instance).
 
+IMPORTANT: On "Default operating system", choose "Ubuntu 16.04 LTS", the recipies we use are meant to use that one.
 
 ## 2. Create the layer
 
@@ -13,5 +14,6 @@ Basics of layers are on [this aws page](http://docs.aws.amazon.com/opsworks/late
 Also you may need to add a new Load Balancer on this step. On this step, if you need HTTPS, set the listener from port 443 to the according port on the instances (usually port 80) and later, select the apropiate certificate (to generate a SSL certificate, check [this wiki page](https://github.com/simian-lab/simian-lab.github.io/wiki/Setting-up-SSL-(AWS---Wordpress)). Make sure you set the appropiate security groups for the load balancer
 
 ## 3. Create the App
-
+In here, just as you added the layer, on the "Apps" menu, click on "Add App".
+Basic on Apps can be read [on this aws page](http://docs.aws.amazon.com/opsworks/latest/userguide/workingapps.html). The important stuff here is make sure you fill the Repository URL with your project repo url, and place the Envirorment variables you'll need your instances to have (For example, wordpress needs DB_HOST, DB_USER, DB_NAME and DB_PASSWORD)
 
