@@ -178,7 +178,7 @@ function() {
 5. **Numbers** evaluate to **false** if **+0, -0, or NaN**, otherwise **true**
 6. **Strings** evaluate to **false** if an empty string '', otherwise **true**
 
-````JavaScript
+```JavaScript
 // bad
 if (name !== '') {
   // ...stuff...
