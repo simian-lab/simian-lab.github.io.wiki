@@ -8,15 +8,15 @@ By preferring code over configuration, gulp keeps things simple and makes comple
 
 Using the power of node streams, gulp gives you fast builds that don't write intermediary files to disk.
 
-##High Quality
+## High Quality
 
 By enforcing strict plugin guidelines, we ensure that plugins stay simple and work as expected.
 
-##Easy to Learn
+## Easy to Learn
 
 Using node best practices and maintaining a minimal API surface, your build works exactly as you would imagine.
 
-##Download Gulp
+## Download Gulp
 
 Gulp installation can not be simpler if you are already familiar with installing modules npm.
 
