@@ -1,4 +1,4 @@
-#Basic Formatting
+# Basic Formatting
 - Use braces always, even for one-line blocks.
 ```JavaScript
 // bad
@@ -13,7 +13,7 @@ if (test) {
   return false;
 }
 ```
-#Strings
+# Strings
 - For consistency single-quotes (') are preferred to double-quotes ("). This is helpful when creating strings that include HTML.
 ```JavaScript
 var msg = 'This is some HTML';
@@ -40,7 +40,7 @@ var errorMessage = 'This is a super long error that ' +
   'fast.';
 ```
 
-#Naming Conventions
+# Naming Conventions
 - Avoid single letter names. Be descriptive with your naming.
 - In general:
 
@@ -88,7 +88,7 @@ this.firstName_ = 'Panda';
 // good
 this._firstName = 'Panda';
 ```
-#Functions
+# Functions
 - Never declare a function in a non-function block (if, while, etc). Assign the function to a variable instead. Browsers will allow you to do it, but they all interpret it differently, which is bad news bears.
 - Never name a parameter `arguments`, this will take precedence over the `arguments` object that is given to every function scope.
 ```JavaScript
@@ -102,7 +102,7 @@ function yup(name, options, args) {
   // ...stuff...
 }
 ```
-#Variables
+# Variables
 - Always use `var` to declare variables. Not doing so will result in global variables.
 ```JavaScript
 // bad
@@ -167,7 +167,7 @@ function() {
   return true;
 }
 ```
-#Conditional Expressions
+# Conditional Expressions
 - Use `===` and ``!==`` over ``==`` and ``!=``.
 - Conditional expressions are evaluated using coercion with the ``ToBoolean`` method and always follow these simple rules (try yo always use them as shortcuts):
 
@@ -198,11 +198,11 @@ if (collection.length) {
   // ...stuff...
 }
 ```
-#Comments
+# Comments
 - Use ``//`` for one line comments and ``/** ... */`` for multi-line comments.
 - Use prefixes like `FIXME` and `TODO` to point out issues. The actions are ``FIXME -- need to figure this out`` or ``TODO -- need to implement``.
 
-#Some helpful links
+# Some helpful links
 
 * [45 Useful JavaScript Tips, Tricks and Best Practices](http://flippinawesome.org/2013/12/23/45-useful-javascript-tips-tricks-and-best-practices/)
 * [The Essentials of Writing High Quality JavaScript](http://code.tutsplus.com/tutorials/the-essentials-of-writing-high-quality-javascript--net-15145)
