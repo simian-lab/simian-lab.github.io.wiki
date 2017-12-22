@@ -1,4 +1,4 @@
-#General Formating:
+# General Formating:
 - Use HTML5.
 ```HTML
 <!DOCTYPE html>
@@ -24,7 +24,7 @@
 <!-- Recommended -->
 <a class="maia-button maia-button-secondary">Sign in</a>
 ```
-#HTML Style rules:
+# HTML Style rules:
 - Use UTF-8 (no BOM).
 ```HTML
 <meta charset="utf-8">
@@ -50,5 +50,5 @@ The currency symbol for the Euro is “€”.
 <!-- Recommended -->
 <a href="recommendations/">All recommendations</a>
 ```
-#Scripts
+# Scripts
 - Always place scripts at the end of the body tag.
