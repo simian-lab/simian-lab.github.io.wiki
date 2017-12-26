@@ -38,3 +38,5 @@ IMPORTANT: on the "Repository SSH Key" field, be sure to add the complete PRIVAT
 ## 4. Add an Instance
 
 Now if everything is working well, add an instance on "Instances" (create a small one to begin with, later you can add a bigger one) and hit the start button on it. If you have an error on boot or setup, check the logs, it's linked on the error text.
+
+IMPORTANT: In Wordpress, if you have a permalink structure set, you may get 404 errors on the pages if there is no .htaccess file with Wordpress line, so in case it's excluded you need to remove it from the .gitignore file.
