@@ -13,7 +13,7 @@ Basics of layers are on [this aws page](http://docs.aws.amazon.com/opsworks/late
 
 Remember to select the proper security groups (if you're gonna interact with things outside the stack, for example, a RDS database instance or an EFS).
 
-Also you may need to add a new Load Balancer on this step. On this step, if you need HTTPS, set the listener from port 443 to the according port on the instances (usually port 80) and later, select the apropiate certificate (to generate a SSL certificate, check [this wiki page](https://github.com/simian-lab/simian-lab.github.io/wiki/Setting-up-SSL-(AWS---Wordpress)). Make sure you set the appropiate security groups for the load balancer
+Also you may need to add a new Load Balancer on this step. On this step, if you need HTTPS, set the listener from port 443 to the according port on the instances (usually port 80) and later, select the apropiate certificate (to generate a SSL certificate, check [this wiki page](https://github.com/simian-lab/simian-lab.github.io/wiki/Setting-up-SSL-(AWS---Wordpress)). Make sure you set the appropiate security groups for the load balancer and, be sure to change the HealthCheck on the Loader to ping TCP:80 (if you leave it to ping HTTP, since we use a virtualhost on the instance, it will give the loader a 301 status code, which it will interpret as if the site is down, and throw error 503 "503 Service Unavailable: Back-end server is at capacity" to the page).
 
 IMPORTANT: When you create a Wordpress stack,add this on the "Custom JSON"
 
