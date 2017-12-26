@@ -1,4 +1,4 @@
-So, you want to run a new application (either on a production envirorment or a develop one)? Well, you are on the right place, here we will explain how to create and set up an AWS OpsWorks Stack to use as an envirorment for your application, just follow the steps listed here. Also, feel free to expand this guide for future people like you, who need help in this process.
+So, you want to run a new application (either on a production envirorment or a develop one)? Well, you are on the right place, here we will explain how to create and set up an AWS OpsWorks Stack to use as an envirorment for your application, just follow the steps listed here. Also, feel free to expand this guide for future people like you, who need help in this process. Keep in mind most of the tips listed here are meant for a WORDPRESS site, so others would apply for other sites.
 
 ## 1. Create the Stack
 
