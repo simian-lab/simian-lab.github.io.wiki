@@ -6,9 +6,9 @@ After that you'll need to configure the `bitbucket-pipelines.yml` file (which go
 
 To do this with pipelines, simply use this simple template for your `bitbucket-pipelines.yml`
 
-# This was adapted from:
-# http://bit.ly/2fRf1F8
-image: python:3.5.1
+    # This was adapted from:
+    # http://bit.ly/2fRf1F8
+    image: python:3.5.1
 
     pipelines:
       branches:
