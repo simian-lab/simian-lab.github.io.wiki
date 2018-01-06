@@ -1,4 +1,4 @@
-The Progressive Web Apps, also known by the abbreviation PWA, are a new way to deliver content to the users by getting together the best features from the web and the mobile apps.
+The [Progressive Web Apps](https://developers.google.com/web/progressive-web-apps/), also known by the abbreviation PWA, are a new way to deliver content to the users by getting together the best features from the web and the mobile apps.
 
 Suggested video: [Progressive Web Apps: Great Experiences Everywhere (Google I/O '17)](https://youtu.be/m-sCdS0sQO8)
 
