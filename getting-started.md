@@ -5,8 +5,8 @@ Here's a list of things you should do:
 * Make sure your work area is [clean and organized](http://blog.challengeconsulting.com.au/wp-content/uploads/messy-desk.jpg).
 * Format your computer: It's for your own good. Srsly.
 * Install the latest version of your OS on your machine. Here are the recommended versions for your work:
-  * MacOSX Mavericks (10.9)
-  * Ubuntu Saucy Salamander (13.10)
+  * MacOSX Sierra (10.12)
+  * Ubuntu Xenial (16.04 LTS)
   * Windows: Do yourself a favor and install Linux. You'll suffer less.
 * Install the [[required software|Essential software]].
 * Open accounts with your personal mail here:
