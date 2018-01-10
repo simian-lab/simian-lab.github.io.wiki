@@ -1,7 +1,8 @@
 # Generate things
 * [[Favic-O-Matic | http://www.favicomatic.com/]]: the ultimate favicon generator.
+* [[Favicon Generator | https://realfavicongenerator.net/]]
 * [[GenerateWP | http://generatewp.com/]]: generate wordpress queries, register_post_type and more.
-* [[Webfont Generator | http://www.fontsquirrel.com/tools/webfont-generator]].
+* [[Webfont Generator | http://www.fontsquirrel.com/tools/webfont-generator]]
 * [Fonts Converter](https://everythingfonts.com/otf-to-svg)
 
 # Design
