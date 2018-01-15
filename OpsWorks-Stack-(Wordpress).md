@@ -29,6 +29,8 @@ IMPORTANT: When you create a Wordpress stack,add this on the "Custom JSON"
       }
     }
 
+IMPORTANT: Remember, if you use an external RDS, it's usually best if you leave the RDS instances on the SAME Availability Zone as the stack instances (for example, both being in us-west-a)
+
 ## 3. Create the App
 In here, just as you added the layer, on the "Apps" menu, click on "Add App".
 Basic on Apps can be read [on this aws page](http://docs.aws.amazon.com/opsworks/latest/userguide/workingapps.html). The important stuff here is make sure you fill the Repository URL with your project repo url, and place a ssh key to access said repo. Also remember to place the Envirorment variables you'll need your instances to have (For example, wordpress needs DB_HOST, DB_USER, DB_NAME and DB_PASSWORD) and add the Domain properly.
