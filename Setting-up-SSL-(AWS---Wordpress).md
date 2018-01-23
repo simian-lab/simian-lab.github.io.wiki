@@ -41,7 +41,7 @@ On AWS, EB and Cloudflare, I found [this solution](http://serverfault.com/questi
     if (($_SERVER['HTTP_CLOUDFRONT_FORWARDED_PROTO'] == 'https') OR ($_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https'))
     {$_SERVER['HTTPS']='on';}
 
-Also, for the `.htaccess` you can put this line to force the HTTPS for all the side (the first line is to tell AWS that the https is being used, so it stops redirecting itself)
+Also, for the `.htaccess` you can put this line to force the HTTPS for all the side (the first line is to tell AWS that the https is being used, so it stops redirecting itself). Make sure you put these lines INSIDE the `IfModule mod_rewrite.c`, before all the wordpress stuff.
     
     SetEnvIfNoCase X-FORWARDED-PROTO "^https$" HTTPS
     RewriteCond %{HTTP:X-Forwarded-Proto} ^http$
