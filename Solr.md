@@ -4,6 +4,18 @@ This page contains all solr related information
 - there is no better description than "open source enterprise search platform", you could find more information [here](http://lucene.apache.org/solr/)
 
 # Solr Instalation
+## Solr 6.6.2
+This guide describes the installation of solr-6.6.2 on Ubuntu, all commands should be executed as root
+- First install java `apt-get install openjdk-8-jre-headless`
+- Check if it's working `java -version`
+- Download the packages `wget http://mirrors.rackhosting.com/apache/lucene/solr/6.6.2/solr-6.6.2.tgz`
+- Extract the installer `tar -xf solr-6.6.2.tgz solr-6.6.2/bin/install_solr_service.sh --strip-components=2`
+- Run the installer `bash install_solr_service.sh solr-6.6.2.tgz`
+- Check if the service is up `service solr status`
+- Create this folder, it's necessary for the core creation `mkdir /var/solr/data/configsets`
+- In this version we use the new wp-solr option wich automatically creates the core, so check the wp-solr cocumentation to learn how to do this, if you need to create a core manually run `su solr -c "/opt/solr-6.6.2/bin/solr create_core -c Core_Name"` and then restart solr `service solr restart`
+
+## Solr 5.3.1
 This guide describes the installation of solr-5.3.1 on Ubuntu, all commands should be executed as root
 
 - You need to have installed apache and now install java with the following commands
@@ -36,9 +48,7 @@ This guide describes the installation of solr-5.3.1 on Ubuntu, all commands shou
 
 - Sometimes core creation fails, this fix the error `chown -R solr:solr /var/solr/ `
 
-- This will create a core, you could find it in /var/solr/data
-
--`su solr -c "/opt/solr-5.3.1/bin/solr create_core -c Core_Name"`
+- This will create a core, you could find it in /var/solr/data `su solr -c "/opt/solr-5.3.1/bin/solr create_core -c Core_Name"`
 
 -`service solr restart`
 
