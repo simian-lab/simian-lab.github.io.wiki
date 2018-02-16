@@ -123,6 +123,6 @@ Check out the complete [User Guide](https://www.wpsolr.com/guide-category/user-g
 
 - When you click the save button it will throw an error, follow the steps to end the configuration, check the [video](https://www.wpsolr.com/guide-category/wpsolr-video-gallery/#4536)
 
-- *In the externado project we use a custom schema that could be found [here](https://www.dropbox.com/s/v3a7gtqibsgj9e3/wpsolr-v5.zip?dl=0) instead of the default one*.
+- *In the externado project we use a custom schema that could be found [here](https://www.dropbox.com/s/v3a7gtqibsgj9e3/wpsolr-v5.zip?dl=0), also in the [repo](https://bitbucket.org/externado/website/src/910c5fc46977914f27a3bc9381286e61f9acc5cf/stack/solr/wpsolr-v5.zip?at=master&fileviewer=file-view-default)*.
 
 - Wp solr pro can export the plugin configuration, you can find it on the README.md file of the project
