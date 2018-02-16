@@ -18,7 +18,8 @@ This guide describes the installation of solr-6.6.2 on Ubuntu, all commands shou
 
 ### Solr Security
 - To avoid that anyone could check and modify your indexes you should add a configuration page that requires user and password to execute any action on solr like select, modify or delete your index and cores
-Warning!: Create the cores BEFORE the security changes
+
+*Warning!: Create the cores BEFORE the security changes*
 
 -This guide is really basic you should check the complete [documentation](https://lucene.apache.org/solr/guide/6_6/basic-authentication-plugin.html)
 
