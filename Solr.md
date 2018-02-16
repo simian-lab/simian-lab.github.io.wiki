@@ -115,12 +115,12 @@ Warning: WP-SOLR no longer run over this version
 
 # WP-SOLR
 
-Check the complete [User Guide](https://www.wpsolr.com/guide-category/user-guide/) and the [Videos](https://www.wpsolr.com/guide-category/wpsolr-video-gallery/)
+Check out the complete [User Guide](https://www.wpsolr.com/guide-category/user-guide/) and the [Videos](https://www.wpsolr.com/guide-category/wpsolr-video-gallery/)
 
 - On the wp-solr "Connect to your index" plugin section set the configuration like this:
 
 -Server Protocol = *http*, Server Host = *localhost* OR *server url without http and /*, Server Port = *8983* (could change), Solr index path = */solr/coreName*, key and secret if you have basic authentication plugin enable
 
-- When you click the save button it will throw an error, follow the steps to end the configuration
+- When you click the save button it will throw an error, follow the steps to end the configuration, check the [video](https://www.wpsolr.com/guide-category/wpsolr-video-gallery/#4536)
 
--In the externado project we use a custom schema that could be found [here](https://www.dropbox.com/s/v3a7gtqibsgj9e3/wpsolr-v5.zip?dl=0) instead of the default one.
+- *In the externado project we use a custom schema that could be found [here](https://www.dropbox.com/s/v3a7gtqibsgj9e3/wpsolr-v5.zip?dl=0) instead of the default one*.
