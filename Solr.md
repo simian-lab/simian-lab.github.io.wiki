@@ -120,3 +120,6 @@ Check the complete [User Guide](https://www.wpsolr.com/guide-category/user-guide
 - On the wp-solr "Connect to your index" plugin section set the configuration like this:
 
 -Server Protocol = *http*, Server Host = *localhost* OR *server url without http and /*, Server Port = *8983* (could change), Solr index path = */solr/coreName*, key and secret if you have basic authentication plugin enable
+
+- When you click the save button it will throw an error, follow the steps to end the configuration
+-In the externado project we use a custom schema that could be found here [https://www.dropbox.com/s/v3a7gtqibsgj9e3/wpsolr-v5.zip?dl=0](https://www.dropbox.com/s/v3a7gtqibsgj9e3/wpsolr-v5.zip?dl=0) instead of the default one.
