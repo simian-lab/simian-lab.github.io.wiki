@@ -14,6 +14,8 @@ This guide describes the installation of solr-6.6.2 on Ubuntu, all commands shou
 - Check if the service is up `service solr status`
 - Create this folder, it's necessary for the core creation `mkdir /var/solr/data/configsets`
 - In this version we use the new wp-solr option wich automatically creates the core, so check the [wp-solr-pro documentation](https://github.com/simian-lab/simian-lab.github.io/wiki/Solr#wp-solr) to learn how to achieve this, if you need to create a core manually run `su solr -c "/opt/solr-6.6.2/bin/solr create_core -c Core_Name"` and then restart solr `service solr restart` remember that in order to work, the solr cores needs a proper [schema.xml](http://www.solrtutorial.com/schema-xml.html)
+- All the previous version of solr commands still working on 6.6.2, so check it out if you need information about how to delete cores, empty indexes or uninstallation [check it out](https://github.com/simian-lab/simian-lab.github.io/wiki/Solr#solr-531)
+
 
 ## Solr 5.3.1
 This guide describes the installation of solr-5.3.1 on Ubuntu, all commands should be executed as root
