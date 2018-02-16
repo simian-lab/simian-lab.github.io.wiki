@@ -15,9 +15,12 @@ This guide describes the installation of solr-6.6.2 on Ubuntu, all commands shou
 - Create this folder, it's necessary for the core creation `mkdir /var/solr/data/configsets`
 - In this version we use the new wp-solr option wich automatically creates the core, so check the [wp-solr-pro documentation](https://github.com/simian-lab/simian-lab.github.io/wiki/Solr#wp-solr) to learn how to achieve this, if you need to create a core manually run `su solr -c "/opt/solr-6.6.2/bin/solr create_core -c Core_Name"` and then restart solr `service solr restart` remember that in order to work, the solr cores needs a proper [schema.xml](http://www.solrtutorial.com/schema-xml.html)
 - All the previous version of solr commands still working on 6.6.2, if you need information about how to delete cores, empty indexes or uninstallation [check it out](https://github.com/simian-lab/simian-lab.github.io/wiki/Solr#solr-531)
+
 ### Solr Security
 - To avoid that anyone could check and modify your indexes you should add a configuration page that requires user and password to execute any action on solr like select, modify or delete your index and cores
 Warning!: Create the cores BEFORE the security changes
+
+-This guide is really basic you should check the complete [documentation](https://lucene.apache.org/solr/guide/6_6/basic-authentication-plugin.html)
 
 -Check the solr installation folder and create the security file on it `vi /var/solr/data/security.json`
 
@@ -33,6 +36,12 @@ Warning!: Create the cores BEFORE the security changes
       "role":"admin"}],
    "user-role":{"solr":"admin"}
 }}```
+
+-This will create a default user called 'solr', with a password 'SolrRocks'
+
+-Changes the permissions over the file `chown solr:solr /var/solr/data/security.json`
+
+-Restart solr `service solr restart`
 
 
 ## Solr 5.3.1
