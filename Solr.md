@@ -115,18 +115,8 @@ Warning: WP-SOLR no longer run over this version
 
 # WP-SOLR
 
-- [User Guide](https://www.wpsolr.com/guide-category/user-guide/)
+Check the complete [User Guide](https://www.wpsolr.com/guide-category/user-guide/) and the [Videos](https://www.wpsolr.com/guide-category/wpsolr-video-gallery/)
 
-- wp-solr needs [THIS](https://www.wpsolr.com/kb/apache-solr/apache-solr-configuration-files/) configurations files 
+- On the wp-solr "Connect to your index" plugin section set the configuration like this:
 
-- Copy the conf files on your core like this:
-
--`cp ~/solrconfig.xml /var/solr/data/Core_Name/conf/`
-
--`cp ~/schema.xml /var/solr/data/Core_Name/conf/`
-
--`cp ~/solrconfig.xml /opt/solr-5.3.1/example/files/conf/`
-
--`cp ~/schema.xml /opt/solr-5.3.1/example/files/conf/`
-
--`service solr restart`
+-Server Protocol = *http*, Server Host = *localhost* OR *server url without http and /*, Server Port = *8983* (could change), Solr index path = */solr/coreName*, key and secret if you have basic authentication plugin enable
