@@ -11,7 +11,7 @@ This article is about [Tsung](http://tsung.erlang-projects.org/) a very useful t
      * `cd tsung-1.6.0`
      * `./configure`
      * `make`
-     * `make install`
+     * `sudo make install`
   * Check the version of tsung installed on your system
      * `tsung -v`
   * Use this example file
