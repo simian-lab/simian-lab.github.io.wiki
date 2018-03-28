@@ -1,6 +1,6 @@
 This article is about [Tsung](http://tsung.erlang-projects.org/) a very useful tool for stress and load tests
 
-# Installation
+# Installation & Use
   * [Here](https://sarojqaengineer.wordpress.com/2015/10/06/tsung-installation-ubuntu/) is a post about the installation, we will copy paste all the steps just in case, the [official](http://tsung.erlang-projects.org/user_manual/installation.html) installation is way too complicated than this
   * Install in ubuntu 16.04 machine, it's highly recommended to use a EC2 instance because of the network and memory necessities
   * Install Erlang dependencies and other packages required for building reports:
@@ -12,3 +12,19 @@ This article is about [Tsung](http://tsung.erlang-projects.org/) a very useful t
      * `./configure`
      * `make`
      * `make install`
+  * Check the version of tsung installed on your system
+     * `tsung -v`
+  * Use this example file
+  * Run the test
+     * `tsung -f /path/example.xml start`
+  * To check the logs you need to compile them first:
+     * Go to the directory that the console prints `cd ~/.tsung/log/20150923-1239`
+     * Generate graphical Report `/usr/lib/tsung/bin/tsung_stats.pl`
+     * Run the report.html in a browser
+     * For practical uses we installed an apache server and link it to the log folder:
+         * `sudo apt-get install apache2`
+         * `sudo service apache2 restart`
+         * `sudo rm -rf /var/www/html/`
+         * `sudo ln -s /home/ubuntu/.tsung/log /var/www/html`
+
+    
