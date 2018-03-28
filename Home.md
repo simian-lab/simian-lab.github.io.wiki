@@ -12,6 +12,7 @@ Looking for our coding standards? get to them [[here|coding standards]].
 * [[Gulp|Gulp]]
 * [[Progressive Web Apps|Progressive-Web-Apps-(PWA)]]
 * [[Vagrant|Vagrant]]
+* [[Varnish|Varnish]]
 * [[WordPress|wordpress]]
 
 ## [[Some useful tools|tools]]
