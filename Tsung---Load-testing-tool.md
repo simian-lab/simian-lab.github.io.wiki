@@ -15,7 +15,7 @@ This article is about [Tsung](http://tsung.erlang-projects.org/) a very useful t
      * `sudo make install`
   * Check the version of tsung installed on your system
      * `tsung -v`
-  * Use this example file
+  * Use [this](https://drive.google.com/file/d/164_dt8wsk-cqXTrEuCrnvCyX_brCMw2m/view) example file
   * Run the test
      * `tsung -f /path/example.xml start`
   * To check the logs you need to compile them first:
