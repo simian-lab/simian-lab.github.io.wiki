@@ -1,0 +1,8 @@
+This article is about [Tsung](http://tsung.erlang-projects.org/) a very useful tool for stress and load tests
+
+# Installation
+  * [Here](https://sarojqaengineer.wordpress.com/2015/10/06/tsung-installation-ubuntu/) is a post about the installation, we will copy paste here anyway, the official installation is way too complicated than this
+  * Install in ubuntu 16.04 machine it's highly recommendend to use a EC2 instance for network and memory necesities
+  * Install Erlang dependencies and other packages required for building reports:
+     * `apt-get install erlang gnuplot libtemplate-perl`
+  * asd
