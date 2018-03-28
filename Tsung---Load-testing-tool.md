@@ -16,6 +16,7 @@ This article is about [Tsung](http://tsung.erlang-projects.org/) a very useful t
   * Check the version of tsung installed on your system
      * `tsung -v`
   * Use [this](https://drive.google.com/file/d/164_dt8wsk-cqXTrEuCrnvCyX_brCMw2m/view) example file
+  * Find all the documentation to understand the config file [here](http://tsung.erlang-projects.org/user_manual/conf-file.html)
   * Run the test
      * `tsung -f /path/example.xml start`
   * To check the logs you need to compile them first:
