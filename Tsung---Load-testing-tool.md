@@ -5,4 +5,10 @@ This article is about [Tsung](http://tsung.erlang-projects.org/) a very useful t
   * Install in ubuntu 16.04 machine it's highly recommendend to use a EC2 instance for network and memory necesities
   * Install Erlang dependencies and other packages required for building reports:
      * `apt-get install erlang gnuplot libtemplate-perl`
-  * asd
+  * Install tsung:
+     * `wget http://tsung.erlang-projects.org/dist/tsung-1.6.0.tar.gz`
+     * `tar zxvf tsung-1.6.0.tar.gz`
+     * `cd tsung-1.6.0`
+     * `./configure`
+     * `make`
+     * `make install`
