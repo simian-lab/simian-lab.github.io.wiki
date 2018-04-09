@@ -9,6 +9,7 @@ Looking for our coding standards? get to them [[here|coding standards]].
 ## Important themes
 * [[Cascading Style Sheets|Cascading-Style-Sheets]]
 * [[Facebook Instant Articles|Facebook-Instant-Articles]]
+* [[Git|Git]]
 * [[Gulp|Gulp]]
 * [[Progressive Web Apps|Progressive-Web-Apps-(PWA)]]
 * [[Vagrant|Vagrant]]
