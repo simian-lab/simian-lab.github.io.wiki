@@ -5,6 +5,9 @@
 * [[Webfont Generator | http://www.fontsquirrel.com/tools/webfont-generator]]
 * [Fonts Converter](https://everythingfonts.com/otf-to-svg)
 
+# Development
+* [Wordpress Hooks List](http://hookr.io/)
+
 # Design
 * [[Animate.css|https://daneden.github.io/animate.css/]]: A lot of CSS animations.
 * [[cssreference.io|http://cssreference.io/]]: A free visual guide to CSS.
