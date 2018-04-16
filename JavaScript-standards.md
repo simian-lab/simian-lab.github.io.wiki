@@ -102,6 +102,21 @@ function yup(name, options, args) {
   // ...stuff...
 }
 ```
+- On callback functions and nested functions, use arrow functions instead of the `function` keyword, looks better and fixes a number of dificulties.
+
+```JavaScript
+// bad
+[1, 2, 3].map(function (x) {
+  const y = x + 1;
+  return x * y;
+});
+
+// good
+[1, 2, 3].map((x) => {
+  const y = x + 1;
+  return x * y;
+});
+```
 # Variables
 - We used to use `var` to declare variables, but it has been falling out of use since is the weakest signal to define a JS variable, [as stated here, for example](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75), so now we opt to use `var`. Not doing so will result in global variables.
 ```JavaScript
@@ -170,23 +185,6 @@ function() {
   return true;
 }
 ```
-# Callback functions and Nested functions
-- On callback functions and nested functions, use arrow functions instead of the `function` keyword, looks better and fixes a number of dificulties.
-
-```JavaScript
-// bad
-[1, 2, 3].map(function (x) {
-  const y = x + 1;
-  return x * y;
-});
-
-// good
-[1, 2, 3].map((x) => {
-  const y = x + 1;
-  return x * y;
-});
-```
-
 # Conditional Expressions
 - Use `===` and ``!==`` over ``==`` and ``!=``.
 - Conditional expressions are evaluated using coercion with the ``ToBoolean`` method and always follow these simple rules (try yo always use them as shortcuts):
