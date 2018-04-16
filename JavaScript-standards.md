@@ -103,13 +103,16 @@ function yup(name, options, args) {
 }
 ```
 # Variables
-- Always use `var` to declare variables. Not doing so will result in global variables.
+- We used to use `var` to declare variables, but it has been falling out of use since is the weakest signal to define a JS variable, [as stated here, for example](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75), so now we opt to use `var`. Not doing so will result in global variables.
 ```JavaScript
 // bad
-superPower = new SuperPower();
+superPower = 'My awesome power';
+
+// bad
+var superPower = 'My awesome power';
 
 // good
-var superPower = new SuperPower();
+let superPower = 'My awesome power';
 ```
 - Asing variables at the top of their scope.
 ```JavaScript
