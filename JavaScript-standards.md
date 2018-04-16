@@ -114,7 +114,7 @@ var superPower = 'My awesome power';
 // good
 let superPower = 'My awesome power';
 ```
-- Asing variables at the top of their scope.
+- Asign variables at the top of their scope.
 ```JavaScript
 // bad
 function() {
@@ -170,6 +170,23 @@ function() {
   return true;
 }
 ```
+# Callback functions and Nested functions
+- On callback functions and nested functions, use arrow functions instead of the `function` keyword, looks better and fixes a number of dificulties.
+
+```JavaScript
+// bad
+[1, 2, 3].map(function (x) {
+  const y = x + 1;
+  return x * y;
+});
+
+// good
+[1, 2, 3].map((x) => {
+  const y = x + 1;
+  return x * y;
+});
+```
+
 # Conditional Expressions
 - Use `===` and ``!==`` over ``==`` and ``!=``.
 - Conditional expressions are evaluated using coercion with the ``ToBoolean`` method and always follow these simple rules (try yo always use them as shortcuts):
@@ -208,6 +225,6 @@ if (collection.length) {
 - Use prefixes like `FIXME` and `TODO` to point out issues. The actions are `FIXME -- need to figure this out` or `TODO -- need to implement`.
 
 # Some helpful links
-
+* [13 Noteworthy points from Google's Javascript Style Guide](https://medium.freecodecamp.org/google-publishes-a-javascript-style-guide-here-are-some-key-lessons-1810b8ad050b)
 * [45 Useful JavaScript Tips, Tricks and Best Practices](http://flippinawesome.org/2013/12/23/45-useful-javascript-tips-tricks-and-best-practices/)
 * [The Essentials of Writing High Quality JavaScript](http://code.tutsplus.com/tutorials/the-essentials-of-writing-high-quality-javascript--net-15145)
