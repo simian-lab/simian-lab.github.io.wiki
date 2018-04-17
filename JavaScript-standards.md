@@ -16,15 +16,15 @@ if (test) {
 # Strings
 - For consistency single-quotes (') are preferred to double-quotes ("). This is helpful when creating strings that include HTML.
 ```JavaScript
-var msg = 'This is some HTML';
+let msg = 'This is some HTML';
 ```
 - Strings longer than 80 characters should be written across multiple lines using string concatenation.
 ```JavaScript
 // bad
-var errorMessage = 'This is a super long error that was thrown because of Batman. When you stop to think about how Batman had anything to do with this, you would get nowhere fast.';
+let errorMessage = 'This is a super long error that was thrown because of Batman. When you stop to think about how Batman had anything to do with this, you would get nowhere fast.';
 
 // bad
-var errorMessage = 'This is a super long error that \
+let errorMessage = 'This is a super long error that \
 was thrown because of Batman. \
 When you stop to think about \
 how Batman had anything to do \
@@ -32,7 +32,7 @@ with this, you would get nowhere \
 fast.';
 
 // good
-var errorMessage = 'This is a super long error that ' +
+let errorMessage = 'This is a super long error that ' +
   'was thrown because of Batman. ' +
   'When you stop to think about ' +
   'how Batman had anything to do ' +
@@ -57,7 +57,7 @@ var errorMessage = 'This is a super long error that ' +
 ```JavaScript
 // bad
 function() {
-  var self = this;
+  let self = this;
   return function() {
     console.log(self);
   };
@@ -65,7 +65,7 @@ function() {
 
 // bad
 function() {
-  var that = this;
+  let that = this;
   return function() {
     console.log(that);
   };
@@ -73,7 +73,7 @@ function() {
 
 // good
 function() {
-  var _this = this;
+  let _this = this;
   return function() {
     console.log(_this);
   };
@@ -118,7 +118,7 @@ function yup(name, options, args) {
 });
 ```
 # Variables
-- We used to use `var` to declare variables, but it has been falling out of use since is the weakest signal to define a JS variable, [as stated here, for example](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75), so now we opt to use `var`. Not doing so will result in global variables.
+- We used to use `var` to declare variables, but it has been falling out of use since is the weakest signal to define a JS variable, [as stated here, for example](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75), so now we opt to use `let`. Not doing so will result in global variables.
 ```JavaScript
 // bad
 superPower = 'My awesome power';
@@ -138,7 +138,7 @@ function() {
 
   //..other stuff..
 
-  var name = getName();
+  let name = getName();
 
   if (name === 'test') {
     return false;
@@ -149,7 +149,7 @@ function() {
 
 // good
 function() {
-  var name = getName();
+  let name = getName();
 
   test();
   console.log('doing stuff..');
@@ -165,7 +165,7 @@ function() {
 
 // bad
 function() {
-  var name = getName();
+  let name = getName();
 
   if (!arguments.length) {
     return false;
@@ -180,7 +180,7 @@ function() {
     return false;
   }
 
-  var name = getName();
+  let name = getName();
 
   return true;
 }
