@@ -4,6 +4,11 @@
 * [[GenerateWP | http://generatewp.com/]]: generate wordpress queries, register_post_type and more.
 * [[Webfont Generator | http://www.fontsquirrel.com/tools/webfont-generator]]
 * [Fonts Converter](https://everythingfonts.com/otf-to-svg)
+* [Basic regex generator](https://txt2re.com/)
+
+# Transform things
+* [Convert CSV to SQL](http://www.convertcsv.com/csv-to-sql.htm)
+* [Unix time converter](https://espanol.epochconverter.com/)
 
 # Development
 * [Wordpress Hooks List](http://hookr.io/)
