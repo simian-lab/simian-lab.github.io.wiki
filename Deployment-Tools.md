@@ -7,7 +7,7 @@ In some cases, install a tool like jenkins, shippable or pipelines is just too c
 3. Use that key on Github/Bitbucket to gain read-only access to the repository.
 4. Clone through git the repository on the folder you want to use (normally `/var/www/`)
 5. Change all the permissions to write in the project folder (This is important for apache to load the git commands) `sudo chmod o+rw -R /path-to/project/`
-6. Copy the ssh access key you create on step 2 into the apache folder `sudo cp .ssh/id_rsa /var/www/.ssh/; sudo cp .ssh/id_rsa.pub /var/www/.ssh/;` Note: Make sure that both keys maintain the same permissions they had at their original directory. 
+6. Copy the ssh access key you create on step 2 into the apache folder `sudo cp ~/.ssh/id_rsa /var/www/.ssh/; sudo cp .ssh/id_rsa.pub /var/www/.ssh/;` Note: Make sure that both keys maintain the same permissions they had at their original directory. 
 7. Set the owner to apache `sudo chown -R www-data:www-data /var/www/`
 8. Add a Bitbucket Webhook pointing to the script in the server that triggers with _"Repository push"_ Example: https://your.domain.com/deployment-script.php
 
