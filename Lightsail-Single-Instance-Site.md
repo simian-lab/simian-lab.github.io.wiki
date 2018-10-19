@@ -13,34 +13,33 @@ If you need to have a SSL certificate
 * Certbot
 
 To install everyting (except certbot and git) you can use the following bash script
-``
-sudo su
-apt-get update -y
-if ! dpkg -s apache2 >/dev/null; then
-  apt-get install apache2 -y
-fi
-if ! dpkg -s php >/dev/null; then
-  apt-get install php -y
-  apt-get install libapache2-mod-php -y
-  apt-get install php-{curl,mbstring,mysql,xml} -y 
-fi
 
-if ! dpkg -s mysql-server >/dev/null; then
-  debconf-set-selections <<< 'mysql-server mysql-server/root_password password s1m14n'
-  debconf-set-selections <<< 'mysql-server mysql-server/root_password_again password s1m14n'
-  apt-get -y install mysql-server
-fi
+	sudo su
+	apt-get update -y
+	if ! dpkg -s apache2 >/dev/null; then
+	  apt-get install apache2 -y
+	fi
+	if ! dpkg -s php >/dev/null; then
+	  apt-get install php -y
+	  apt-get install libapache2-mod-php -y
+	  apt-get install php-{curl,mbstring,mysql,xml} -y 
+	fi
 
-if ! dpkg -s varnish >/dev/null; then
-  apt-get install varnish -y
-fi
+	if ! dpkg -s mysql-server >/dev/null; then
+	  debconf-set-selections <<< 'mysql-server mysql-server/root_password password s1m14n'
+	  debconf-set-selections <<< 'mysql-server mysql-server/root_password_again password s1m14n'
+	  apt-get -y install mysql-server
+	fi
 
-a2enmod rewrite
-systemctl enable apache2.service
-systemctl enable mysql.service
-systemctl restart apache2.service
-exit
-``
+	if ! dpkg -s varnish >/dev/null; then
+	  apt-get install varnish -y
+	fi
+
+	a2enmod rewrite
+	systemctl enable apache2.service
+	systemctl enable mysql.service
+	systemctl restart apache2.service
+	exit
 
 Once you've installed everything, you need to configure both Apache and Varnish to listen to correct ports (our default config is that varnish recieves the requests on port 80, and forwards them if needed to Apache on port 8080). To do that, follow this steps:
 * Modify apache to run on port 8080. For that, change the port on `/etc/apache2/ports.conf` and on the default virtualhost site configuration (if you're using the default, otherwise change it on your specific virtualhost site). That is located on `/etc/apache2/sites-available`. After this, restart apache.
