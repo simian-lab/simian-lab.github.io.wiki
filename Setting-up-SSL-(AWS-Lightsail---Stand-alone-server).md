@@ -12,3 +12,7 @@ SSLCertificateChainFile "/etc/letsencrypt/live/YOUR_DOMAIN_NAME/fullchain.pem"
 ```
 
 Also, change your default virtualhost `ServerName` to your domain, both in the ssl virtualhost config and the default virtualhost config. After that, enable the ssl site with `a2ensite default-ssl.conf` , enable ssl module for Apache with `a2enmod ssl` and restart Apache.
+
+Here are some useful links we used to make this guide:
+* https://www.digitalocean.com/community/tutorials/how-to-use-certbot-standalone-mode-to-retrieve-let-s-encrypt-ssl-certificates-on-ubuntu-16-04
+* https://community.letsencrypt.org/t/ssl-on-ubuntu-16-04-with-apache-and-varnish/62500/9
