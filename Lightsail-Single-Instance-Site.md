@@ -213,8 +213,10 @@ Once you've installed everything, you need to configure both Apache and Varnish 
       sudo systemctl daemon-reload
       sudo systemctl restart varnish
 
+You can check the services are running on the correct port with `sudo netstat -tulpn`. You may want to check out the [PHP Deployment tools guide](https://github.com/simian-lab/simian-lab.github.io/wiki/Deployment-Tools) and the [Lightsail SSL setup guide](https://github.com/simian-lab/simian-lab.github.io/wiki/Setting-up-SSL-(AWS-Lightsail---Stand-alone-server))
+
 Here are some links we used on this process:
-https://www.techrepublic.com/article/how-to-speed-up-apache-with-varnish-http-cache/
-https://www.varnish-software.com/wiki/content/tutorials/varnish/varnish_ubuntu.html
-https://docs.varnish-software.com/tutorials/hitch-letsencrypt/
+* https://www.techrepublic.com/article/how-to-speed-up-apache-with-varnish-http-cache/
+* https://www.varnish-software.com/wiki/content/tutorials/varnish/varnish_ubuntu.html
+* https://docs.varnish-software.com/tutorials/hitch-letsencrypt/
 
