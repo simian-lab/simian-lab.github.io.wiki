@@ -9,7 +9,9 @@ To set a wordpress site on Lightsail, you need to have a ligthsail instance with
 * MySQL
 * Varnish
 * Git
+
 If you need to have a SSL certificate
+
 * Certbot
 
 To install everyting (except certbot and git) you can use the following bash script
