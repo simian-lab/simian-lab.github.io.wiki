@@ -45,15 +45,15 @@ Once you've installed everything, you need to configure both Apache and Varnish 
 * Modify apache to run on port 8080. For that, change the port on `/etc/apache2/ports.conf` and on the default virtualhost site configuration (if you're using the default, otherwise change it on your specific virtualhost site). That is located on `/etc/apache2/sites-available`. After this, restart apache.
 * Modify varnish to run on port 80. For that, change `/etc/default/varnish` config file, and replace port 6081 with 80. You also need to change the systemctl daemon config, to make the varnish run on 80 when you start it. Create a new file `/etc/systemd/system/varnish.service` and add this lines (similar to the ones on `/etc/default/varnish`).
 
-    DAEMON _OPTS="-a :80\
-      -T localhost:6082
-      -f /etc/varnish/default.vcl
-      -s malloc,256m"
-      -S /etc/varnish/secret
+      DAEMON _OPTS="-a :80\
+        -T localhost:6082
+        -f /etc/varnish/default.vcl
+        -s malloc,256m"
+        -S /etc/varnish/secret
 
 * Modify `/etc/varnish/default.vcl` for this one, that holds config for wordpress, as well as an exception to let certbot handle the certificate through varnish
 
-# A heavily customized VCL to support WordPress
+      # A heavily customized VCL to support WordPress
       # Some items of note:
       # - Allows for https (Via X-Forwarded-Proto)
       # - Supports admin cookies for wp-admin
@@ -210,8 +210,8 @@ Once you've installed everything, you need to configure both Apache and Varnish 
 
 * Reload the systemctl daemon and restart varnish
 
-    sudo systemctl daemon-reload
-    sudo systemctl restart varnish
+      sudo systemctl daemon-reload
+      sudo systemctl restart varnish
 
 Here are some links we used on this process:
 https://www.techrepublic.com/article/how-to-speed-up-apache-with-varnish-http-cache/
