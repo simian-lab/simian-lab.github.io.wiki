@@ -17,6 +17,9 @@ To get the certificate:
 
       sudo certbot certonly -d {{YOUR_DOMAIN}} --authenticator webroot -w {{ROOT_PATH}}
 
+* Ensure the certificate auto renewal: For this, just run this command and make sure the certificate can be renewed properly (certbot handles the cron to renew the certificates)
+
+      sudo certbot renew --dry-run
 
 ## Telling Apache about the Certificate
 Next, you'll need to make sure the ssl port (443) directs the traffic accordingly. Usually, Apache has a virtualhost file that's configured to serve HTTPS, just change the route of the certificate
