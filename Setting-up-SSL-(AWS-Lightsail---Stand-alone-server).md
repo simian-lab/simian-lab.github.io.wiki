@@ -1,7 +1,22 @@
 We've talked a bit about setting up HTTPS on a Wordpress site that's hosted on AWS Opsworks service [on this guide](https://github.com/simian-lab/simian-lab.github.io/wiki/Setting-up-SSL-(AWS---Wordpress)), but if you're using Lightsail or a stand-alone server that uses apache, the process is a bit diferent.
 
 ## Getting the certificate
-[This guide](https://medium.com/unicorn-supplies/ssl-for-aws-lightsail-wordpress-8053359a774f) gives a good run through of the process, but basically, you can get `letsencrypt` and use it to generate a certificate on the app root.
+
+Before you get the certificate, make sure your site is responding to the HTTP address of the domain you want to request the certificate.
+
+We will need Certbot to generate the certificate, if you've followed [this Lightsail guide](https://github.com/simian-lab/simian-lab.github.io/wiki/Lightsail-Single-Instance-Site), you should have the correct varnish config to let Certbot make the validations through varnish.
+
+To get the certificate:
+* Install Certbot
+
+      sudo add-apt-repository ppa:certbot/certbot
+      sudo apt-get update
+      sudo apt-get install certbot
+
+* Get the certificate only (replace {{YOUR_DOMAIN}} with your corresponding domain and {{ROOT_PATH}} with your site's path, by default it should be `/var/www/html/` ). You can add more domains if you add another `-d {{OTHER_DOMAIN}}` to the command (for example, if you need www.*) 
+
+      sudo certbot certonly -d {{YOUR_DOMAIN}} --authenticator webroot -w {{ROOT_PATH}}
+
 
 ## Telling Apache about the Certificate
 Next, you'll need to make sure the ssl port (443) directs the traffic accordingly. Usually, Apache has a virtualhost file that's configured to serve HTTPS, just change the route of the certificate
