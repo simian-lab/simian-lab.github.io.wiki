@@ -45,6 +45,8 @@ To install everyting (except certbot and git) you can use the following bash scr
 
 Once you've installed everything, you need to configure both Apache and Varnish to listen to correct ports (our default config is that varnish recieves the requests on port 80, and forwards them if needed to Apache on port 8080). To do that, follow this steps:
 * Modify apache to run on port 8080. For that, change the port on `/etc/apache2/ports.conf` and on the default virtualhost site configuration (if you're using the default, otherwise change it on your specific virtualhost site). That is located on `/etc/apache2/sites-available`. After this, restart apache.
+* **FOR WORDPRESS**: You will need to allow rewrite to avoid 404 errors, to do that, run `sudo a2enmod rewrite
+` and set the `AllowOverride` config to `All` (this is located on `/etc/apache2/apache2.conf` or in your virtualhost custom config, if you're using one different from the default one).
 * Modify varnish to run on port 80. For that, change `/etc/default/varnish` config file, and replace port 6081 with 80. You also need to change the systemctl daemon config, to make the varnish run on 80 when you start it. Create a new file `/etc/systemd/system/varnish.service` and add this lines (similar to the ones on `/etc/default/varnish`).
 
       DAEMON _OPTS="-a :80\
