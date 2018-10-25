@@ -22,7 +22,7 @@ To get the certificate:
       sudo certbot renew --dry-run
 
 ## Telling Apache about the Certificate
-Next, you'll need to make sure the ssl port (443) directs the traffic accordingly. Usually, Apache has a virtualhost file that's configured to serve HTTPS (located on `/etc/apache2/sites-available*default-ssl.conf`), just change the route of the certificate
+Next, you'll need to make sure the ssl port (443) directs the traffic accordingly. Usually, Apache has a virtualhost file that's configured to serve HTTPS (located on `/etc/apache2/sites-available/default-ssl.conf`), just change the route of the certificate
 ```
 SSLCertificateFile "/etc/letsencrypt/live/YOUR_DOMAIN_NAME/cert.pem"
 SSLCertificateKeyFile "/etc/letsencrypt/live/YOUR_DOMAIN_NAME/privkey.pem"
