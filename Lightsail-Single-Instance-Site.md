@@ -24,7 +24,7 @@ To install everyting (except certbot and git) you can use the following bash scr
 	if ! dpkg -s php >/dev/null; then
 	  apt-get install php -y
 	  apt-get install libapache2-mod-php -y
-	  apt-get install php-{curl,mbstring,mysql,xml} -y 
+	  apt-get install php-{curl,mbstring,mysql,xml,gd} -y 
 	fi
 
 	if ! dpkg -s mysql-server >/dev/null; then
