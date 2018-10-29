@@ -29,6 +29,24 @@ SSLCertificateKeyFile "/etc/letsencrypt/live/YOUR_DOMAIN_NAME/privkey.pem"
 SSLCertificateChainFile "/etc/letsencrypt/live/YOUR_DOMAIN_NAME/fullchain.pem"
 ```
 
+**IF YOU USE VARNISH:** Remember that varnish should be on port 80 (if you followed [this lightsail guide](https://github.com/simian-lab/simian-lab.github.io/wiki/Lightsail-Single-Instance-Site)), so you need to send the traffic to varnish instead of serving it directly. To do that, remove the line `DocumentRoot` and put this on your ssl virtualhost config.
+
+```
+ProxyPreserveHost On
+ProxyPass / http://127.0.0.1:80/
+ProxyPassReverse / http://127.0.0.1:80/
+RequestHeader set X-Forwarded-Port "443"
+RequestHeader set X-Forwarded-Proto "https"
+```
+
+After that, and before you restart apache to take your config, run this commands (you can also run `apachectl configtest` to make sure your virtualhost syntaxis is correct)
+
+```
+sudo a2enmod headers
+sudo a2enmod proxy
+sudo a2enmod proxy_http
+```
+
 Also, change your default virtualhost `ServerName` to your domain, both in the ssl virtualhost config and the default virtualhost config. After that, enable the ssl site with `a2ensite default-ssl.conf` , enable ssl module for Apache with `a2enmod ssl` and restart Apache.
 
 Here are some useful links we used to make this guide:
