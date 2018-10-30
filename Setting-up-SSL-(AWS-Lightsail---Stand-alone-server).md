@@ -46,8 +46,15 @@ sudo a2enmod headers
 sudo a2enmod proxy
 sudo a2enmod proxy_http
 ```
+**IF IT'S A WORDPRESS,** remember to also set your `siteurl` and `home` options to the HTTPS url of your site (those options are on `wp_options` table) or all your required assets will load on HTTP and break your site. Also, sometimes you can get stuck on a redirect loop, becuase wordpress will try to set the correct protocol even if it's there already, so in order to fix that you must put this lines on your corresponding `wp-config.php`
 
-Also, change your default virtualhost `ServerName` to your domain, both in the ssl virtualhost config and the default virtualhost config. After that, enable the ssl site with `a2ensite default-ssl.conf` , enable ssl module for Apache with `a2enmod ssl` and restart Apache.
+```
+if ( isset( $_SERVER['HTTP_X_FORWARDED_PROTO'] ) && 'https' == $_SERVER['HTTP_X_FORWARDED_PROTO'] ) {
+  $_SERVER['HTTPS'] = 'on';
+}
+```
+
+**Finally**, change your default virtualhost `ServerName` to your domain, both in the ssl virtualhost config and the default virtualhost config. After that, enable the ssl site with `a2ensite default-ssl.conf` , enable ssl module for Apache with `a2enmod ssl` and restart Apache.
 
 Here are some useful links we used to make this guide:
 * https://www.digitalocean.com/community/tutorials/how-to-use-certbot-standalone-mode-to-retrieve-let-s-encrypt-ssl-certificates-on-ubuntu-16-04
