@@ -54,6 +54,25 @@ Once you've installed everything, you need to configure both Apache and Varnish 
         -f /etc/varnish/default.vcl
         -s malloc,256m"
         -S /etc/varnish/secret
+OR
+
+      [Unit]
+      Description=Varnish HTTP accelerator
+      Documentation=https://www.varnish-cache.org/docs/4.1/ man:varnishd
+      
+      [Service]
+      Type=simple
+      LimitNOFILE=131072
+      LimitMEMLOCK=82000
+      ExecStart=/usr/sbin/varnishd -j unix,user=vcache -F -a :80 -T localhost:6082 -f /etc/varnish/default.vcl -S /etc/varnish/secret -s malloc,256m
+      ExecReload=/usr/share/varnish/reload-vcl
+      ProtectSystem=full
+      ProtectHome=true
+      PrivateTmp=true
+      PrivateDevices=true
+
+      [Install]
+      WantedBy=multi-user.target
 
 * Modify `/etc/varnish/default.vcl` for this one, that holds config for wordpress, as well as an exception to let certbot handle the certificate through varnish
 
