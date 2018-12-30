@@ -49,13 +49,6 @@ Once you've installed everything, you need to configure both Apache and Varnish 
 ` and set the `AllowOverride` config to `All` (this is located on `/etc/apache2/apache2.conf` or in your virtualhost custom config, if you're using one different from the default one).
 * Modify varnish to run on port 80. For that, change `/etc/default/varnish` config file, and replace port 6081 with 80. You also need to change the systemctl daemon config, to make the varnish run on 80 when you start it. Create a new file `/etc/systemd/system/varnish.service` and add this lines (similar to the ones on `/etc/default/varnish`).
 
-      DAEMON _OPTS="-a :80\
-        -T localhost:6082
-        -f /etc/varnish/default.vcl
-        -s malloc,256m"
-        -S /etc/varnish/secret
-OR
-
       [Unit]
       Description=Varnish HTTP accelerator
       Documentation=https://www.varnish-cache.org/docs/4.1/ man:varnishd
