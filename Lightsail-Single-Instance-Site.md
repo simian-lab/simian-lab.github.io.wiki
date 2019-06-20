@@ -45,7 +45,7 @@ To install everyting (except certbot and git) you can use the following bash scr
 
 Once you've installed everything, you need to configure both Apache and Varnish to listen to correct ports (our default config is that varnish recieves the requests on port 80, and forwards them if needed to Apache on port 8080). To do that, follow this steps:
 * Modify apache to run on port 8080. For that, change the port on `/etc/apache2/ports.conf` and on the default virtualhost site configuration (if you're using the default, otherwise change it on your specific virtualhost site). That is located on `/etc/apache2/sites-available`. After this, restart apache.
-* For security reasons we modified the virtualhost config, please edit your server in the directory `/etc/apache2/ports.conf`, if you don't have a domain yet, temporary comment the lines ServerAlias and the lines after the comment _" # Canonical host, domain.com"_
+* For security reasons we modified the virtualhost config, please edit your server in the directory `/etc/apache2/sites-available/your-virtualhost.conf`, if you don't have a domain yet, temporary comment the lines ServerAlias and the lines after the comment _" # Canonical host, domain.com"_
 
       <VirtualHost *:8080>
         ServerName domain.com
