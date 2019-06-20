@@ -1,5 +1,7 @@
 We've talked a bit about setting up HTTPS on a Wordpress site that's hosted on AWS Opsworks service [on this guide](https://github.com/simian-lab/simian-lab.github.io/wiki/Setting-up-SSL-(AWS---Wordpress)), but if you're using Lightsail or a stand-alone server that uses apache, the process is a bit diferent.
 
+Please before start this guide enable the **HTTPS port 443** on the network panel of your Lightsail instance
+
 ## Getting the certificate
 
 Before you get the certificate, make sure your site is responding to the HTTP address of the domain you want to request the certificate.
