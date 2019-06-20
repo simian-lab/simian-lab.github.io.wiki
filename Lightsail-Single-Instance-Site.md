@@ -45,6 +45,50 @@ To install everyting (except certbot and git) you can use the following bash scr
 
 Once you've installed everything, you need to configure both Apache and Varnish to listen to correct ports (our default config is that varnish recieves the requests on port 80, and forwards them if needed to Apache on port 8080). To do that, follow this steps:
 * Modify apache to run on port 8080. For that, change the port on `/etc/apache2/ports.conf` and on the default virtualhost site configuration (if you're using the default, otherwise change it on your specific virtualhost site). That is located on `/etc/apache2/sites-available`. After this, restart apache.
+* On your virtualhost use a template like this for security reasons, if you don't have a domain yet, comment the lines wich contains it
+
+      <VirtualHost *:8080>
+        ServerName domain.com
+        ServerAlias wordpress
+        DocumentRoot /var/www/html
+      
+        <Directory /var/www/html>
+          Options FollowSymLinks
+          AllowOverride All
+          Require all granted
+        </Directory>
+      
+        <Directory />
+          Options FollowSymLinks
+          AllowOverride None
+        </Directory>
+      
+        <Location /server-status>
+          SetHandler server-status
+      
+          Require local
+      
+        </Location>
+      
+        RewriteEngine On
+      
+        # Set the log level to warning for all modules
+        LogLevel warn
+      
+        ErrorLog /var/log/apache2/wordpress-error.log
+        CustomLog /var/log/apache2/wordpress-access.log combined
+      
+      
+        # Canonical host, domain.com
+        RewriteCond %{HTTP_HOST}   !^domain.com [NC]
+        RewriteCond %{HTTP_HOST}   !^$
+        RewriteRule ^/(.*)$        http://domain.com/$1 [L,R=301]
+      
+        RewriteCond %{DOCUMENT_ROOT}/system/maintenance.html -f
+        RewriteCond %{SCRIPT_FILENAME} !maintenance.html
+        RewriteRule ^.*$ /system/maintenance.html [L,R=503]
+      </VirtualHost>
+
 * **FOR WORDPRESS**: You will need to allow rewrite to avoid 404 errors, to do that, run `sudo a2enmod rewrite
 ` and set the `AllowOverride` config to `All` (this is located on `/etc/apache2/apache2.conf` or in your virtualhost custom config, if you're using one different from the default one).
 * Modify varnish to run on port 80. For that, change `/etc/default/varnish` config file, and replace port 6081 with 80. You also need to change the systemctl daemon config, to make the varnish run on 80 when you start it. Create a new file `/etc/systemd/system/varnish.service` and add this lines (similar to the ones on `/etc/default/varnish`).
