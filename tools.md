@@ -35,6 +35,7 @@
 * [[Test My Site | https://testmysite.thinkwithgoogle.com/]]: Find out how well your site works across mobile and desktop devices.
 * [[Yellow Lab Tools | http://yellowlab.tools/]]: Online test to help speeding up heavy web pages.
 * [[The AMP Validator | https://validator.ampproject.org/]]
+* [[GTmetrix | https://gtmetrix.com/]]
 
 # Testing
 * [[Google Design: Resizer | http://design.google.com/resizer/]]: Test your site on different sizes.
