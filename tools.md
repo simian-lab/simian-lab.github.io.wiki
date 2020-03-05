@@ -41,6 +41,7 @@
 * [[Google Design: Resizer | http://design.google.com/resizer/]]: Test your site on different sizes.
 * [[Mobile-Friendly Test | https://www.google.com/webmasters/tools/mobile-friendly/]]: this test will analyze a URL and report if the page has a mobile-friendly design.
 * [[Net-Renderer | http://netrenderer.com/]]: Online IE tester
+* [Htaccess tester](https://htaccess.madewithlove.be/)
 
 # Screen Recorder and gifs for ubuntu
 * First install this: `sudo apt-get install imagemagick mplayer gtk-recordmydesktop`
