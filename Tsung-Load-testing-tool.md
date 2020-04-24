@@ -32,8 +32,8 @@ This article is about [Tsung](http://tsung.erlang-projects.org/) a very useful t
 
 # Extra tools
  These are some exta tools that could be used for testing:
- *https://gettaurus.org/
- *https://github.com/Blazemeter/taurus
- *https://gatling.io/
- *https://locust.io/
+  *https://gettaurus.org/
+  *https://github.com/Blazemeter/taurus
+  *https://gatling.io/
+  *https://locust.io/
     
