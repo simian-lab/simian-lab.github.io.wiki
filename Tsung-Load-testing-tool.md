@@ -31,7 +31,7 @@ This article is about [Tsung](http://tsung.erlang-projects.org/) a very useful t
          * `sudo ln -s /home/ubuntu/.tsung/log /var/www/html`
 
 # Extra tools
- These are some exta tools that could be used for testing:
+ These are some extra tools that could be used for testing:
   * https://gettaurus.org/
   * https://github.com/Blazemeter/taurus
   * https://gatling.io/
