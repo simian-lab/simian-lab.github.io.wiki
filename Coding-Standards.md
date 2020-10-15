@@ -5,4 +5,4 @@ Here are our coding standards, separated by language:
 * [[JavaScript|JavaScript Standards]]
 * [[PHP|https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/]]
 
-Also, we have a [[repository|Repository Standars]] naming convention.
+Also, we have a [[repository|Repository Standards]] naming convention.
