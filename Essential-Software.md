@@ -1,6 +1,6 @@
 This is a summary of the software we **require** you to use. We're pretty much cool with anything you want to install on your machine. However, we do need you to have all the things listed below.
 
-## Browsers and tools
+## Browsers and Tools
 * [Chrome](https://www.google.com/intl/en/chrome/browser/), with [PostMan](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en) and [JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en)
 * [Chrome Canary](https://www.google.com/intl/en/chrome/browser/canary.html)
 * [Firefox](https://www.mozilla.org/en-US/firefox)
