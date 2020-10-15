@@ -1,3 +1,5 @@
+![Logo Simian](https://simian.co/images/logo.svg)
+
 This is the Monkey Wiki. It's the rebirth of a wiki that was lost in the ether due to a [[misconfiguration|changos]] on the old server.
 
 ## [[Getting started|getting started]]
