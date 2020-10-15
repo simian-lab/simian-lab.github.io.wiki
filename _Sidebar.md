@@ -1,11 +1,22 @@
 # Simian's Wiki
 
-* **[Home](https://github.com/simian-lab/simian-lab.github.io/wiki)**
+***
 
-* **[Getting Started](https://github.com/simian-lab/simian-lab.github.io/wiki/Getting-Started)**
 
-* 
+## **[Home](https://github.com/simian-lab/simian-lab.github.io/wiki)**
 
-* **[Coding Stardars](https://github.com/simian-lab/simian-lab.github.io/wiki/coding-standards)**
 
-* [Essential Software](https://github.com/simian-lab/simian-lab.github.io/wiki/Essential-Software)
+***
+
+
+## **[Getting Started](https://github.com/simian-lab/simian-lab.github.io/wiki/Getting-Started)**
+
+#### * [Essential Software](https://github.com/simian-lab/simian-lab.github.io/wiki/Essential-Software)
+
+
+***
+
+
+## **[Coding Stardars](https://github.com/simian-lab/simian-lab.github.io/wiki/coding-standards)**
+
+#### * 
