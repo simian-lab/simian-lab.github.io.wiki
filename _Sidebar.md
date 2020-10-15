@@ -17,6 +17,10 @@
 ***
 
 
-## **[Coding Stardars](https://github.com/simian-lab/simian-lab.github.io/wiki/coding-standards)**
+## **[Coding Stardards](https://github.com/simian-lab/simian-lab.github.io/wiki/coding-standards)**
 
-#### * 
+#### * [HTML](https://github.com/simian-lab/simian-lab.github.io/wiki/HTML-Standards)
+#### * [CSS](https://github.com/simian-lab/simian-lab.github.io/wiki/CSS-Standards)
+#### * [JavaScript](https://github.com/simian-lab/simian-lab.github.io/wiki/JavaScript-standards)
+#### * [PHP]()
+#### * [[Repository Standard|Repository Standards]]
