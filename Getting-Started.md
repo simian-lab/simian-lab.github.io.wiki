@@ -1,4 +1,4 @@
-If you're new to Simian, welcome to the jungle! You probably want to get up and going quickly, so here's the stuff you need to know. Old monkey? nice of you to drop by and refresh your knowledge.
+If you're new to Simian, [welcome to the jungle!](https://youtu.be/o1tj2zJ2Wvg?t=45) You probably want to get up and going quickly, so here's the stuff you need to know. Old monkey? nice of you to drop by and refresh your knowledge.
 
 Here's a list of things you should do:
 
