@@ -1,6 +1,8 @@
 # **WELCOME TO THE JUNGLE!**
 If you're new to Simian, [welcome to the jungle!](https://giphy.com/gifs/couple-wife-weeks-E7KpCs9NhJiRq/fullscreen) You probably want to get up and going quickly, so here's the stuff you need to know. Old monkey? nice of you to drop by and refresh your knowledge.
 
+***
+
 # **GENERAL ASPECTS**
 Here's a list of things you should do:
 1. Introduce yourself to the [herd](https://i.gifer.com/9Np9.gif).
@@ -20,3 +22,5 @@ Here's a list of things you should do:
 <p align="center">
   <img src="https://bigmemes.funnyjunk.com/gifs/Monkey+security_4eda93_4562082.gif"/>
 </p>
+
+***
