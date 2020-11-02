@@ -5,6 +5,7 @@
 ***
 
 This is the Simian's Wiki. It's the rebirth of a wiki that was lost in the ether due to a [[misconfiguration|changos]] on the old server.
+
 The most important thing for us is the good communication: if you have doubts, communicate them. If you have any opinion, communicate them. do you have anything to say?, communicate them!
 
 The communication is essential for the survival of the herd.
