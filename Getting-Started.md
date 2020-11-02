@@ -14,7 +14,7 @@ Here's a list of things you should do:
   > * Windows: Do yourself a favor and install Linux. [You'll suffer less](https://i.gifer.com/OUYo.gif).
 6. Install the required software, depending your role ([[developer|Essential software for Developers]] or [[designer|Essential software for Designers]]) in the herd.
 7. Open accounts with your personal mail here:
-  * [GitHub](https://github.com/).
-  * [Bitbucket](https://bitbucket.org/account/signin/?next=/).
+  > * [GitHub](https://github.com/).
+  > * [Bitbucket](https://bitbucket.org/account/signin/?next=/).
 8. Simian will create you an enterprise account for [Google](https://apps.google.com/) and [Slack](https://slack.com/) our main communication applications. Security is an important matter for us, so you will have to use [2-step authentication](https://www.google.com/landing/2step/) for these applications. We highly recommend you to use [Google Authenticator](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en) or [authy](https://play.google.com/store/apps/details?id=com.authy.authy&hl=en) which is available in all mobile OS.
 >![security](https://bigmemes.funnyjunk.com/gifs/Monkey+security_4eda93_4562082.gif)
