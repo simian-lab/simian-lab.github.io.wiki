@@ -9,9 +9,9 @@ Here's a list of things you should do:
 3. Format your computer: It's for your own good. [Srsly](https://i.gifer.com/Hgw1.gif).
 4. [Read](https://i.gifer.com/6YZQ.gif) the ebook [Remote: office not required](https://drive.google.com/drive/folders/0B93Yf5PAT4b9SnJONVBfSTh1WkU?usp=sharing).
 5. Install the latest version of your OS on your machine (while, you can do a quick read of the ebook). Here are the recommended versions for your work:
-  * MacOS: Monjave.
-  * GNU/LINUX: Ubuntu.
-  * Windows: Do yourself a favor and install Linux. [You'll suffer less](https://i.gifer.com/OUYo.gif).
+  > * MacOS: Monjave.
+  > * GNU/LINUX: Ubuntu.
+  > * Windows: Do yourself a favor and install Linux. [You'll suffer less](https://i.gifer.com/OUYo.gif).
 6. Install the required software, depending your role ([[developer|Essential software for Developers]] or [[designer|Essential software for Designers]]) in the herd.
 7. Open accounts with your personal mail here:
   * [GitHub](https://github.com/).
