@@ -17,4 +17,4 @@ Here's a list of things you should do:
   * [GitHub](https://github.com/).
   * [Bitbucket](https://bitbucket.org/account/signin/?next=/).
 8. Simian will create you an enterprise account for [Google](https://apps.google.com/) and [Slack](https://slack.com/) our main communication applications. Security is an important matter for us, so you will have to use [2-step authentication](https://www.google.com/landing/2step/) for these applications. We highly recommend you to use [Google Authenticator](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en) or [authy](https://play.google.com/store/apps/details?id=com.authy.authy&hl=en) which is available in all mobile OS.
->                                   ![security](https://bigmemes.funnyjunk.com/gifs/Monkey+security_4eda93_4562082.gif)
+>![security](https://bigmemes.funnyjunk.com/gifs/Monkey+security_4eda93_4562082.gif)
