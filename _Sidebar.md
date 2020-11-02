@@ -11,7 +11,8 @@
 
 ## **[Getting Started](https://github.com/simian-lab/simian-lab.github.io/wiki/Getting-Started)**
 
-#### * [Essential Software](https://github.com/simian-lab/simian-lab.github.io/wiki/Essential-Software)
+#### * [[Essential Software for Developers|Essential Software for Developers]]
+#### * [[Essential Software for Designers|Essential Software for Designers]]
 
 
 ***
