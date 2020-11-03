@@ -19,7 +19,7 @@ Chrome addons (you need to open this links from chrome)
 ***
 ## Coding Applications
   > * Code editor: Any editor will work, as long as it supports [editorconfig](http://editorconfig.org/#download) (and [emmet](http://emmet.io/download/) doesn't hurt). [[SublimeText]] is one of our favourites and others as: [VisualStudio Code](https://code.visualstudio.com/download) and [PhpStorm](https://www.jetbrains.com/es-es/phpstorm/download/) (if you have student email you can use it with academic license). If you're of old school, then you can use vim. Let's go!.
-  > * Git client: This could be the [git terminal command](https://www.kernel.org/pub/software/scm/git/docs/) or a visual client; we recommend [Sublime Merge](https://www.sublimemerge.com/download) or [SourceTree](http://www.sourcetreeapp.com/).
+  > * Git client: This could be the [git terminal command](https://www.kernel.org/pub/software/scm/git/docs/) or a visual client; we recommend [Sublime Merge](https://www.sublimemerge.com/download), [SourceTree](http://www.sourcetreeapp.com/) or [Fork](https://git-fork.com/).
 ***
 ## Recommended plugins for code editors
   > * [editorconfig](http://editorconfig.org/#download): duh.
