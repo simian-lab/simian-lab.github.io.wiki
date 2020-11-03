@@ -15,8 +15,7 @@ Use the follow commands and instructions to install all you need, the `code` sho
   > - Finally execute `sudo apt-get update` and `sudo apt-get install sublime-merge`.
 3. Desktop Slack
   > - [Download and Install](https://slack.com/downloads) (also you can use it from browser, relax).
-4. Install [NVM](https://github.com/nvm-sh/nvm#installing-and-updating)
-5. Docker Engine
+4. Docker Engine
   > - First uninstall old versions `sudo apt-get remove docker docker-engine docker.io containerd runc`.
   > - Update the apt package `sudo apt-get update` and `sudo apt-get install \
     apt-transport-https \
@@ -31,15 +30,15 @@ Use the follow commands and instructions to install all you need, the `code` sho
    stable"`.
   > - Install Docker Engine `sudo apt-get update` and `sudo apt-get install docker-ce docker-ce-cli containerd.io`.
   > - Verify that Docker Engine is installed correctly by running the hello-world image `sudo docker run hello-world`(For more information you can visit the official page [here](https://docs.docker.com/engine/install/ubuntu/)).
-7. Docker Compose
+5. Docker Compose
   > - Run this command to download the current stable release of Docker Compose `sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`.
   > - Apply executable permissions to the binary `sudo chmod +x /usr/local/bin/docker-compose`.
   > - Do test installation with `docker-compose --version` (For more information visit the official page [here](https://docs.docker.com/compose/install/)).
-8. Sublime
+6. Sublime
   > - Download the .deb file from [this](http://www.sublimetext.com/3) page and install.
-8. NVM
+7. NVM
   > - Execute the follow command `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.36.0/install.sh | bash`
   > - Test the installation with `nvm version` (For more information visit the page of [NVM](https://github.com/nvm-sh/nvm) on GitHub).
-9. Postman
+8. Postman
   > - Visit this [page](https://www.postman.com/downloads/), download and install.
 ***
