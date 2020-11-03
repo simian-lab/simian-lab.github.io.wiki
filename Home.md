@@ -27,6 +27,7 @@ Looking for our coding standards? get to them [[here|coding standards]].
  >* [[Docker|Docker]]
  >* [Semantic Versioning](https://semver.org/)
  >* [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
-
+***
 ## [[Some useful tools|tools]]
 We're making a list with some really helpful links for our work. Check it out [[here|tools]].
+***
