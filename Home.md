@@ -8,7 +8,7 @@ This is the Simian's Wiki. It's the rebirth of a wiki that was lost in the ether
 
 The most important thing for us is the good communication: if you have doubts, communicate them. If you have any opinion, communicate them. do you have anything to say?, communicate them!
 
-The communication is essential for the survival of the herd.
+The communication is essential for the survival of the [herd](https://i.gifer.com/9Np9.gif).
 ***
 ## [[Getting started|getting started]]
 If this is the first time you visit the wiki, make sure you read the [[getting started]] page before you go digging into code and all that beautiful stuff.
