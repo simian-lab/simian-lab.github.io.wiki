@@ -5,7 +5,7 @@ If you're new to Simian, [welcome to the jungle!](https://giphy.com/gifs/couple-
 
 # **GENERAL ASPECTS**
 Here's a list of things you should do:
-1. Introduce yourself to the [herd](https://i.gifer.com/9Np9.gif).
+1. Introduce yourself to the [herd](https://i.gifer.com/1uzh.gif).
 2. Make sure your work area is clean and organized.
 >![clean](https://media1.tenor.com/images/ac1833ceee07fde3f819e790aeab92d9/tenor.gif?itemid=10966909)
 3. Format your computer: It's for your own good. [Srsly](https://i.gifer.com/Hgw1.gif).
