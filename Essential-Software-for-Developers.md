@@ -18,8 +18,8 @@ Chrome addons (you need to open this links from chrome)
   > * [Postmant Client](https://www.postman.com/downloads/).
 ***
 ## Coding Applications
-  > * Code editor: Any editor will work, as long as it supports [editorconfig](http://editorconfig.org/#download) (and [emmet](http://emmet.io/download/) doesn't hurt). [[SublimeText]] is one of our favourites, as well as [[vim]] and others as: [VisualStudio Code](https://code.visualstudio.com/download) and [PhpStorm](https://www.jetbrains.com/es-es/phpstorm/download/) (if you have student email you can use it with academic license).
-  > * git client: This could be the [git terminal command](https://www.kernel.org/pub/software/scm/git/docs/) or a visual client; we recommend [Sublime Merge](https://www.sublimemerge.com/download) or [SourceTree](http://www.sourcetreeapp.com/).
+  > * Code editor: Any editor will work, as long as it supports [editorconfig](http://editorconfig.org/#download) (and [emmet](http://emmet.io/download/) doesn't hurt). [[SublimeText]] is one of our favourites and others as: [VisualStudio Code](https://code.visualstudio.com/download) and [PhpStorm](https://www.jetbrains.com/es-es/phpstorm/download/) (if you have student email you can use it with academic license). If you're of old school, then you can use vim. Let's go!.
+  > * Git client: This could be the [git terminal command](https://www.kernel.org/pub/software/scm/git/docs/) or a visual client; we recommend [Sublime Merge](https://www.sublimemerge.com/download) or [SourceTree](http://www.sourcetreeapp.com/).
 ***
 ## Recommended plugins for code editors
   > * [editorconfig](http://editorconfig.org/#download): duh.
@@ -58,7 +58,7 @@ Use the follow commands and instructions to install all you need, the `code` sho
   > - `sudo npm install -g n`.
   > - `sudo n stable`.
   > - `npm install -g cordova ionic bower`.
-  > - Use this to fix permmision errors in Bower:`sudo ln -s /usr/bin/nodejs /usr/bin/node`.
+  > - Use this to fix permission errors in Bower:`sudo ln -s /usr/bin/nodejs /usr/bin/node`.
   > - Fix ENOSPC `echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p`.
   > - Sometimes you need the latest version of node, this will help you with that.
   > - `sudo npm cache clean -f`.
@@ -67,9 +67,27 @@ Use the follow commands and instructions to install all you need, the `code` sho
   > - `sudo ln -sf /usr/local/n/versions/node/<VERSION>/bin/node /usr/bin/node`.
   > - if you got troubles between sudo and user versions you can clear it by `sudo apt-get purge nodejs`.
 `sudo apt-get autoremove`.
-6. Docker
+6. Docker Engine
   > - First uninstall old versions `sudo apt-get remove docker docker-engine docker.io containerd runc`.
-7. Sublime
+  > - Update the apt package `sudo apt-get update` and `sudo apt-get install \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg-agent \
+    software-properties-common`.
+  > - Add Docker’s official GPG key `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`.
+  > - Use the following command to set up the stable repository `sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"`.
+  > - Install Docker Engine `sudo apt-get update` and `sudo apt-get install docker-ce docker-ce-cli containerd.io`.
+  > - Verify that Docker Engine is installed correctly by running the hello-world image `sudo docker run hello-world`(For more information you can visit the official page [here](https://docs.docker.com/engine/install/ubuntu/)).
+7. Docker Compose
+  > - Run this command to download the current stable release of Docker Compose `sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`.
+  > - Apply executable permissions to the binary `sudo chmod +x /usr/local/bin/docker-compose`.
+  > - Do test installation with `docker-compose --version` (For more information visit the official page [here](https://docs.docker.com/compose/install/)).
+8. Sublime
   > - Download the .deb file from [this](http://www.sublimetext.com/3) page and install.
 8. NVM
 9. Postman
+  > - Visit this [page](https://www.postman.com/downloads/), download and install.
