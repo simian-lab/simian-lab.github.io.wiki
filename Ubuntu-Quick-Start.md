@@ -15,26 +15,8 @@ Use the follow commands and instructions to install all you need, the `code` sho
   > - Finally execute `sudo apt-get update` and `sudo apt-get install sublime-merge`.
 3. Desktop Slack
   > - [Download and Install](https://slack.com/downloads) (also you can use it from browser, relax).
-5. Node and Ionic
-  > - `sudo apt-get update`.
-  > - `sudo apt-get upgrade`.
-  > - `sudo apt-get install npm`.
-  > - Follow [this](https://docs.npmjs.com/getting-started/fixing-npm-permissions) guide.
-  > - Update node: `npm install -g npm`.
-  > - `sudo npm cache clean -f`.
-  > - `sudo npm install -g n`.
-  > - `sudo n stable`.
-  > - `npm install -g cordova ionic bower`.
-  > - Use this to fix permission errors in Bower:`sudo ln -s /usr/bin/nodejs /usr/bin/node`.
-  > - Fix ENOSPC `echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p`.
-  > - Sometimes you need the latest version of node, this will help you with that.
-  > - `sudo npm cache clean -f`.
-  > - `sudo npm install -g n`.
-  > - `sudo n stable`.
-  > - `sudo ln -sf /usr/local/n/versions/node/<VERSION>/bin/node /usr/bin/node`.
-  > - if you got troubles between sudo and user versions you can clear it by `sudo apt-get purge nodejs`.
-`sudo apt-get autoremove`.
-6. Docker Engine
+4. Install [NVM](https://github.com/nvm-sh/nvm#installing-and-updating)
+5. Docker Engine
   > - First uninstall old versions `sudo apt-get remove docker docker-engine docker.io containerd runc`.
   > - Update the apt package `sudo apt-get update` and `sudo apt-get install \
     apt-transport-https \
