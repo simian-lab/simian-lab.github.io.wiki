@@ -60,3 +60,4 @@ Use the follow commands and instructions to install all you need, the `code` sho
   > - Test the installation with `nvm version` (For more information visit the page of [NVM](https://github.com/nvm-sh/nvm) on GitHub).
 9. Postman
   > - Visit this [page](https://www.postman.com/downloads/), download and install.
+***
