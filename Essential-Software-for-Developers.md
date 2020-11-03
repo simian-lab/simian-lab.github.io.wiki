@@ -15,25 +15,30 @@ Chrome addons (you need to open this links from chrome)
 ***
 ## Needed Applications
  >* [Slack](https://slack.com/intl/es-co/downloads/linux) (also you can use it from your browser).
- >* [Postmant Client] (https://www.postman.com/downloads/)
+ >* [Postmant Client](https://www.postman.com/downloads/)
+***
 ## Coding Applications
- >* Code editor: Any editor will work, as long as it supports [editorconfig](http://editorconfig.org/#download) (and [emmet](http://emmet.io/download/) doesn't hurt). [[SublimeText]] is one of our favourites, as well as [[vim]].
+ >* Code editor: Any editor will work, as long as it supports [editorconfig](http://editorconfig.org/#download) (and [emmet](http://emmet.io/download/) doesn't hurt). [[SublimeText]] is one of our favourites, as well as [[vim]] and others as: [VisualStudio Code](https://code.visualstudio.com/download) and [PhpStorm](https://www.jetbrains.com/es-es/phpstorm/download/) (if you have student email you can use it with academic license).
+ >* git client: This could be the [git terminal command](https://www.kernel.org/pub/software/scm/git/docs/) or a visual client; we recommend [Sublime Merge](https://www.sublimemerge.com/download) or [SourceTree](http://www.sourcetreeapp.com/).
+***
+## Recommended plugins for code editors
  >* [editorconfig](http://editorconfig.org/#download): duh.
- >* git client: This could be the [git terminal command](https://www.kernel.org/pub/software/scm/git/docs/) or a visual client; we recommend [SourceTree](http://www.sourcetreeapp.com/).
-
+ >* [emmet](http://emmet.io/download/).
+ >*
+***
 ## Development environment
- >* Docker
+ >* Docker.
  >* Node (use [NVM](https://github.com/nvm-sh/nvm), it's cool)
-
-## Ubuntu Quick start
-You should get all the upgrades from ubuntu to start, you can do with `sudo apt-get update` + `sudo apt-get upgrade`, it's necessary restart the computer until the console say "0 updates", do this before install anything else, to open the console use Ctrl+Alt+T
-After updates, install Chrome from the link [above](#browsers-and-tools) executing .deb file downloaded
-Use the follow commands and instructions to install all you need, the `code` should be inserted in the console in the same order they appear
+***
+## Ubuntu Quick Start (for real Simians!)
+You should get all the upgrades from ubuntu to start, you can do with `sudo apt-get update` + `sudo apt-get upgrade`, it's necessary restart the computer until the console say "0 updates", do this before install anything else.
+After updates, install Chrome from the link [above](#browsers-and-tools) executing .deb file downloaded.
+Use the follow commands and instructions to install all you need, the `code` should be inserted in the console in the same order they appear.
 1. Install Oracle Java
   >- If you’ve already installed OpenJDK in Ubuntu Software Center. Remove it by running this command `sudo apt-get purge openjdk*`
   >- To add the ppa, run `sudo add-apt-repository ppa:webupd8team/java`
   >- `sudo apt-get update`
-  >- To install `sudo apt-get install oracle-java8-installer`
+  >- To install `sudo apt install default-jdk`, after `sudo apt-get install oracle-java8-installer` (
   >- If you want install another version use `sudo apt-get install oracle-java9-installer`
 2. Sublime Merge
   >- `sudo add-apt-repository ppa:eugenesan/ppa`
