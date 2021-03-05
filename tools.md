@@ -12,6 +12,7 @@
 
 # Development
 * [Wordpress Hooks List](http://hookr.io/)
+* [Virtual Android Testing](https://www.genymotion.com/)
 
 # Design
 * [[Animate.css|https://daneden.github.io/animate.css/]]: A lot of CSS animations.
